@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:08:04.939825Z",
+  "updated_at": "2026-11-28T19:34:28.740503Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "owner_approval_required": false,
   "production_switch_performed": true,
@@ -912,5 +912,30 @@
       "No authenticated paid subscription entitlement is present on the reviewed API. Verified allowance scope is the current authenticated free-account route."
     ],
     "next_action": "Await an owner decision on the original single-account, single-new-word production rerun."
+  },
+  "controlled_iphone_stage2_fixed_retest": {
+    "id": "production-stage2-controlled-iphone-fixed-retest",
+    "status": "approved_fixed_production_preflight_in_progress",
+    "updated_at": "2026-11-28T19:34:28.740503Z",
+    "limits": {
+      "approved_iphone_devices_max": 1,
+      "new_uncached_word_count": 1,
+      "paid_image_calls_max": 1,
+      "paid_vision_calls_max": 1,
+      "paid_text_calls_max": 0,
+      "automatic_retries_allowed": false
+    },
+    "verified": {
+      "production_frozen_on_read_only_preflight": true,
+      "approved_uncached_candidate_absent_in_live_cache": true,
+      "approved_live_cache_entry_available": true,
+      "isolated_mock_rehearsal": true,
+      "rehearsal_paid_calls": 0
+    },
+    "next_action": "Verify the actual fixed artifact, exact-device admission, and private worker before the one approved physical iPhone test.",
+    "failures": [],
+    "unverified": [
+      "The physical-device production image, real provider usage and cleanup await verification."
+    ]
   }
 }
