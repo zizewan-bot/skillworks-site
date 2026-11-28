@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:56:03.727975Z",
+  "updated_at": "2026-11-28T20:01:59.664127Z",
   "status": "pending",
   "actions": [
     {
@@ -75,7 +75,7 @@
     "action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held."
   },
   "ordinary_public_launch": {
-    "status": "public_opening_approved_preparation",
+    "status": "provider_free_release_checks_passed",
     "action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
   }
 }

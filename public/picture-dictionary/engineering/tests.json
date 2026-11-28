@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:56:03.727975Z",
+  "updated_at": "2026-11-28T20:01:59.664127Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3002,6 +3002,31 @@
       "failures": [],
       "unverified": [
         "Production routing, admission and first normal scheduler cycle are pending."
+      ],
+      "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
+    },
+    {
+      "id": "ordinary-public-image-generation-launch",
+      "status": "provider_free_release_checks_passed",
+      "updated_at": "2026-11-28T20:01:59.664127Z",
+      "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
+      "verified": {
+        "historical_pending_images_held": 1508,
+        "historical_pending_text_held": 7,
+        "post_cutoff_only_dispatch_and_claim_verified_in_isolation": true,
+        "zero_traffic_production_revisions_verified": true,
+        "isolated_regression_tests": 136,
+        "isolated_regression_subtests": 44,
+        "models_verified_without_inference": true,
+        "dashboard_covers_quota_queue_wait_failure_rate_and_cost": true,
+        "paid_synthetic_calls": 0
+      },
+      "failures": [
+        "The first worker deployment exceeded the Cloud Run traffic-tag length limit. A shorter tag staged the same image at zero traffic.",
+        "An initial probe invocation used the host interpreter without dependencies. The workspace interpreter completed the native identity and read-only database probe."
+      ],
+      "unverified": [
+        "First natural production Scheduler cycle and organic metrics remain pending."
       ],
       "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
     }
