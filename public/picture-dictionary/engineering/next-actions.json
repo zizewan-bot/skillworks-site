@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:01:16.229977Z",
+  "updated_at": "2026-11-28T19:08:04.939825Z",
   "status": "pending",
   "actions": [
     {
@@ -71,7 +71,7 @@
     "action": "Await explicit Stage 2 approval before enabling any account-scoped iPhone production generation. Stage 1 was verified using the unchanged production queue in a paused state."
   },
   "controlled_iphone_stage2": {
-    "status": "isolated_implementation_in_progress",
-    "action": "Complete provider-free isolation proof before requesting a production rerun."
+    "status": "isolated_verified_pending_production_approval",
+    "action": "Await an owner decision on the original single-account, single-new-word production rerun."
   }
 }

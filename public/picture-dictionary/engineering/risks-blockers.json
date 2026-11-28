@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T18:57:54.786961Z",
+  "updated_at": "2026-11-28T19:08:04.939825Z",
   "status": "open",
   "items": [
     {
@@ -112,7 +112,7 @@
     },
     {
       "id": "B011",
-      "status": "open",
+      "status": "verified_in_isolation_pending_production_rerun",
       "summary": "Progressive iPhone lookup did not debit new-image quota on the production-equivalent path",
       "impact": "The daily free-new-word allowance and one-debit acceptance cannot be verified before a paid controller release.",
       "evidence": "production-cutover-review.json",
@@ -120,7 +120,7 @@
     },
     {
       "id": "B012",
-      "status": "open",
+      "status": "verified_in_isolation_pending_production_rerun",
       "summary": "The generation freeze is evaluated before cached lookup",
       "impact": "Authenticated ordinary search for an already cached word returned 503 in the production-equivalent frozen route.",
       "evidence": "production-cutover-review.json",

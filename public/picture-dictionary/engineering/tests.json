@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:01:16.229977Z",
+  "updated_at": "2026-11-28T19:08:04.939825Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -2829,6 +2829,50 @@
         "Candidate isolation and regression tests are pending."
       ],
       "next_action": "Complete provider-free isolation proof before requesting a production rerun."
+    },
+    {
+      "id": "stage2-daily-new-word-allowance-and-frozen-cache",
+      "status": "isolated_verified_pending_production_approval",
+      "updated_at": "2026-11-28T19:08:04.939825Z",
+      "scope": {
+        "daily_free_new_word_limit": 5,
+        "window": "Configured application calendar day",
+        "allowance_key": "Authenticated account, shared across its devices",
+        "paid_model_calls_authorized": 0,
+        "production_release_authorized": false
+      },
+      "verified": {
+        "two_devices_shared_one_account_daily_cap": true,
+        "sixth_new_word_rejected_before_provider": true,
+        "same_normalized_word_concurrent_requests": 6,
+        "same_word_total_debits": 1,
+        "same_word_durable_image_jobs": 1,
+        "configured_timezone_midnight_resets_allowance": true,
+        "failed_lookup_atomic_rollback": true,
+        "legacy_capability_header_cannot_bypass_daily_allowance": true,
+        "unauthenticated_cache_request_rejected": true,
+        "approved_frozen_cached_words_returned": true,
+        "frozen_cache_lookup_rate_and_activity_writes": 0,
+        "frozen_cache_lookup_jobs_and_provider_calls": 0,
+        "frozen_uncached_and_unapproved_searches_rejected": true,
+        "isolated_postgresql_tests_and_regressions": 135,
+        "isolated_regression_subtests": 44,
+        "candidate_image_import_smoke_passed": true,
+        "isolated_and_production_paid_model_calls": 0,
+        "ai_fee_usd": 0,
+        "production_freeze_verified": true,
+        "production_scheduler_and_queue_paused": true,
+        "production_queue_empty": true,
+        "historical_backlog_replayed": false
+      },
+      "failures": [
+        "The default regression invocation skipped the PostgreSQL concurrency test where its dedicated database was absent. The final disposable PostgreSQL run exercised it and completed with no skipped tests."
+      ],
+      "unverified": [
+        "The candidate was built and verified only in isolation. Production routing, live controlled iPhone lookup and paid provider timing/cost require a separately approved rerun.",
+        "No authenticated paid subscription entitlement is present on the reviewed API. Verified allowance scope is the current authenticated free-account route."
+      ],
+      "next_action": "Await an owner decision on the original single-account, single-new-word production rerun."
     }
   ]
 }
