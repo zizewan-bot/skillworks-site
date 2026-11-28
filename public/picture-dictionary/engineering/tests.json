@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T18:50:46.375378Z",
+  "updated_at": "2026-11-28T18:56:05.502011Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -2716,6 +2716,49 @@
       "failures": [],
       "unverified": [
         "The physical-device production image, real provider usage and cleanup await verification."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone",
+      "status": "isolated_controls_verified_production_blocked",
+      "updated_at": "2026-11-28T18:56:05.502011Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "production_progressive_lookup_enabled": true,
+        "production_equivalent_normal_lookup_created_one_job_with_zero_new_image_debits": true,
+        "production_equivalent_frozen_cache_search_http": 503,
+        "daily_free_word_entitlement_verified": false,
+        "production_allowlist_armed": false,
+        "production_paid_trial_started": false,
+        "actual_model_calls": 0,
+        "actual_ai_fee_usd": 0,
+        "production_queue_and_scheduler_still_paused": true,
+        "historical_backlog_replayed": false
+      },
+      "next_action": "Resolve new-word entitlement accounting on the active progressive lookup path and permit cache-only lookups during a generation freeze. Rehearse both against the production-equivalent progressive path before any paid production attempt.",
+      "failures": [
+        "The provider-free rehearsal first rejected a copied cached row because its isolated record lacked the schema-required image_prompt field. The test snapshot was corrected and the rehearsal passed.",
+        "With the frozen production source and progressive iPhone capability enabled in isolated PostgreSQL, two searches created one durable image job but recorded zero new-image counter debits.",
+        "The current production contract specifies five free new words per day. The active revision exposes hourly rate counters; the read-only catalog and source review did not locate a corresponding daily entitlement counter or subscription integration.",
+        "In the production-equivalent frozen API, an authenticated cached-word search returned HTTP 503 before cache resolution.",
+        "The isolated iPhone build initially used an incompatible manual signing profile; automatic development signing succeeded. The first launch encountered a locked iPhone; the retry launched after the owner unlocked it."
+      ],
+      "unverified": [
+        "The approved paid production search was not started because the active route could not satisfy quota and frozen-cache acceptance.",
+        "The real image and vision call durations and costs remain unverified for this device flow.",
+        "The prepared local fixture added account scoping and exercised the existing hourly counter with progressive mode disabled. Its one debit is not evidence for the deployed daily allowance or active progressive path."
       ]
     }
   ]

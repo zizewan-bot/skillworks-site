@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T18:50:46.375378Z",
+  "updated_at": "2026-11-28T18:56:05.502011Z",
   "status": "pending",
   "actions": [
     {
@@ -71,7 +71,7 @@
     "action": "Await explicit Stage 2 approval before enabling any account-scoped iPhone production generation. Stage 1 was verified using the unchanged production queue in a paused state."
   },
   "controlled_iphone_stage2": {
-    "status": "approved_preflight_in_progress",
-    "action": "Verify exact-device admission, one quota debit and one durable job without provider calls before arming the physical iPhone check."
+    "status": "isolated_controls_verified_production_blocked",
+    "action": "Resolve new-word entitlement accounting on the active progressive lookup path and permit cache-only lookups during a generation freeze. Rehearse both against the production-equivalent progressive path before any paid production attempt."
   }
 }
