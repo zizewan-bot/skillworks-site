@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:44:20.064550Z",
+  "updated_at": "2026-11-28T19:56:03.727975Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "agent": "codex/root",
   "read_first": [
@@ -525,6 +525,18 @@
         "An invoice-matched provider charge was not available. The AI amount uses the successful calls’ actual token usage and public Standard rates.",
         "The repaired route was exercised in a dedicated production canary with the actual paused production queue and production provider credentials. Broader rollout and any production subscriber-entitlement behavior remain outside the verified scope."
       ]
+    },
+    "ordinary_public_launch": {
+      "id": "ordinary-public-image-generation-launch",
+      "status": "public_opening_approved_preparation",
+      "updated_at": "2026-11-28T19:56:03.727975Z",
+      "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
+      "verified": {},
+      "failures": [],
+      "unverified": [
+        "Production routing, admission and first normal scheduler cycle are pending."
+      ],
+      "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
     }
   }
 }

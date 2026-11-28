@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:44:20.064550Z",
+  "updated_at": "2026-11-28T19:56:03.727975Z",
   "status": "pending",
   "actions": [
     {
@@ -73,5 +73,9 @@
   "controlled_iphone_stage2": {
     "status": "passed_controlled_production_retest",
     "action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held."
+  },
+  "ordinary_public_launch": {
+    "status": "public_opening_approved_preparation",
+    "action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
   }
 }
