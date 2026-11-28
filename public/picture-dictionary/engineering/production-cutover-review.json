@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T18:57:54.786961Z",
+  "updated_at": "2026-11-28T19:01:16.229977Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "owner_approval_required": false,
   "production_switch_performed": true,
@@ -868,5 +868,23 @@
       "The real image and vision call durations and costs remain unverified for this device flow.",
       "The prepared local fixture added account scoping and exercised the existing hourly counter with progressive mode disabled. Its one debit is not evidence for the deployed daily allowance or active progressive path."
     ]
+  },
+  "daily_quota_frozen_cache_repair": {
+    "id": "stage2-daily-new-word-allowance-and-frozen-cache",
+    "status": "isolated_implementation_in_progress",
+    "updated_at": "2026-11-28T19:01:16.229977Z",
+    "scope": {
+      "daily_free_new_word_limit": 5,
+      "window": "Configured application calendar day",
+      "allowance_key": "Authenticated account, shared across its devices",
+      "paid_model_calls_authorized": 0,
+      "production_release_authorized": false
+    },
+    "verified": {},
+    "failures": [],
+    "unverified": [
+      "Candidate isolation and regression tests are pending."
+    ],
+    "next_action": "Complete provider-free isolation proof before requesting a production rerun."
   }
 }
