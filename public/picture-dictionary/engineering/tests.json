@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:38:49.196035Z",
+  "updated_at": "2026-11-28T19:44:20.064550Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -2933,6 +2933,64 @@
       ],
       "unverified": [
         "Physical normal-search observations and the single paid delivery have not yet completed."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone-fixed-retest",
+      "status": "passed_controlled_production_retest",
+      "updated_at": "2026-11-28T19:44:20.064550Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "physical_iphone_normal_search_passed": true,
+        "controlled_accounts_enabled": 1,
+        "uncached_new_words_tested": 1,
+        "owned_test_task_count": 1,
+        "native_task_deliveries": 1,
+        "worker_attempts": 1,
+        "new_word_quota_debits": 1,
+        "repeated_search_returned_same_task": true,
+        "owner_confirmed_word_card_automatic_image": true,
+        "cached_word_read_during_scoped_freeze_passed": true,
+        "offlist_account_new_word_denied": true,
+        "image_model_calls": 1,
+        "vision_model_calls": 1,
+        "text_model_calls": 0,
+        "automatic_retry_count": 0,
+        "creation_to_terminal_ms": 45984,
+        "worker_ms": 16929,
+        "image_model_ms": 6754,
+        "vision_model_ms": 6380,
+        "openai_usage_at_published_rates_usd": "0.0275088",
+        "provider_invoice_verified": false,
+        "cloud_logging_correlation_passed": true,
+        "ordinary_production_generation_still_frozen": true,
+        "production_queue_paused_empty": true,
+        "production_scheduler_remained_paused": true,
+        "historical_backlog_replayed": false,
+        "test_access_revoked_and_sample_removed": true,
+        "temporary_iphone_build_removed": true
+      },
+      "next_action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held.",
+      "failures": [
+        "The first temporary IAM provisioning attempt returned an error during concurrent project IAM changes. A scoped retry provisioned both services before any paid delivery.",
+        "The first launch was blocked because the physical iPhone was locked. The signed acceptance build launched after the owner unlocked it.",
+        "During cleanup the service-account inventory still listed a temporary identity immediately after deletion. The follow-up uses an exact account inventory check after IAM propagation and independently verifies the scoped Cloudinary asset."
+      ],
+      "unverified": [
+        "An invoice-matched provider charge was not available. The AI amount uses the successful calls’ actual token usage and public Standard rates.",
+        "The repaired route was exercised in a dedicated production canary with the actual paused production queue and production provider credentials. Broader rollout and any production subscriber-entitlement behavior remain outside the verified scope."
       ]
     }
   ]

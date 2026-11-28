@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-23T07:31:25.815749Z",
+  "updated_at": "2026-11-28T19:44:20.064550Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -45,5 +45,29 @@
     "external_notification_channels": 0,
     "samples_for_new_job_metrics": "none_real_generation_disabled",
     "note": "No real generation success rate or latency percentile is asserted."
+  },
+  "controlled_stage2_latest": {
+    "status": "passed_controlled_production_retest",
+    "at": "2026-11-28T19:44:20.064550Z",
+    "production_native_task_delivery_count": 1,
+    "queue_to_terminal_ms": 45984,
+    "worker_ms": 16929,
+    "provider_calls": [
+      {
+        "kind": "image",
+        "duration_ms": 6754,
+        "model": "gpt-image-2.6-flare",
+        "status": "succeeded",
+        "amount_usd": "0.027285"
+      },
+      {
+        "kind": "validation",
+        "duration_ms": 6380,
+        "model": "gpt-6-luna",
+        "status": "succeeded",
+        "amount_usd": "0.0002238"
+      }
+    ],
+    "cloud_logging_matches_scoped_provider_ledger": true
   }
 }

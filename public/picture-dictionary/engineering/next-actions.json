@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:38:49.196035Z",
+  "updated_at": "2026-11-28T19:44:20.064550Z",
   "status": "pending",
   "actions": [
     {
@@ -71,7 +71,7 @@
     "action": "Await explicit Stage 2 approval before enabling any account-scoped iPhone production generation. Stage 1 was verified using the unchanged production queue in a paused state."
   },
   "controlled_iphone_stage2": {
-    "status": "fixed_production_scope_ready_for_one_test",
-    "action": "Verify the actual fixed artifact, exact-device admission, and private worker before the one approved physical iPhone test."
+    "status": "passed_controlled_production_retest",
+    "action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held."
   }
 }
