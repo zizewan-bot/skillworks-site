@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T18:56:05.502011Z",
+  "updated_at": "2026-11-28T18:57:54.786961Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "owner_approval_required": false,
   "production_switch_performed": true,
@@ -820,8 +820,8 @@
   },
   "controlled_iphone_stage2": {
     "id": "production-stage2-controlled-iphone",
-    "status": "isolated_controls_verified_production_blocked",
-    "updated_at": "2026-11-28T18:56:05.502011Z",
+    "status": "blocked_before_production_paid_trial",
+    "updated_at": "2026-11-28T18:57:54.786961Z",
     "limits": {
       "approved_iphone_devices_max": 1,
       "new_uncached_word_count": 1,
@@ -845,7 +845,15 @@
       "actual_model_calls": 0,
       "actual_ai_fee_usd": 0,
       "production_queue_and_scheduler_still_paused": true,
-      "historical_backlog_replayed": false
+      "historical_backlog_replayed": false,
+      "provider_free_physical_iphone_normal_search": true,
+      "iphone_cached_word_displayed": true,
+      "iphone_repeated_search_same_mock_job_and_one_local_debit": true,
+      "iphone_original_word_card_automatically_displayed_mock_image": true,
+      "offlist_control_blocked_new_words_in_rehearsal": true,
+      "local_test_admission_revoked": true,
+      "local_sample_and_temporary_phone_build_removed": true,
+      "production_generation_still_frozen": true
     },
     "next_action": "Resolve new-word entitlement accounting on the active progressive lookup path and permit cache-only lookups during a generation freeze. Rehearse both against the production-equivalent progressive path before any paid production attempt.",
     "failures": [
