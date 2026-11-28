@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:34:28.740503Z",
+  "updated_at": "2026-11-28T19:38:49.196035Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -2897,6 +2897,42 @@
       "failures": [],
       "unverified": [
         "The physical-device production image, real provider usage and cleanup await verification."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone-fixed-retest",
+      "status": "fixed_production_scope_ready_for_one_test",
+      "updated_at": "2026-11-28T19:38:49.196035Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "isolated_rehearsal_with_fixed_progressive_route_passed": true,
+        "private_worker_original_production_delivery_identity_verified": true,
+        "off_list_account_denied_new_generation": true,
+        "off_list_cached_word_available_with_generation_frozen": true,
+        "approved_test_iphone_build_launched": true,
+        "ordinary_production_still_frozen": true,
+        "production_queue_and_scheduler_paused": true,
+        "paid_model_calls": 0
+      },
+      "next_action": "Verify the actual fixed artifact, exact-device admission, and private worker before the one approved physical iPhone test.",
+      "failures": [
+        "The first temporary IAM provisioning attempt returned an error during concurrent project IAM changes. A scoped retry provisioned both services before any paid delivery.",
+        "The first launch was blocked because the physical iPhone was locked. The signed acceptance build launched after the owner unlocked it."
+      ],
+      "unverified": [
+        "Physical normal-search observations and the single paid delivery have not yet completed."
       ]
     }
   ]
