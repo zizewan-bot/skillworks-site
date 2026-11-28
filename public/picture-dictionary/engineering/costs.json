@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:44:20.064550Z",
+  "updated_at": "2026-11-28T20:04:32.579247Z",
   "status": "partial",
   "actual_billing_usd": null,
   "estimated_cost_usd": null,
@@ -156,6 +156,20 @@
       "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
       "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "https://developers.openai.com/api/docs/pricing"
+    ]
+  },
+  "ordinary_public_launch": {
+    "status": "live",
+    "scope": "Production text, image and visual validation calls with provider usage",
+    "basis": "Provider-reported usage and OpenAI published Standard rates. Interrupted or missing usage is counted separately.",
+    "invoice_reconciliation": null,
+    "paid_synthetic_testing_calls": 0,
+    "initial_durable_calls": 0,
+    "rate_sources": [
+      "https://developers.openai.com/api/docs/pricing",
+      "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "https://developers.openai.com/api/docs/models/gpt-4o-mini"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:01:59.664127Z",
+  "updated_at": "2026-11-28T20:04:32.579247Z",
   "status": "pending",
   "actions": [
     {
@@ -75,7 +75,7 @@
     "action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held."
   },
   "ordinary_public_launch": {
-    "status": "provider_free_release_checks_passed",
-    "action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
+    "status": "public_generation_live",
+    "action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
   }
 }

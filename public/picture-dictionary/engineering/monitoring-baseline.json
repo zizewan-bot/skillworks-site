@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T19:44:20.064550Z",
+  "updated_at": "2026-11-28T20:04:32.579247Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -69,5 +69,21 @@
       }
     ],
     "cloud_logging_matches_scoped_provider_ledger": true
+  },
+  "ordinary_public_launch": {
+    "status": "live",
+    "scope": "Normal authenticated production API and private image worker",
+    "signals": [
+      "Committed daily credits",
+      "Queue wait P95",
+      "Terminal failure ratio",
+      "Standard rate AI usage estimates",
+      "Unattributed provider calls"
+    ],
+    "initial_organic_new_jobs": 0,
+    "initial_failure_ratio": null,
+    "queries_verified": true,
+    "dashboard_visibility": "restricted project IAM",
+    "alerts_active": 2
   }
 }

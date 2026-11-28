@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:01:59.664127Z",
+  "updated_at": "2026-11-28T20:04:32.579247Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "owner_approval_required": false,
   "production_switch_performed": true,
@@ -973,8 +973,8 @@
   },
   "ordinary_public_launch": {
     "id": "ordinary-public-image-generation-launch",
-    "status": "provider_free_release_checks_passed",
-    "updated_at": "2026-11-28T20:01:59.664127Z",
+    "status": "public_generation_live",
+    "updated_at": "2026-11-28T20:04:32.579247Z",
     "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
     "verified": {
       "historical_pending_images_held": 1508,
@@ -985,15 +985,30 @@
       "isolated_regression_subtests": 44,
       "models_verified_without_inference": true,
       "dashboard_covers_quota_queue_wait_failure_rate_and_cost": true,
-      "paid_synthetic_calls": 0
+      "paid_synthetic_calls": 0,
+      "ordinary_authenticated_generation_enabled": true,
+      "production_api_traffic_percent": 100,
+      "production_worker_traffic_percent": 100,
+      "production_scheduler_enabled": true,
+      "production_queue_running": true,
+      "first_automatic_scheduler_request_http": 200,
+      "historical_image_jobs_replayed": 0,
+      "historical_text_rows_changed": 0,
+      "initial_organic_new_image_jobs": 0,
+      "initial_organic_daily_quota_debits": 0,
+      "dashboard_queries_validated": true,
+      "production_alert_policies_enabled": 2,
+      "preflight_tags_removed": true
     },
     "failures": [
       "The first worker deployment exceeded the Cloud Run traffic-tag length limit. A shorter tag staged the same image at zero traffic.",
       "An initial probe invocation used the host interpreter without dependencies. The workspace interpreter completed the native identity and read-only database probe."
     ],
     "unverified": [
-      "First natural production Scheduler cycle and organic metrics remain pending."
+      "The first production observation contained no organic new jobs. Organic queue percentiles, failure rate and usage cost need real traffic.",
+      "The cost graphs report usage-based estimates, with invoice reconciliation unavailable.",
+      "The ordinary App route uses the deployed authenticated-account allowance. Subscriber entitlements are not part of this launch acceptance."
     ],
-    "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
+    "next_action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
   }
 }

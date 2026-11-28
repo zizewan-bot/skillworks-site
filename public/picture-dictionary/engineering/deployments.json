@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T07:04:47.804385Z",
+  "updated_at": "2026-11-28T20:04:32.579247Z",
   "status": "published_docs_provider_free_acceptance_complete",
   "environments": {
     "backend_production": {
@@ -143,5 +143,13 @@
       "serving_api_traffic_changed": false
     }
   },
-  "note": "Only a new staging worker and paused queue were deployed; no real AI call or production API rollout."
+  "note": "Only a new staging worker and paused queue were deployed; no real AI call or production API rollout.",
+  "ordinary_public_launch": {
+    "status": "live",
+    "production_api_traffic_percent": 100,
+    "production_worker_traffic_percent": 100,
+    "automatic_dispatch_active": true,
+    "activated_at": "2026-11-28T20:02:36.659140+00:00",
+    "source_commit": "d20563fcc63b925dcd6b71c4c31df9e7333967ad"
+  }
 }
