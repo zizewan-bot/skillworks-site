@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:37:03.802292Z",
+  "updated_at": "2026-11-29T05:50:00.667734Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -704,7 +704,8 @@
       "financial_record_through": "2026-10-31"
     },
     "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
-    "read_only_app_store_connect_metadata_scope": "The live 1.0 build and both approved subscription products were checked. Proposed update metadata remains to be reviewed."
+    "read_only_app_store_connect_metadata_scope": "The live 1.0 build and both approved subscription products were checked. Proposed update metadata remains to be reviewed.",
+    "superseded_by": "app_store_submission_readiness"
   },
   "remaining_cost_closeout": {
     "status": "project_usage_and_available_statements_reconciled_partially",
@@ -736,8 +737,8 @@
   },
   "subscription_release_preflight": {
     "id": "wp12-subscription-update-and-price-review",
-    "status": "compatibility_candidate_local_acceptance_passed_release_held",
-    "updated_at": "2026-11-29T04:50:33.396604Z",
+    "status": "app_review_readiness_audit_complete_submission_held",
+    "updated_at": "2026-11-29T05:50:00.667734Z",
     "ios_commit": "61f5f7ff880e0ed86de89ab1e13b8674c4cee471",
     "work_package": "WP12",
     "existing_version_source": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
@@ -825,9 +826,13 @@
       "pricing": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions"
     },
     "remaining": [
-      "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior.",
-      "Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release.",
-      "Obtain separate owner confirmations for App Review submission and any price activation."
+      "Use the verified subscription candidate source as the baseline, complete the privacy and review checklist, then produce and validate a production-bound App Store distribution archive. Create/select the update draft and processed eligible build only when authorized.",
+      "Decide the production client/API pairing that preserves the two existing plans and subscriber access. The active API has no Apple verification environment or purchase-key file setting. The current Sandbox cancellation remains in effect.",
+      "Align the website policy, App Store privacy answers and bundled manifest with the final data flow. Document purchase-proof purpose, handling, retention or real-time disposal, and parent deletion/contact options. Verify identifiers, feedback, diagnostics, and third-party processor boundaries without collecting child data for the audit.",
+      "Add accessible Privacy Policy and Terms of Use links to the parent-gated in-app subscription area and make the matching links available in store metadata. Accurately describe the existing products and renewal terms without changing prices.",
+      "Replace the purchase-free listing claim. Prepare the update release notes and reviewer walkthrough for parent gate, both current subscriptions, restore, cached lookup, and local-data controls. Confirm review contact, final-build screenshots for both device families and encryption export answers.",
+      "Complete the new Shared Location and Dating and Relationships declarations when preparing the update. Reconcile the displayed Vision Pro availability switch with the Made for Kids eligibility note, and confirm intended platforms before changing anything.",
+      "China mainland is publicly listed despite the privacy policy saying it is excluded. App Store Connect shows both the Security Assessment and AI Generated or Synthetic Content items as Missing Info. Resolve intended territory scope and applicable declarations before submission; storefront changes require approval."
     ],
     "failures": [
       "App Store Connect did not have an authenticated browser tab during provenance review.",
@@ -1164,6 +1169,148 @@
       "sandbox_transactions_initiated": 0,
       "app_review_submitted": false,
       "retail_prices_changed": false
+    }
+  },
+  "app_store_submission_readiness": {
+    "status": "app_review_readiness_audit_complete_submission_held",
+    "at": "2026-11-29T05:50:00.667734Z",
+    "work_package": "WP12",
+    "builds": {
+      "public_app": "1.0 (14)",
+      "app_store_connect_1_0_1_builds": [
+        {
+          "build": 15,
+          "status": "Internal only / Testing",
+          "environment": "staging",
+          "eligible_for_public_review": false
+        }
+      ],
+      "build_16": {
+        "version": "1.0.1 (16)",
+        "app_store_distribution_signed": true,
+        "production_endpoint": true,
+        "privacy_manifest": true,
+        "iphoneos_sdk": "27.2",
+        "minimum_ios": "17.0",
+        "subscription_compatibility_implementation": false,
+        "uploaded": false
+      },
+      "build_17": {
+        "version": "1.0.1 (17)",
+        "subscription_candidate_baseline": true,
+        "local_acceptance_previous_result": "passed",
+        "app_store_distribution_archive_verified": false,
+        "uploaded": false
+      },
+      "public_review_candidate_selected": false,
+      "update_draft_visible": false,
+      "review_queue_update_visible": false
+    },
+    "active_api": {
+      "read_only_cloud_run_service_checks": true,
+      "ready_revision_receives_percent": 100,
+      "apple_verification_environment_configured": false,
+      "apple_purchase_key_file_setting_configured": false
+    },
+    "app_store_connect": {
+      "english_us_primary": true,
+      "iphone_screenshots_observed": 5,
+      "ipad_screenshots_observed": 5,
+      "existing_listing_promotes_subscription_and_says_no_in_app_purchases": true,
+      "existing_support_url_http": 200,
+      "existing_privacy_url_http": 200,
+      "privacy_choices_url_set": false,
+      "made_for_kids_age_range": "6–8",
+      "observed_rating": "4+ with regional variations",
+      "supported_territories_observed": 175,
+      "china_mainland_public_lookup_available": true,
+      "china_mainland_security_assessment": "Missing Info",
+      "china_mainland_ai_content": "Missing Info",
+      "eu_trader_status_declared": true,
+      "vision_pro_opt_in_displayed": true,
+      "previous_app_review_status": "Review Completed"
+    },
+    "privacy": {
+      "live_policy_purchase_free_claim": true,
+      "current_published_label_types": [
+        "Search History",
+        "Other Diagnostic Data",
+        "Other User Content",
+        "User ID"
+      ],
+      "candidate_manifest_types": [
+        "User ID",
+        "Device ID",
+        "Search History",
+        "Product Interaction"
+      ],
+      "manifest_required_reason_api": "UserDefaults CA92.1",
+      "tracking_in_manifest": false,
+      "candidate_sends_apple_signed_proof_to_backend": true,
+      "purchase_proof_retention_must_be_verified_before_label_decision": true,
+      "in_app_privacy_and_terms_links_found_in_candidate": false,
+      "non_exempt_encryption_flag_in_candidate_plist": null,
+      "public_policy_claims_china_mainland_excluded": true
+    },
+    "remaining": [
+      {
+        "id": "submission-build",
+        "priority": "release_blocker",
+        "detail": "Use the verified subscription candidate source as the baseline, complete the privacy and review checklist, then produce and validate a production-bound App Store distribution archive. Create/select the update draft and processed eligible build only when authorized."
+      },
+      {
+        "id": "paid-entitlement-pairing",
+        "priority": "release_blocker",
+        "detail": "Decide the production client/API pairing that preserves the two existing plans and subscriber access. The active API has no Apple verification environment or purchase-key file setting. The current Sandbox cancellation remains in effect."
+      },
+      {
+        "id": "privacy",
+        "priority": "release_blocker",
+        "detail": "Align the website policy, App Store privacy answers and bundled manifest with the final data flow. Document purchase-proof purpose, handling, retention or real-time disposal, and parent deletion/contact options. Verify identifiers, feedback, diagnostics, and third-party processor boundaries without collecting child data for the audit."
+      },
+      {
+        "id": "subscription-disclosure",
+        "priority": "release_blocker",
+        "detail": "Add accessible Privacy Policy and Terms of Use links to the parent-gated in-app subscription area and make the matching links available in store metadata. Accurately describe the existing products and renewal terms without changing prices."
+      },
+      {
+        "id": "listing-and-review",
+        "priority": "release_blocker",
+        "detail": "Replace the purchase-free listing claim. Prepare the update release notes and reviewer walkthrough for parent gate, both current subscriptions, restore, cached lookup, and local-data controls. Confirm review contact, final-build screenshots for both device families and encryption export answers."
+      },
+      {
+        "id": "age-and-platform",
+        "priority": "release_check",
+        "detail": "Complete the new Shared Location and Dating and Relationships declarations when preparing the update. Reconcile the displayed Vision Pro availability switch with the Made for Kids eligibility note, and confirm intended platforms before changing anything."
+      },
+      {
+        "id": "china-mainland",
+        "priority": "territory_decision",
+        "detail": "China mainland is publicly listed despite the privacy policy saying it is excluded. App Store Connect shows both the Security Assessment and AI Generated or Synthetic Content items as Missing Info. Resolve intended territory scope and applicable declarations before submission; storefront changes require approval."
+      }
+    ],
+    "sources": {
+      "apple_sdk_requirements": "https://developer.apple.com/app-store/submitting/",
+      "apple_internal_only_builds": "https://developer.apple.com/tutorials/develop-in-swift/test-your-beta-app",
+      "apple_app_privacy": "https://developer.apple.com/app-store/app-privacy-details/",
+      "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+      "apple_subscription_disclosures": "https://developer.apple.com/app-store/subscriptions/",
+      "apple_age_rating_release_note": "https://developer.apple.com/help/app-store-connect/release-notes/",
+      "apple_regional_compliance": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information",
+      "privacy_policy": "https://picturedictionary.skillworks.dev/privacy/",
+      "support": "https://picturedictionary.skillworks.dev/support/",
+      "united_states_storefront": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+      "china_mainland_storefront": "https://apps.apple.com/cn/app/picture-dictionary-kids/id6777171592"
+    },
+    "sandbox_validation": "cancelled_by_owner; no new testing",
+    "production_changed": false,
+    "app_store_connect_writes": false,
+    "build_upload": false,
+    "app_review_submitted": false,
+    "retail_price_change": false,
+    "approval_gates": {
+      "app_review_submission": "separate owner confirmation",
+      "price_activation": "separate owner confirmation"
     }
   }
 }

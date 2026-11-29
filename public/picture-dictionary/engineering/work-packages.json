@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:37:03.802292Z",
+  "updated_at": "2026-11-29T05:50:00.667734Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "compatibility_candidate_local_acceptance_passed_release_held",
-      "remaining": "Sandbox cleanup completed and test iPhone restored in place. App Review submission and price activation require separate owner confirmations.",
+      "status": "app_review_readiness_audit_complete_submission_held",
+      "remaining": "Resolve the verified submission-build, paid entitlement pairing, privacy, listing and territory findings in current-state.json. Separate owner confirmation remains required before any review submission or price activation.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
