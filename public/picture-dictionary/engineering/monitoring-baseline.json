@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -281,5 +281,24 @@
     "new_image_jobs_since_public_opening": 0,
     "daily_debits_observed_in_database_since_public_opening": 0,
     "notes": "Missing organic task data remain null. Usage estimates do not represent invoices."
+  },
+  "closeout_production_observation": {
+    "at": "2026-11-29T02:34:30.913977+00:00",
+    "method": "Read-only PostgreSQL aggregate counts and anonymous production monitoring, last 24 hours",
+    "lookup_requests_estimated": 1.0,
+    "image_cache_hit_pct": 100.0,
+    "new_text_jobs_by_status": {},
+    "new_image_jobs": 0,
+    "daily_new_words_debited": 0,
+    "image_provider_calls": 0,
+    "queue_p95_ms": null,
+    "image_failure_pct": null,
+    "openai_estimate_usd": null,
+    "historical_image_pending_held": 1508,
+    "historical_text_pending_held": 7,
+    "historical_attempts": 0,
+    "release_scope_paid_test_calls": 0,
+    "production_runtime_changed": false,
+    "source": "https://glen.skillworks.dev/picture-dictionary/internal/operations"
   }
 }

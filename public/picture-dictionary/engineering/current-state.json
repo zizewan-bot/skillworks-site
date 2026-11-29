@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -47,9 +47,10 @@
     "WP10: Production rollout of the recoverable text job candidate."
   ],
   "not_completed": [
-    "Representative automatic production generation volumes for queue timing, failure rates and usage costs.",
-    "Text and provider invoice reconciliation and current-period infrastructure attribution.",
-    "Public App Store distribution and subscriber entitlements remain outside the verified scope."
+    "Organic new production generation and meaningful monitoring baselines.",
+    "Final November cloud statement and remaining provider attribution.",
+    "Production-targeted signed iOS build, required privacy declarations, Apple account-only checks and separate submission approval.",
+    "Subscription entitlement integration and lifecycle verification if selected for public release."
   ],
   "production_changed": true,
   "phase": "Production image and durable progressive text generation enabled",
@@ -641,5 +642,79 @@
       "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
     }
   },
-  "latest_candidate_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
+  "latest_candidate_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+  "app_store_public_release_preflight": {
+    "status": "preflight_verified_submission_blocked",
+    "subscription_entitlement": "blocked_missing_end_to_end_integration",
+    "isolated_tests_passed": 14,
+    "tested_free_allowance": true,
+    "tested_forged_subscription_header_denied_at_free_limit": true,
+    "positive_subscription_lifecycle_test": "unavailable_no_storekit_transaction_client_server_receipt_endpoint_or_entitlement_model",
+    "public_submission_performed": false,
+    "new_apple_upload_performed": false,
+    "read_only_app_store_connect_metadata_verified": false,
+    "verification": {
+      "existing_internal_testflight_version": "1.0.1 (15)",
+      "existing_internal_testflight_points_to": "staging",
+      "unsigned_local_release_preflight": "passed",
+      "unsigned_local_version": "1.0 (8)",
+      "unsigned_local_release_points_to": "production",
+      "toolchain": "Xcode 27.2 / iOS 27.2 SDK, iOS 17 deployment target",
+      "privacy_support_pages_http": 200
+    },
+    "submission_blockers": [
+      "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
+      "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
+      "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
+      "Decide the first public release scope. If it includes subscriptions, implement and test StoreKit purchase, restore, renewal, expiry and revocation with server-side verified entitlements and the parental controls required for the selected category."
+    ],
+    "release_policy_conflict": "Existing product privacy text specifies a purchase-free v1; the broader backlog lists subscriptions. The owner must choose the intended public-release scope before review.",
+    "approval_required_before_app_store_submission": true,
+    "sources": {
+      "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
+      "apple_first_iap": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase",
+      "apple_privacy_manifest": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+      "apple_required_reason_api": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+      "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
+      "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
+      "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+      "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "failures": [
+      "App Store Connect redirected to sign-in; current account-only metadata was not inspected.",
+      "The browser did not return the CSV download path. The downloaded report was recovered locally and its service sum matched the report."
+    ],
+    "assumptions": [
+      "Public privacy copy and Apple privacy declarations have not been re-signed off against the anonymous backend operational data.",
+      "Tests used isolated PostgreSQL and substitutes rather than StoreKit or real paid services."
+    ]
+  },
+  "remaining_cost_closeout": {
+    "status": "project_usage_and_available_statements_reconciled_partially",
+    "sources": {
+      "google_cloud_costs": "https://docs.cloud.google.com/billing/docs/how-to/cost-table",
+      "google_cloud_statements": "https://docs.cloud.google.com/billing/docs/how-to/get-invoice",
+      "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
+      "apple_first_iap": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase",
+      "apple_privacy_manifest": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+      "apple_required_reason_api": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+      "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
+      "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
+      "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+      "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "verified": [
+      "October Google Cloud project charges matched the retained statement and filtered Cost table.",
+      "November Google Cloud project-only report was exported and the unrounded service rows summed exactly to its total.",
+      "Managed PostgreSQL is accounted for in the Cloud SQL line once.",
+      "OpenAI project usage was verified on Analytics; organization prepayments were verified separately and excluded from project consumption.",
+      "The current Cloudinary product environment is on the Free plan; no matching 2026 bill was visible."
+    ],
+    "outstanding": [
+      "Final November Google Cloud statement after month close.",
+      "OpenAI prepayment-to-project allocation and per-task text attribution.",
+      "Any Cloudinary invoice amount outside the visible account or period remains unverified."
+    ],
+    "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
+  }
 }

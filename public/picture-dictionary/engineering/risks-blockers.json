@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "open",
   "items": [
     {
@@ -149,6 +149,15 @@
       "Organic text completions, queue latency, failure rate and usage-based cost need production samples.",
       "An interrupted request may still incur provider billing without returning usage.",
       "Keep managed rows fenced during any rollback and preserve the historical cutoff."
+    ]
+  },
+  "app_store_public_release": {
+    "status": "preflight_verified_submission_blocked",
+    "open": [
+      "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
+      "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
+      "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
+      "Decide the first public release scope. If it includes subscriptions, implement and test StoreKit purchase, restore, renewal, expiry and revocation with server-side verified entitlements and the parental controls required for the selected category."
     ]
   }
 }

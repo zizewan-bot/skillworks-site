@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "in_progress",
   "packages": [
     {
@@ -28,15 +28,15 @@
     {
       "id": "WP03",
       "title": "Shared iOS connection recovery",
-      "status": "internal_testflight_device_acceptance_complete",
-      "remaining": "Public App Store distribution and subscriber entitlements remain unverified.",
+      "status": "internal_testflight_passed_public_preflight_blocked",
+      "remaining": "See App Store public-release preflight and choose purchase-free v1 or subscription scope.",
       "evidence": "tests.json"
     },
     {
       "id": "WP04",
       "title": "Anonymous operations and costs",
-      "status": "production_monitoring_live_reconciliation_partial",
-      "remaining": "Anonymous operations and archived Google Cloud reconciliation are documented. Current provider and platform invoice attribution remain incomplete.",
+      "status": "current_project_usage_verified_invoice_attribution_partial",
+      "remaining": "November final Cloud statement and remaining OpenAI invoice allocation.",
       "evidence": "costs.json"
     },
     {
@@ -77,6 +77,13 @@
       "remaining": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives.",
       "evidence": "tests.json",
       "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
+    },
+    {
+      "id": "WP11",
+      "title": "Billing closeout and App Store public-release preflight",
+      "status": "preflight_verified_submission_blocked",
+      "remaining": "Choose the public-release scope, resolve recorded release blockers, then request approval before submitting.",
+      "evidence": "tests.json"
     }
   ]
 }

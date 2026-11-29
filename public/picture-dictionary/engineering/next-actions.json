@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -121,5 +121,11 @@
       "initial_attempt_rolled_back_before_traffic_shift": true,
       "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
     }
+  },
+  "app_store_public_release": {
+    "status": "preflight_verified_submission_blocked",
+    "approval_gate": true,
+    "action": "Confirm purchase-free v1 or a subscription-containing release. Resolve the relevant preflight blockers before asking for formal submission approval.",
+    "evidence": "tests.json"
   }
 }

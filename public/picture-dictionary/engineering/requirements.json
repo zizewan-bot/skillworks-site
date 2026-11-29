@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-23T06:56:02.185649Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "approved",
   "preserve": [
     "existing vocabulary",
@@ -19,5 +19,6 @@
     "durable job can recover after worker interruption",
     "bounded retries and attributable provider calls",
     "no private data in public documentation"
-  ]
+  ],
+  "public_release_scope_reconciliation": "Existing product privacy text specifies a purchase-free v1; the broader backlog lists subscriptions. The owner must choose the intended public-release scope before review."
 }

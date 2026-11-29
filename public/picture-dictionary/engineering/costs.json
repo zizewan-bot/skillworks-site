@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:36:51.698929Z",
   "status": "partial",
   "actual_billing_usd": null,
   "estimated_cost_usd": null,
@@ -173,7 +173,7 @@
     ]
   },
   "monthly_reconciliation": {
-    "status": "google_cloud_reconciled_other_providers_pending",
+    "status": "october_cloud_reconciled_november_project_usage_verified_provider_allocation_partial",
     "target": "2026-10",
     "evidence_available": [
       "Published rate usage estimates for covered OpenAI calls"
@@ -185,15 +185,15 @@
       "Accessible BigQuery project search found no datasets in six projects and could not list one project."
     ],
     "blockers": [
-      "Supplier statements for OpenAI and Cloudinary are not available in the current session."
+      "November Google Cloud final statement pending month close; OpenAI organization credit invoices do not establish project-level invoice attribution."
     ],
     "actual_invoice_amounts_verified": true,
     "reconciliation_complete": false,
     "actual_invoices": {
-      "openai": "pending",
+      "openai": "organization_prepaid_invoices_verified_project_allocation_pending",
       "google_cloud": "reconciled",
-      "cloudinary": "pending",
-      "postgresql": "pending_independent_supplier_confirmation"
+      "cloudinary": "free_current_environment_no_matching_2026_document_visible",
+      "postgresql": "managed_cloud_sql_counted_under_google_cloud"
     },
     "google_cloud": {
       "scope": "Google Cloud only",
@@ -215,5 +215,33 @@
     "organic_openai_estimate_usd": null,
     "text_billing_attribution": "unreconciled",
     "note": "Empty usage estimates require organic task samples; this is not an infrastructure or provider invoice."
+  },
+  "closeout_current_month": {
+    "status": "project_usage_and_available_statements_reconciled_partially",
+    "sources": {
+      "google_cloud_costs": "https://docs.cloud.google.com/billing/docs/how-to/cost-table",
+      "google_cloud_statements": "https://docs.cloud.google.com/billing/docs/how-to/get-invoice",
+      "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
+      "apple_first_iap": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase",
+      "apple_privacy_manifest": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+      "apple_required_reason_api": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+      "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
+      "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
+      "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+      "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "verified": [
+      "October Google Cloud project charges matched the retained statement and filtered Cost table.",
+      "November Google Cloud project-only report was exported and the unrounded service rows summed exactly to its total.",
+      "Managed PostgreSQL is accounted for in the Cloud SQL line once.",
+      "OpenAI project usage was verified on Analytics; organization prepayments were verified separately and excluded from project consumption.",
+      "The current Cloudinary product environment is on the Free plan; no matching 2026 bill was visible."
+    ],
+    "outstanding": [
+      "Final November Google Cloud statement after month close.",
+      "OpenAI prepayment-to-project allocation and per-task text attribution.",
+      "Any Cloudinary invoice amount outside the visible account or period remains unverified."
+    ],
+    "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
   }
 }
