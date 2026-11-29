@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:45:16.365187Z",
+  "updated_at": "2026-11-29T04:50:33.396604Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,13 +88,14 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "signed_preflight_held_subscriber_compatibility_unverified",
-      "remaining": "Recover the original Build 14 source snapshot or a release revision with verifiable archive provenance before testing the shipped subscription integration. Separate owner approval is required for review submission and price activation.",
+      "status": "compatibility_candidate_local_acceptance_passed_release_held",
+      "remaining": "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior. Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release. Obtain separate owner confirmations for App Review submission and any price activation.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
       "verified_live_build": "1.0 (14)",
-      "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups"
+      "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
+      "compatibility_candidate": "1.0.1 (17)"
     }
   ]
 }

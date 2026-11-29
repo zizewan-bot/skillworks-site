@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:45:16.365187Z",
+  "updated_at": "2026-11-29T04:50:33.396604Z",
   "status": "in_progress",
   "version": "1.1.0",
   "url": "https://skillworks.dev/picture-dictionary/engineering/manifest.json",
@@ -19,7 +19,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/architecture.json",
       "path": "architecture.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T01:28:11.853859Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "source_and_staging_verified"
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/work-packages.json",
       "path": "work-packages.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:45:16.365187Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "in_progress"
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/risks-blockers.json",
       "path": "risks-blockers.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T02:58:28.263446Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "open"
     },
     {
@@ -75,7 +75,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/current-state.json",
       "path": "current-state.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:45:16.365187Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "production_image_and_durable_text_live"
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/next-actions.json",
       "path": "next-actions.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:45:16.365187Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "production_live_verified"
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/tests.json",
       "path": "tests.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:45:16.365187Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "provider_free_staging_verified"
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/timeline.jsonl",
       "path": "timeline.jsonl",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:45:16.365187Z",
+      "updated_at": "2026-11-29T04:50:33.396604Z",
       "status": "append_only"
     },
     {

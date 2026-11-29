@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:45:16.365187Z",
+  "updated_at": "2026-11-29T04:50:33.396604Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,19 +123,18 @@
     }
   },
   "app_store_public_release": {
-    "status": "public_update_blocked_subscriber_compatibility_unverified",
+    "status": "compatibility_candidate_local_acceptance_passed_release_held",
     "approval_gate": true,
-    "action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+    "action": "Verify the paired signed Apple Sandbox path and finish submission metadata, then request formal submission approval.",
     "evidence": "tests.json"
   },
   "subscription_update_release": {
-    "status": "signed_preflight_held_subscriber_compatibility_unverified",
+    "status": "compatibility_candidate_local_acceptance_passed_release_held",
     "approval_gate": true,
     "remaining": [
-      "Recover the original Build 14 source snapshot or a release revision with verifiable archive provenance before testing the shipped subscription integration.",
-      "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
-      "Review final privacy disclosures against the exact candidate and any purchases implementation.",
-      "Obtain owner approval for formal submission and separate approval before changing published prices."
+      "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior.",
+      "Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release.",
+      "Obtain separate owner confirmations for App Review submission and any price activation."
     ],
     "evidence": "tests.json",
     "approval_gates": {
@@ -143,6 +142,7 @@
       "app_store_price_activation": "separate_owner_confirmation_required"
     },
     "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
-    "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups"
+    "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
+    "compatibility_candidate": "1.0.1 (17)"
   }
 }

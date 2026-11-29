@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:45:16.365187Z",
+  "updated_at": "2026-11-29T04:50:33.396604Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3422,6 +3422,83 @@
         "price_changed": false
       },
       "blocking": "Recover the original Build 14 source snapshot or a release revision with verifiable archive provenance before testing the shipped subscription integration."
+    },
+    {
+      "id": "wp12-subscription-compatibility-candidate-17-local",
+      "status": "compatibility_candidate_local_acceptance_passed_release_held",
+      "at": "2026-11-29T04:50:33.396604Z",
+      "verified": {
+        "status": "compatibility_candidate_local_acceptance_passed_release_held",
+        "at": "2026-11-29T04:50:33.396604Z",
+        "work_package": "WP12",
+        "candidate": {
+          "marketing_version": "1.0.1",
+          "build": "17",
+          "built_for": "iOS simulator",
+          "production_deployed": false
+        },
+        "coverage": "Compatibility candidate sources with the existing monthly and annual product identifiers in Xcode local StoreKit. The released Build 14 binary and actual subscriber accounts were outside this validation.",
+        "storekit_runtime": "iOS 27.2 (24B91016s)",
+        "storekit_local_tests": {
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "monthly": [
+            "existing_subscriber_access_without_repurchase",
+            "purchase",
+            "restore",
+            "renewal",
+            "expiry",
+            "revocation"
+          ],
+          "annual": [
+            "existing_subscriber_access_without_repurchase",
+            "purchase",
+            "restore",
+            "renewal",
+            "expiry",
+            "revocation"
+          ],
+          "prior_transaction_without_app_account_token": true,
+          "same_original_transaction_chain_on_restore_and_renewal": true,
+          "purchase_confirmation": "Xcode StoreKitTest; candidate handled the verified result. Native App Store purchase sheet was outside the final test."
+        },
+        "api_tests": {
+          "passed": 8,
+          "failed": 0,
+          "environment": "isolated local PostgreSQL, Apple trust and server responses simulated",
+          "verified": [
+            "both plans bypass only the five-new-word daily quota",
+            "five-word free allowance and cached lookups still work",
+            "billing grace remains eligible",
+            "current proof required after renewal",
+            "invalid, expired, revoked, billing-retry and unrelated-chain proofs do not grant premium",
+            "temporary verification failure does not debit the free allowance"
+          ],
+          "provider_calls_in_subscription_cases": 0
+        },
+        "app_bundle": {
+          "isolated_loopback_build_verified": true,
+          "privacy_manifest_present": true
+        },
+        "apple_sandbox_end_to_end": "pending",
+        "paid_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_store_upload": false,
+        "app_review_submitted": false,
+        "price_changed": false
+      },
+      "failures": [
+        "Initial candidate fixture builds failed on an ambiguous SwiftUI/StoreKit type and a missing testability setting; fixed before the passing run.",
+        "The first local StoreKit run hit a first-entitlement race and a system purchase-confirmation wait for the monthly test. The verified rerun waits for entitlement propagation and uses StoreKitTest for confirmation.",
+        "An intervening test-host launch terminated before connecting. The final result was captured on a dedicated iOS 27.2 simulator."
+      ],
+      "remaining": [
+        "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior.",
+        "Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release.",
+        "Obtain separate owner confirmations for App Review submission and any price activation."
+      ]
     }
   ]
 }

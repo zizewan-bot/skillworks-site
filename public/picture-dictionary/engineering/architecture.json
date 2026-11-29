@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T04:50:33.396604Z",
   "status": "source_and_staging_verified",
   "current": [
     "SwiftUI iOS with local learning history",
@@ -32,5 +32,14 @@
     "follow_up": "Commit completed text and any image outbox row in the same transaction.",
     "cutoff": "An explicit new-job UTC boundary excludes all previously pending text.",
     "legacy_clients": "Older synchronous clients read managed pending entries without restarting their background completion."
+  },
+  "subscription_compatibility_candidate": {
+    "status": "compatibility_candidate_local_acceptance_passed_release_held",
+    "as_of": "2026-11-29T04:50:33.396604Z",
+    "client": "StoreKit verified current entitlements use the existing two product identifiers. The parent gate precedes purchase, restore and subscription management.",
+    "api": "The candidate checks signed purchase proofs over HTTPS against the current original transaction chain. Only active or verified billing-grace subscriptions bypass the daily five-new-word limit. Service limits still apply.",
+    "isolation": "The local StoreKit host compiles the candidate store directly. PostgreSQL route tests replace Apple network verification at the boundary.",
+    "migration_required": false,
+    "runtime_release": "held"
   }
 }
