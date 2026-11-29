@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:36:51.698929Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -300,5 +300,17 @@
     "release_scope_paid_test_calls": 0,
     "production_runtime_changed": false,
     "source": "https://glen.skillworks.dev/picture-dictionary/internal/operations"
+  },
+  "subscription_release_read_only_observation": {
+    "at": "2026-11-29T02:49:00.938135+00:00",
+    "runtime_unchanged": true,
+    "queue": "RUNNING",
+    "scheduler": "ENABLED",
+    "historical_image_rows_held": 1508,
+    "historical_text_rows_held": 7,
+    "historical_jobs_replayed": false,
+    "new_text_jobs_by_status": {},
+    "new_image_jobs": 0,
+    "paid_test_calls": 0
   }
 }

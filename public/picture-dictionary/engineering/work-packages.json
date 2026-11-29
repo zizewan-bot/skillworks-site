@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:41:12.025205Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "in_progress",
   "packages": [
     {
@@ -83,6 +83,13 @@
       "title": "Billing closeout and App Store public-release preflight",
       "status": "public_update_blocked_subscriber_compatibility_unverified",
       "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+      "evidence": "tests.json"
+    },
+    {
+      "id": "WP12",
+      "title": "Subscriber continuity, signed update preflight and pricing review",
+      "status": "signed_preflight_held_subscriber_compatibility_unverified",
+      "remaining": "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
       "evidence": "tests.json"
     }
   ]

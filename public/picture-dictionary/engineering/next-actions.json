@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:41:12.025205Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -126,6 +126,17 @@
     "status": "public_update_blocked_subscriber_compatibility_unverified",
     "approval_gate": true,
     "action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+    "evidence": "tests.json"
+  },
+  "subscription_update_release": {
+    "status": "signed_preflight_held_subscriber_compatibility_unverified",
+    "approval_gate": true,
+    "remaining": [
+      "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
+      "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
+      "Review final privacy disclosures against the exact candidate and any purchases implementation.",
+      "Obtain owner approval for formal submission and separate approval before changing published prices."
+    ],
     "evidence": "tests.json"
   }
 }

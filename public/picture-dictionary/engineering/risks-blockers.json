@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:41:12.025205Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "open",
   "items": [
     {
@@ -160,5 +160,15 @@
       "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
       "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
     ]
+  },
+  "subscription_update": {
+    "status": "signed_preflight_held_subscriber_compatibility_unverified",
+    "open": [
+      "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
+      "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
+      "Review final privacy disclosures against the exact candidate and any purchases implementation.",
+      "Obtain owner approval for formal submission and separate approval before changing published prices."
+    ],
+    "note": "Signed preflight is held before upload."
   }
 }

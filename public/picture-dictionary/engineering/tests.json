@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:41:12.025205Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3209,6 +3209,108 @@
         "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
         "historical_archive_evidence": "Local historical production candidate 1.0 (11) also has no direct StoreKit linkage or imports. App Store public lookup gives version 1.0 but not its build number; the archive-to-store mapping remains unverified."
       }
+    },
+    {
+      "id": "wp12-subscription-update-and-price-review",
+      "status": "signed_preflight_held_subscriber_compatibility_unverified",
+      "updated_at": "2026-11-29T02:58:28.263446Z",
+      "ios_commit": "61f5f7ff880e0ed86de89ab1e13b8674c4cee471",
+      "work_package": "WP12",
+      "existing_version_source": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+      "existing_public_version": "1.0",
+      "approved_public_build_number_verified": false,
+      "existing_products": [
+        "Monthly Premium",
+        "Yearly Premium"
+      ],
+      "known_git_branches": [
+        "main",
+        "codex/picture-dictionary-reliability"
+      ],
+      "search_result": "No subscription implementation found in the inspected source or direct StoreKit link in 11 retained archives or four cached build products. Historical 1.0 (11) is labelled a production candidate only. The old build cache references a source location no longer present. The paired iPhone contains internal TestFlight 1.0.1 (15).",
+      "existing_products_and_entitlements_preserved_on_live_service": true,
+      "isolated_platform_fixture": {
+        "status": "blocked_local_storekit_transaction_not_confirmed",
+        "fixture_environment": "Independent fixture app with synthetic monthly/yearly identifiers, iOS Simulator 26.5, Xcode 27.2",
+        "stages": [
+          {
+            "mode": "CLI",
+            "tests_passed": 0,
+            "skipped": 2,
+            "reason": "SKTestSession configuration save failed with SKInternalErrorDomain Code=3. Synthetic products were unavailable, so the app did not attempt a purchase."
+          },
+          {
+            "mode": "Xcode IDE preload and test",
+            "tests_passed": 0,
+            "failed": 2,
+            "reason": "The two fixture products appeared, but both local SKTestSession buys returned notEntitled."
+          },
+          {
+            "mode": "Xcode IDE in-app test API",
+            "verified_transactions": 0,
+            "reason": "The dedicated simulator did not return a verified local transaction before the run was stopped."
+          }
+        ],
+        "purchase": "unverified",
+        "restore": "unverified",
+        "renewal": "unverified",
+        "expiry": "unverified",
+        "revocation": "unverified",
+        "real_app_store_purchases": 0,
+        "paid_ai_calls": 0,
+        "live_products_modified": false,
+        "additional_failures": [
+          "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
+        ],
+        "vendor_issue": "https://developer.apple.com/forums/thread/826971"
+      },
+      "backend_isolation_tests_passed": 14,
+      "original_subscriber_purchase_restore_renewal_expiry_and_revocation_verified": false,
+      "verified_signed_preflight": {
+        "version": "1.0.1",
+        "build": "16",
+        "production_endpoint_verified": true,
+        "signed_with_apple_distribution": true,
+        "privacy_manifest_bundled": true,
+        "privacy_reason": "CA92.1",
+        "app_store_upload_performed": false,
+        "candidate_disposition": "Hold for subscriber compatibility and final privacy review."
+      },
+      "pricing_review": {
+        "status": "recommendation_only",
+        "changes_applied": false,
+        "policy": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions",
+        "owner_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
+      },
+      "production_observation": {
+        "at": "2026-11-29T02:49:00.938135+00:00",
+        "runtime_unchanged": true,
+        "queue": "RUNNING",
+        "scheduler": "ENABLED",
+        "historical_image_rows_held": 1508,
+        "historical_text_rows_held": 7,
+        "historical_jobs_replayed": false,
+        "new_text_jobs_by_status": {},
+        "new_image_jobs": 0,
+        "paid_test_calls": 0
+      },
+      "formal_submission_requires_owner_confirmation": true,
+      "sources": {
+        "storekit_local_testing": "https://developer.apple.com/documentation/xcode/setting-up-storekit-testing-in-xcode",
+        "privacy_required_reason": "https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype",
+        "pricing": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions"
+      },
+      "remaining": [
+        "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
+        "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
+        "Review final privacy disclosures against the exact candidate and any purchases implementation.",
+        "Obtain owner approval for formal submission and separate approval before changing published prices."
+      ],
+      "failures": [
+        "App Store Connect did not have an authenticated browser tab during provenance review.",
+        "First isolated StoreKit fixture compile rejected the refund transaction identifier type; corrected to UInt.",
+        "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
+      ]
     }
   ]
 }

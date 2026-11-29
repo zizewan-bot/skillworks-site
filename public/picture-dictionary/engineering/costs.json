@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "partial",
   "actual_billing_usd": null,
   "estimated_cost_usd": null,
@@ -245,5 +245,11 @@
     ],
     "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json",
     "internal_apple_settlement_record": "https://glen.skillworks.dev/picture-dictionary/internal/cumulative-finances.json"
+  },
+  "subscription_price_review": {
+    "status": "recommendation_only",
+    "changes_applied": false,
+    "policy": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions",
+    "owner_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
   }
 }

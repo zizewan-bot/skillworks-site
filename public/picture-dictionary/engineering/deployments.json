@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
   "status": "published_docs_provider_free_acceptance_complete",
   "environments": {
     "backend_production": {
@@ -223,5 +223,15 @@
     "rollback": null,
     "initial_attempt_rolled_back_before_traffic_shift": true,
     "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
+  },
+  "subscription_update_ios_preflight": {
+    "version": "1.0.1",
+    "build": "16",
+    "production_endpoint_verified": true,
+    "signed_with_apple_distribution": true,
+    "privacy_manifest_bundled": true,
+    "privacy_reason": "CA92.1",
+    "app_store_upload_performed": false,
+    "candidate_disposition": "Hold for subscriber compatibility and final privacy review."
   }
 }
