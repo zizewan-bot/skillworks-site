@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:26:02.721782Z",
+  "updated_at": "2026-11-29T07:55:43.595052Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -134,16 +134,17 @@
     "privacy_identity_trace_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
     "privacy_managed_guardian_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
     "privacy_build19_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
-    "privacy_operator_handoff_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json"
+    "privacy_operator_handoff_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+    "mainland_china_scope": "excluded_from_next_update_pending_authorized_storefront_setup",
+    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json"
   },
   "subscription_update_release": {
-    "status": "privacy_review_documented_release_held",
+    "status": "production_subscription_candidate_ready_apple_credential_pending",
     "approval_gate": true,
     "remaining": [
-      "Approve and implement bounded retention and parent request handling for server-side identifiers, quota, feedback and legacy lookup records. Verify downstream deletion and the actual processor controls.",
-      "Verify the upstream boundary for potentially identifying child input, provider terms and data controls. Reconcile the privacy policy and App Store answers against the final app and backend, including purchase-proof persistence and exact manifest selections.",
-      "Confirm production subscription credentials, existing and legacy client continuity, and an approved rollout. The production verifier is unconfigured.",
-      "Resolve China mainland AI declaration and filing or authorization, security assessment proof, APP/ICP status, delivered asset labels, and applicable child privacy or transfer controls. Hold current territories."
+      "Restore Apple authentication and identify an active authorized In-App Purchase production key or ask for action-time authorization to generate a dedicated one if unavailable. Securely bind the key and issuer details to a zero-traffic Cloud Run revision, then verify before serving requests.",
+      "Verify the paired app production path and legacy subscriber continuity. Build 14 original source remains unavailable. The live offering retains the existing Apple products, prices, restoration and entitlements.",
+      "Resolve the previously recorded privacy and actual guardian operations evidence for the public update. China mainland is excluded from the requested update, so its filing work is removed from this release scope."
     ],
     "evidence": "tests.json",
     "approval_gates": {
@@ -154,6 +155,7 @@
     "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
     "compatibility_candidate": "1.0.1 (17)",
     "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
-    "apple_sandbox_next_actions": []
+    "apple_sandbox_next_actions": [],
+    "production_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json"
   }
 }

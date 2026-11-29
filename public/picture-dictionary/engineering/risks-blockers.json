@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:26:02.721782Z",
+  "updated_at": "2026-11-29T07:55:43.595052Z",
   "status": "open",
   "items": [
     {
@@ -162,12 +162,11 @@
     ]
   },
   "subscription_update": {
-    "status": "privacy_review_documented_release_held",
+    "status": "production_subscription_candidate_ready_apple_credential_pending",
     "open": [
-      "Approve and implement bounded retention and parent request handling for server-side identifiers, quota, feedback and legacy lookup records. Verify downstream deletion and the actual processor controls.",
-      "Verify the upstream boundary for potentially identifying child input, provider terms and data controls. Reconcile the privacy policy and App Store answers against the final app and backend, including purchase-proof persistence and exact manifest selections.",
-      "Confirm production subscription credentials, existing and legacy client continuity, and an approved rollout. The production verifier is unconfigured.",
-      "Resolve China mainland AI declaration and filing or authorization, security assessment proof, APP/ICP status, delivered asset labels, and applicable child privacy or transfer controls. Hold current territories."
+      "Restore Apple authentication and identify an active authorized In-App Purchase production key or ask for action-time authorization to generate a dedicated one if unavailable. Securely bind the key and issuer details to a zero-traffic Cloud Run revision, then verify before serving requests.",
+      "Verify the paired app production path and legacy subscriber continuity. Build 14 original source remains unavailable. The live offering retains the existing Apple products, prices, restoration and entitlements.",
+      "Resolve the previously recorded privacy and actual guardian operations evidence for the public update. China mainland is excluded from the requested update, so its filing work is removed from this release scope."
     ],
     "note": "Apple Sandbox was cancelled by the owner. The current review status is based on the read-only App Store Connect, artifact, policy and Cloud Run audit.",
     "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
@@ -232,6 +231,7 @@
         "Confirm OpenAI abuse-monitoring settings and Cloudinary account CDN requests, IP processing and historic backups. Cloudinary #398787 still contains its receipt only in the consulted thread. The earlier OpenAI escalation was already recorded; the Help Center tab was unavailable in this follow-up and no matching reply was in the connected mailbox.",
         "Once processor and operational settings are established, finalize the written privacy policy, App Store privacy matrix and candidate manifest against the paired release. The previously passed managed trace and Build 19 diagnostic evidence remain available. Keep regional and production subscription prerequisites under their prior approval gates."
       ]
-    }
+    },
+    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json"
   }
 }

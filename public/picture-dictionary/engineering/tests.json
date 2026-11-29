@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:26:02.721782Z",
+  "updated_at": "2026-11-29T07:55:43.595052Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -4147,6 +4147,43 @@
       },
       "failures": [
         "No new vendor reply was available. Existing signed app checksum matched."
+      ]
+    },
+    {
+      "id": "wp12-production-subscription-image-and-credential-preflight",
+      "at": "2026-11-29T07:55:43.595052Z",
+      "status": "production_subscription_candidate_ready_apple_credential_pending",
+      "verified": {
+        "status": "production_subscription_candidate_ready_apple_credential_pending",
+        "updated_at": "2026-11-29T07:55:43.595052Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "signed_iOS_build": 19,
+        "inherits_current_production_api_image": true,
+        "artifact_registry_digest_verified": true,
+        "synthetic_production_verifier_test_passed": true,
+        "quota_and_subscription_tests_passed": 9,
+        "production_verifier_environment_present": false,
+        "eligible_apple_key_in_approved_local_search_found": false,
+        "app_store_connect_login_required_for_active_key_list": true,
+        "production_candidate_deployed": false,
+        "production_traffic_changed": false,
+        "queue_scheduler_and_worker_changed": false,
+        "paid_ai_or_apple_test_purchases": 0,
+        "sandbox_run": false,
+        "historical_backlog_replayed": false,
+        "existing_products_and_subscribers_change_requested": false,
+        "mainland_china_scope_for_update": "excluded_owner_direction",
+        "mainland_china_display_state_changed": false,
+        "app_store_submission_or_pricing_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Could not bind an actual Apple key because no authorized private key was found and Apple requires sign-in."
       ]
     }
   ]
