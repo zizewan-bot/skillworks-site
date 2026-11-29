@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:06:45.054625Z",
+  "updated_at": "2026-11-29T03:16:32.670553Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -868,6 +868,17 @@
     "separate_owner_gates": {
       "app_review_submission": true,
       "price_activation": true
+    },
+    "latest_browser_and_simulator_followup": {
+      "at": "2026-11-29T03:16:32.670553Z",
+      "delegated_browser_status": "visible_app_store_connect_profiles_redirect_to_apple_account_sign_in",
+      "app_store_connect_apps_page_visible": false,
+      "store_build_id_available": false,
+      "exact_monthly_and_yearly_product_ids_available": false,
+      "runtime": "iOS 27.2, build 24B91016s, iPhone Duo simulator",
+      "runtime_setup": "installed_from_apple; selected the variant-specific runtime identifier and its supported device",
+      "independent_synthetic_test_run": "started; result not yet established",
+      "next_owner_action": "Open the App Store Connect Apps page in the authenticated Chrome window and leave that actual app list tab available for read-only control."
     }
   }
 }
