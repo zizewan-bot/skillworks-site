@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:40:04.586668Z",
+  "updated_at": "2026-11-29T03:45:16.365187Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3370,6 +3370,58 @@
       },
       "blocking": "The original editable archive source tree and uploaded IPA were not located. The exact Git commit and binary identity remain unverified.",
       "evidence_scope": "App Store Connect and retained archive compiler artifacts. This audit did not exercise subscription transactions."
+    },
+    {
+      "id": "wp12-build-14-git-and-backup-source-recovery",
+      "status": "build_14_source_not_located_in_accessible_history_or_backups",
+      "at": "2026-11-29T03:45:16.365187Z",
+      "verified": {
+        "status": "build_14_source_not_located_in_accessible_history_or_backups",
+        "at": "2026-11-29T03:45:16.365187Z",
+        "verified_store_release": "1.0 (14)",
+        "github_reachable_history": {
+          "branches_checked": 2,
+          "main_commits": 65,
+          "reliability_branch_commits_including_main": 70,
+          "matching_archived_source_path_histories": 0,
+          "matching_files_on_branch_tips": 0,
+          "project_build_number_on_both_branch_tips": 8,
+          "release_tags": 0,
+          "github_releases": 0
+        },
+        "local_evidence": {
+          "local_git_matching_source_paths": 0,
+          "local_unreachable_git_objects_reported": 0,
+          "xcode_archives_inspected": 11,
+          "matching_build_14_xcode_archives": 0,
+          "zip_and_ipa_containers_inspected": 112,
+          "matching_source_or_build_14_ipa_containers": 0,
+          "time_machine_destination_configured": false,
+          "local_data_volume_snapshots": 0,
+          "original_source_tree_available": false,
+          "archive_compiler_evidence_retained": true
+        },
+        "exact_release_git_commit": null,
+        "subscription_lifecycle": {
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "subscription_product_periods": [
+          "P1M",
+          "P1Y"
+        ],
+        "subscription_test_scope": "Original app integration with both approved product identifiers; must run in an isolated StoreKit environment once source is verified.",
+        "prior_synthetic_fixture_result": "Both synthetic plans passed all five cases. Original Build 14 integration still awaits verification.",
+        "paid_tests": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "submitted_for_app_review": false,
+        "price_changed": false
+      },
+      "blocking": "Recover the original Build 14 source snapshot or a release revision with verifiable archive provenance before testing the shipped subscription integration."
     }
   ]
 }
