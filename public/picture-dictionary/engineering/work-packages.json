@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "updated_at": "2026-11-29T01:19:33.050182Z",
   "status": "in_progress",
   "packages": [
     {
@@ -73,8 +73,8 @@
     {
       "id": "WP10",
       "title": "Recoverable progressive text jobs",
-      "status": "isolated_verified_awaiting_owner_production_approval",
-      "remaining": "Obtain explicit approval for production release of the API and private worker.",
+      "status": "production_release_preflight",
+      "remaining": "Owner approved the candidate. Recheck the restore point and release prerequisites before changing the production runtime.",
       "evidence": "tests.json",
       "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
     }
