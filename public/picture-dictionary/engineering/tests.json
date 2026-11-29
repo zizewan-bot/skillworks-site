@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:50:00.667734Z",
+  "updated_at": "2026-11-29T06:15:54.303430Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3813,6 +3813,88 @@
           "price_activation": "separate owner confirmation"
         }
       }
+    },
+    {
+      "id": "wp12-build-18-local-app-store-export-and-drafts",
+      "status": "signed_build_18_and_review_drafts_ready_release_held",
+      "at": "2026-11-29T06:15:54.303430Z",
+      "verified": {
+        "status": "signed_build_18_and_review_drafts_ready_release_held",
+        "at": "2026-11-29T06:15:54.303430Z",
+        "work_package": "WP12",
+        "candidate_commit": "28bb49985ad40b7752b77ba2074abfb2af17ee6f",
+        "baseline": "build 17",
+        "build": {
+          "version": "1.0.1",
+          "build": 18,
+          "signed_local_export_verified": true,
+          "privacy_manifest_bundled": true,
+          "prior_product_ids_present": true,
+          "production_endpoint_bound": true,
+          "screenshot_fixture_excluded": true,
+          "uploaded": false
+        },
+        "changes": {
+          "parent_gate_precedes_legal_links": true,
+          "premium_entry_in_search_content": true,
+          "privacy_policy_url": "https://picturedictionary.skillworks.dev/privacy/",
+          "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "both_legal_urls_http_200": true,
+          "live_policy_text_replacement_is_draft": true
+        },
+        "drafts": {
+          "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
+          "local_bundle": "Picture-Dictionary-Kids-App-Review-Drafts.zip",
+          "prepared_documents": [
+            "01-store-listing-draft.md",
+            "02-privacy-policy-draft.md",
+            "03-app-privacy-label-draft.md",
+            "04-app-review-draft.md",
+            "05-subscription-api-rollout-plan.md",
+            "06-china-mainland-compliance.md",
+            "07-screenshot-draft-plan.md"
+          ],
+          "iphone_product_page_drafts": 3,
+          "iphone_reviewer_only": 2,
+          "ipad_compatibility_drafts": 2,
+          "candidate_captures": 7,
+          "capture_method": "Build 18 local simulator fixture with synthetic data; visual and dimension checks passed. The fixture is excluded from the signed IPA.",
+          "no_sandbox_account_or_transaction": true
+        },
+        "china_mainland": {
+          "public_listing_visible": true,
+          "observed_version": "1.0",
+          "app_store_connect_previous_read_only_status": "AIGC and Security Assessment Missing Info",
+          "authorization_filing_and_report_verified": false,
+          "app_declares_ai_generated_images_visibly": true,
+          "cloud_asset_tag_and_context_exist": true,
+          "served_file_implicit_label_conformance_verified": false,
+          "distribution_region_changed": false
+        },
+        "remaining": [
+          "Review and approve the draft public policy and App Store privacy answers after resolving data retention, processor handling, linkability and purchase-proof logging.",
+          "Settle China mainland AI filing/authorization, Security Assessment and ICP applicability while preserving current territory settings. No compliance documentation has been filed.",
+          "Review the proposed subscription backend pairing and its remaining release risk. The current live API has no Apple verification environment or purchase-key configuration. No Sandbox test is scheduled.",
+          "Close reviewer-contact, export-compliance, new age rating answers, final media and submission-version selection after approval.",
+          "Keep App Review submission and price activation behind separate owner confirmations."
+        ],
+        "application_production_changed": false,
+        "paid_test_calls": 0,
+        "historical_backlog_replayed": false,
+        "app_store_connect_writes": false,
+        "submitted": false,
+        "price_activated": false,
+        "sandbox_status": "cancelled",
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Screenshot bootstrap on fresh simulators stalled in the boot-status wait. A narrower direct simulator workflow was used.",
+        "The first screenshot command used an unsupported simulator battery-status value. Retried with the documented accepted status.",
+        "The first launch stalled on both devices. The iPad recovered and a clean simulator restart recovered the iPhone. All draft captures were visually checked."
+      ]
     }
   ]
 }

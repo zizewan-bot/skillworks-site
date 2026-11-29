@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:50:00.667734Z",
+  "updated_at": "2026-11-29T06:15:54.303430Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,22 +123,21 @@
     }
   },
   "app_store_public_release": {
-    "status": "app_review_readiness_audit_complete_submission_held",
+    "status": "signed_build_18_and_review_drafts_ready_release_held",
     "approval_gate": true,
-    "action": "Resolve the owner-reviewed submission checklist in current-state.json. Hold App Review submission until separately confirmed.",
-    "evidence": "tests.json"
+    "action": "Review the filed drafts and resolve the gated production and compliance items before asking for submission approval.",
+    "evidence": "tests.json",
+    "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json"
   },
   "subscription_update_release": {
-    "status": "app_review_readiness_audit_complete_submission_held",
+    "status": "signed_build_18_and_review_drafts_ready_release_held",
     "approval_gate": true,
     "remaining": [
-      "Use the verified subscription candidate source as the baseline, complete the privacy and review checklist, then produce and validate a production-bound App Store distribution archive. Create/select the update draft and processed eligible build only when authorized.",
-      "Decide the production client/API pairing that preserves the two existing plans and subscriber access. The active API has no Apple verification environment or purchase-key file setting. The current Sandbox cancellation remains in effect.",
-      "Align the website policy, App Store privacy answers and bundled manifest with the final data flow. Document purchase-proof purpose, handling, retention or real-time disposal, and parent deletion/contact options. Verify identifiers, feedback, diagnostics, and third-party processor boundaries without collecting child data for the audit.",
-      "Add accessible Privacy Policy and Terms of Use links to the parent-gated in-app subscription area and make the matching links available in store metadata. Accurately describe the existing products and renewal terms without changing prices.",
-      "Replace the purchase-free listing claim. Prepare the update release notes and reviewer walkthrough for parent gate, both current subscriptions, restore, cached lookup, and local-data controls. Confirm review contact, final-build screenshots for both device families and encryption export answers.",
-      "Complete the new Shared Location and Dating and Relationships declarations when preparing the update. Reconcile the displayed Vision Pro availability switch with the Made for Kids eligibility note, and confirm intended platforms before changing anything.",
-      "China mainland is publicly listed despite the privacy policy saying it is excluded. App Store Connect shows both the Security Assessment and AI Generated or Synthetic Content items as Missing Info. Resolve intended territory scope and applicable declarations before submission; storefront changes require approval."
+      "Review and approve the draft public policy and App Store privacy answers after resolving data retention, processor handling, linkability and purchase-proof logging.",
+      "Settle China mainland AI filing/authorization, Security Assessment and ICP applicability while preserving current territory settings. No compliance documentation has been filed.",
+      "Review the proposed subscription backend pairing and its remaining release risk. The current live API has no Apple verification environment or purchase-key configuration. No Sandbox test is scheduled.",
+      "Close reviewer-contact, export-compliance, new age rating answers, final media and submission-version selection after approval.",
+      "Keep App Review submission and price activation behind separate owner confirmations."
     ],
     "evidence": "tests.json",
     "approval_gates": {
