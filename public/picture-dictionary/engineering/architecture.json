@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-23T07:16:06.542295Z",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
   "status": "source_and_staging_verified",
   "current": [
     "SwiftUI iOS with local learning history",
@@ -23,5 +23,14 @@
     "compatibility": "Existing Glen Google Access boundary, current signed owner validation; no extra member access, Glen business routes or credentials changed",
     "deployment": "dedicated Worker on new Picture Dictionary paths only",
     "glen_specification_version": 153
+  },
+  "progressive_text_recovery": {
+    "status": "isolated_verified_awaiting_owner_production_approval",
+    "write": "Commit one text job with the dictionary word and daily debit.",
+    "deliver": "Existing Scheduler dispatches through the authenticated private worker route using the same managed queue.",
+    "recover": "Database lease, fenced completion, persistent attempt budget and timed redispatch.",
+    "follow_up": "Commit completed text and any image outbox row in the same transaction.",
+    "cutoff": "An explicit new-job UTC boundary excludes all previously pending text.",
+    "legacy_clients": "Older synchronous clients read managed pending entries without restarting their background completion."
   }
 }

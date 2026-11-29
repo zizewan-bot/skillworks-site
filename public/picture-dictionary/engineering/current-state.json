@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
-  "status": "frozen_production_cutover_complete_delivery_held",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "status": "production_image_generation_live_text_release_pending",
   "agent": "codex/root",
   "read_first": [
     "manifest.json",
@@ -40,17 +40,19 @@
     "One production-credential canary passed image, vision and authenticated storage with production execution frozen. Exact temporary asset removed.",
     "Three synthetic samples passed with production provider credentials, assets cleaned, and production admission and delivery held.",
     "Ten synthetic samples passed with production provider credentials, assets cleaned, and production admission and delivery held.",
-    "Twenty-five synthetic samples passed with production provider credentials, assets cleaned, and production admission and delivery held."
+    "Twenty-five synthetic samples passed with production provider credentials, assets cleaned, and production admission and delivery held.",
+    "Ordinary authenticated image generation opened, automatic production Scheduler verified and historical work held.",
+    "Authenticated production operations dashboard and test alert delivery verified.",
+    "WP10: PostgreSQL outbox, process interruption, bounded retry, and scoped migration passed in isolation."
   ],
   "not_completed": [
-    "Real OpenAI/Cloudinary acceptance and controlled activation",
-    "Progressive text interruption durability",
-    "Complete text/provider/infrastructure billing attribution",
-    "External alert notification destination and full hosted usage dashboard",
-    "Production cutover prerequisites and explicit owner approval remain pending."
+    "Owner approval and production rollout of durable progressive text completion.",
+    "Representative automatic production generation volumes for queue timing, failure rates and usage costs.",
+    "Text and provider invoice reconciliation and current-period infrastructure attribution.",
+    "Public App Store distribution and subscriber entitlements remain outside the verified scope."
   ],
-  "production_changed": true,
-  "phase": "Live staging image sample and physical iPhone offline recovery accepted",
+  "production_changed": false,
+  "phase": "Image generation live; progressive text recovery verified in isolation",
   "code_commits": {
     "backend": "24c119f8cbad0068fb155c2d51015520a0818f16",
     "ios": "31ca2779c0a7fd54e63f49f3f8315d69709e097e"
@@ -62,9 +64,9 @@
     "restricted_records": "https://glen.skillworks.dev/picture-dictionary/internal/",
     "site_pr": "https://github.com/zizewan-bot/skillworks-site/pull/2"
   },
-  "production_change_scope": "New production worker, queue, scheduler, identities, read-only worker database binding, and notification preconfiguration. Legacy traffic and application rows unchanged.",
+  "production_change_scope": "This package published engineering records only. Application revisions, database, queue and Scheduler were unchanged.",
   "documentation_updated": true,
-  "latest_backend_code_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+  "latest_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
   "iphone_offline_recovery": {
     "id": "iphone-offline-recovery-owner-confirmed",
     "scope": "Physical iPhone offline recovery",
@@ -566,5 +568,40 @@
       ],
       "next_action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
     }
-  }
+  },
+  "durable_progressive_text": {
+    "id": "durable-progressive-text-recovery",
+    "work_package": "WP10",
+    "status": "isolated_verified_awaiting_owner_production_approval",
+    "updated_at": "2026-11-29T01:13:39.748820Z",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "verified": {
+      "postgresql": "PostgreSQL with independent disposable schemas and a restricted worker role",
+      "full_regression_tests": 145,
+      "full_regression_subtests": 44,
+      "dedicated_durable_text_tests": 7,
+      "real_worker_process_exit_and_restart": true,
+      "transport_scope": "Authenticated worker HTTP with local identity fixture and Cloud Tasks-compatible transport fixture",
+      "duplicate_lookup_quota_debits": 1,
+      "duplicate_lookup_text_jobs": 1,
+      "recovered_job_committed_image_outbox_rows": 1,
+      "first_delivery_before_lease_expiry_http": 503,
+      "worker_role_access_to_accounts_and_devices": false,
+      "live_real_provider_calls": 0,
+      "production_application_changed": false
+    },
+    "failures": [
+      "The first local image build selected the host platform for a Linux amd64 base. Rebuilding from the matching local base succeeded.",
+      "The first direct monitoring query omitted its access token. Retrying with the existing authorized read-only identity returned the 24-hour measures.",
+      "Source comparison found two telemetry modules deployed in production but missing on the candidate branch. The follow-up commit restored the exact deployed modules and their telemetry regression test."
+    ],
+    "unverified": [
+      "Candidate is unpublished to live application services. The new route has not received a real production Scheduler or Cloud Tasks delivery.",
+      "The isolated cases use substitute text output and a substitute token verifier; Google Cloud identity checks for the existing production queue were verified separately in the preceding launch.",
+      "An interrupted upstream provider call can have unknown billing. The claim consumes one bounded attempt even when the application receives no result.",
+      "No new production generation samples are available for queue latency, failure rate, or usage-based cost."
+    ],
+    "next_action": "Obtain explicit approval for production release of the API and private worker."
+  },
+  "latest_candidate_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
 }

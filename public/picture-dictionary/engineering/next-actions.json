@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:01:51.631149Z",
-  "status": "pending",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "status": "isolated_verified_awaiting_owner_production_approval",
   "actions": [
     {
       "id": "N00",
-      "action": "Read WP06 evidence and exact source commits before preparing the next package",
-      "requires": "Provider-free acceptance is complete; test scheduler/queue are intentionally paused"
+      "action": "Work packages have been reconciled against the deployed production receipt.",
+      "status": "complete"
     },
     {
       "id": "N01",
-      "action": "Verify owner browser login on the restricted records path",
-      "requires": "Existing owner Google session; no new reader permissions"
+      "action": "Owner access to the protected records dashboard has already been verified.",
+      "status": "complete"
     },
     {
       "id": "N02",
@@ -33,14 +33,13 @@
     },
     {
       "id": "N05",
-      "action": "Choose alert notification destination and validate incidents with isolated data",
-      "requires": "Destination selection; current policy records incidents without external notifications"
+      "action": "The production alert test was sent to the designated owner channel and receipt was verified.",
+      "status": "complete"
     },
     {
       "id": "N06",
-      "action": "Keep generation frozen, queue and scheduler paused, and wait for separate owner confirmation before enabling paid generation.",
-      "requires": "Production queue and Scheduler stay paused. Keep shared admission frozen and paid provider execution disabled. Record all stop or rollback decisions.",
-      "status": "frozen_production_cutover_complete_delivery_held",
+      "action": "Observe image generation, now live for ordinary authenticated users. Keep historical work held.",
+      "status": "live_monitoring",
       "evidence": "production-cutover-review.json"
     },
     {
@@ -79,7 +78,10 @@
     "action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
   },
   "durable_progressive_text": {
-    "status": "isolated_implementation_in_progress",
-    "action": "Verify crash recovery and bounded retries without provider calls. Production release requires a separate approval."
+    "status": "isolated_verified_awaiting_owner_production_approval",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "action": "Obtain explicit approval for production release of the API and private worker.",
+    "scope": "Add text job table, deploy API and worker, enable recovery for new progressive text jobs after the agreed UTC boundary.",
+    "constraints": "Keep historical work held. Observe natural traffic only."
   }
 }

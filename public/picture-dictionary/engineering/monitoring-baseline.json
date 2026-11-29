@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -85,5 +85,180 @@
     "queries_verified": true,
     "dashboard_visibility": "restricted project IAM",
     "alerts_active": 2
+  },
+  "anonymous_usage_rollout": {
+    "status": "production_telemetry_live",
+    "scope": "Production POST /v1/lookups server request summaries",
+    "live_widgets": [
+      "rolling_24h_lookup_requests",
+      "rolling_24h_http_outcomes",
+      "successful_lookup_api_response_p95"
+    ],
+    "privacy": "No user, device, IP, raw word or local history metric dimensions",
+    "verified": [
+      "existing dashboard widgets preserved",
+      "two metric definitions verified",
+      "three PromQL queries accepted"
+    ],
+    "pending": [
+      "observe admissions, daily-limit denials and job-duration time series",
+      "separate controlled traffic from organic usage"
+    ],
+    "limitations": [
+      "The new metrics begin at creation",
+      "Offline traffic is outside server coverage",
+      "API response time ends at response, not image display"
+    ],
+    "isolated_candidate": {
+      "status": "deployed",
+      "source_patch_sha256": "6fb5ab8ecd0a099d8214deaa5a1d85ac62d8a48f303f43a195cce070f14db049",
+      "events": [
+        "lookup_outcome_only",
+        "image_job_created_to_finish_ms"
+      ],
+      "test_counts": {
+        "backend_foundation": 71,
+        "backend_foundation_subtests": 36,
+        "disposable_postgresql_route": 6,
+        "durable_jobs": 18,
+        "durable_jobs_postgresql_skip": 1
+      },
+      "limits": [
+        "Image duration starts at durable job creation",
+        "Application readiness does not measure device rendering"
+      ]
+    },
+    "release": {
+      "status": "live_partial_traffic_evidence",
+      "api_and_worker_percent_traffic": 100,
+      "runtime_configuration_matches_prior": true,
+      "health_and_private_worker_boundary_verified": true,
+      "new_dashboard_widgets": 4,
+      "verified_population": {
+        "cached_lookup_chart": true,
+        "evidence_scope": "one approved cached dictionary lookup",
+        "paid_model_calls": 0
+      },
+      "awaiting_live_observations": [
+        "new-word admission",
+        "daily-limit denial",
+        "worker terminal job latency"
+      ],
+      "timing_definition": "Durable image job creation through committed worker finish, excluding client rendering",
+      "production_project_display_name": "Picture Dictionary Kids"
+    }
+  },
+  "provider_display_name_alignment": {
+    "status": "verified",
+    "canonical_display_name": "Picture Dictionary Kids",
+    "providers": {
+      "google_cloud": "verified_existing_name",
+      "openai": "display_name_updated_and_verified",
+      "cloudinary": "display_name_updated_and_verified"
+    },
+    "production_identifiers_preserved": true,
+    "post_change_read_only_checks_passed": true
+  },
+  "cloudinary_production_environment": {
+    "display_name": "Picture Dictionary Kids",
+    "console_label": "Test",
+    "environment_status": "Active",
+    "purpose": "Production image asset storage and delivery",
+    "plan": "Free",
+    "product_environment_limit": 1,
+    "shared_credits": 25,
+    "credits_cover": [
+      "transformations",
+      "storage",
+      "bandwidth"
+    ],
+    "transformations_and_bandwidth_window": "rolling_30_days",
+    "storage_meter": "current_stored_volume",
+    "production_option_in_selector": "Upgrade",
+    "decision": "Retain current product environment and plan. No migration.",
+    "source": "https://cloudinary.com/documentation/billing_and_plans"
+  },
+  "skillworks_operations_dashboard": {
+    "availability": "authenticated_skillworks",
+    "refresh_mode": "scheduled_production_metric_sync",
+    "time_windows": [
+      "24h",
+      "7d"
+    ],
+    "scope": [
+      "anonymous_lookup_volume",
+      "image_readiness_and_job_latency",
+      "estimated_openai_usage",
+      "reconciled_google_cloud_bill"
+    ],
+    "empty_series": "Show no sample, distinct from zero.",
+    "status": "online_verified",
+    "owner_browser": "24h_and_7d_views_rendered",
+    "authentication": "Unauthenticated route requires sign-in; public host returns 404.",
+    "automated_sync": "verified",
+    "interval_minutes": 15,
+    "stale_threshold_minutes": 45,
+    "source": "Google Cloud Monitoring production aggregates",
+    "chart": "Line chart with observed points; absent windows remain gaps.",
+    "failure_behavior": "Show the failed attempt and retain the most recent successful data.",
+    "verification": {
+      "manual_success_at": "2026-11-28T22:07:23Z",
+      "scheduled_success_at": "2026-11-28T22:09:08Z",
+      "authenticated_browser_readback": true,
+      "unsigned_ingestion_status": 401,
+      "failure_fallback_tests_passed": true,
+      "production_trend_points_at_verification": 1
+    },
+    "task_trends": {
+      "status": "deployed_waiting_for_production_samples",
+      "series": [
+        "lookup_requests",
+        "queue_p95_ms",
+        "image_failure_pct",
+        "openai_estimate_usd"
+      ],
+      "periods": {
+        "24h": "1-hour buckets",
+        "7d": "1-day buckets"
+      },
+      "missing_data": "Absent windows stay blank and break the line. Zero is displayed only for observed windows.",
+      "source": "Google Cloud Monitoring production aggregates",
+      "first_sample_recording": "Restricted monitoring record, live_trend_verification.first_sample_observed_at",
+      "deployment_verification": {
+        "at": "2026-11-29T00:56:06Z",
+        "first_updated_collector_completed": true,
+        "authenticated_browser_windows": [
+          "24h",
+          "7d"
+        ],
+        "available_buckets_in_both_windows": {
+          "lookup_requests": 1,
+          "queue_p95_ms": 0,
+          "image_failure_pct": 0,
+          "openai_estimate_usd": 0
+        },
+        "generated_test_traffic": false
+      }
+    }
+  },
+  "durable_text_read_only_observation": {
+    "database_observed_at": "2026-11-29T01:05:50.641576+00:00",
+    "lookback": "24h",
+    "scope": "Anonymous production lookup telemetry and read-only aggregate database checks",
+    "lookup_requests_estimated": 1.0,
+    "lookup_response_p95_ms": 97.5,
+    "image_cache_hit_pct": 100.0,
+    "new_image_jobs_observed": 0,
+    "daily_new_word_debits_observed": 0,
+    "durable_image_provider_calls_observed": 0,
+    "organic_queue_wait_p95_ms": null,
+    "organic_image_failure_rate_pct": null,
+    "organic_openai_estimate_usd": null,
+    "missing_task_series_semantics": "No observed task samples. Empty measures remain null rather than zero.",
+    "historical_pending_images_held": 1508,
+    "historical_pending_text_held": 7,
+    "historical_retroactive_jobs": 0,
+    "historical_attempts": 0,
+    "release_experiment_provider_calls": 0
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-23T08:45:43.936604Z",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
   "status": "accepted",
   "decisions": [
     {
@@ -28,6 +28,14 @@
       "id": "ADR-005",
       "decision": "Run provider-free full-chain/fault acceptance through real private cloud infrastructure with fixture providers and a separate PostgreSQL schema/queue/service",
       "reason": "Avoid exercising synthetic faults against the real vocabulary or credentials. Keep test-adapter failures distinct from production defects; commit outbox with the outer transaction across explicit flushes and savepoints."
+    },
+    {
+      "id": "ADR-006",
+      "work_package": "WP10",
+      "decision": "Persist progressive text completion in a PostgreSQL outbox with leased Cloud Tasks delivery.",
+      "reason": "Commit quota and pending completion together. Recover interrupted background work while holding historical tasks. Fenced commits protect dictionary state and image handoff, while provider billing after a lost response can remain unknown.",
+      "status": "isolated_verified_awaiting_owner_production_approval",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
     }
   ]
 }

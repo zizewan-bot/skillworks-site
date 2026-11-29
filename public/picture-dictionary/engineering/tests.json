@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3069,6 +3069,40 @@
         "The ordinary App route uses the deployed authenticated-account allowance. Subscriber entitlements are not part of this launch acceptance."
       ],
       "next_action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
+    },
+    {
+      "id": "durable-progressive-text-recovery",
+      "work_package": "WP10",
+      "status": "isolated_verified_awaiting_owner_production_approval",
+      "updated_at": "2026-11-29T01:13:39.748820Z",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+      "verified": {
+        "postgresql": "PostgreSQL with independent disposable schemas and a restricted worker role",
+        "full_regression_tests": 145,
+        "full_regression_subtests": 44,
+        "dedicated_durable_text_tests": 7,
+        "real_worker_process_exit_and_restart": true,
+        "transport_scope": "Authenticated worker HTTP with local identity fixture and Cloud Tasks-compatible transport fixture",
+        "duplicate_lookup_quota_debits": 1,
+        "duplicate_lookup_text_jobs": 1,
+        "recovered_job_committed_image_outbox_rows": 1,
+        "first_delivery_before_lease_expiry_http": 503,
+        "worker_role_access_to_accounts_and_devices": false,
+        "live_real_provider_calls": 0,
+        "production_application_changed": false
+      },
+      "failures": [
+        "The first local image build selected the host platform for a Linux amd64 base. Rebuilding from the matching local base succeeded.",
+        "The first direct monitoring query omitted its access token. Retrying with the existing authorized read-only identity returned the 24-hour measures.",
+        "Source comparison found two telemetry modules deployed in production but missing on the candidate branch. The follow-up commit restored the exact deployed modules and their telemetry regression test."
+      ],
+      "unverified": [
+        "Candidate is unpublished to live application services. The new route has not received a real production Scheduler or Cloud Tasks delivery.",
+        "The isolated cases use substitute text output and a substitute token verifier; Google Cloud identity checks for the existing production queue were verified separately in the preceding launch.",
+        "An interrupted upstream provider call can have unknown billing. The claim consumes one bounded attempt even when the application receives no result.",
+        "No new production generation samples are available for queue latency, failure rate, or usage-based cost."
+      ],
+      "next_action": "Obtain explicit approval for production release of the API and private worker."
     }
   ]
 }

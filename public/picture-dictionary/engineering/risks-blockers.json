@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:13:39.748820Z",
   "status": "open",
   "items": [
     {
@@ -142,5 +142,14 @@
       "evidence": "production-cutover-review.json",
       "next_action": "ordinary_public_launch"
     }
-  ]
+  ],
+  "durable_progressive_text": {
+    "status": "isolated_verified_awaiting_owner_production_approval",
+    "open": [
+      "Owner production approval pending.",
+      "Maintain the history cutoff and keep unresolved durable rows fenced during rollback.",
+      "Provider billing may remain unknown after an interrupted started call.",
+      "Production organic task latency and cost series await eligible traffic."
+    ]
+  }
 }
