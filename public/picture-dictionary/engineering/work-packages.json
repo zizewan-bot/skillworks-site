@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "updated_at": "2026-11-29T03:04:11.811366Z",
   "status": "in_progress",
   "packages": [
     {
@@ -89,8 +89,9 @@
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
       "status": "signed_preflight_held_subscriber_compatibility_unverified",
-      "remaining": "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
-      "evidence": "tests.json"
+      "remaining": "Verify the live build, exact product IDs and existing subscriber entitlements, then request separate approval for submission and for any price activation.",
+      "evidence": "tests.json",
+      "pricing_status": "approved_us_new_subscriber_price_plan_held"
     }
   ]
 }

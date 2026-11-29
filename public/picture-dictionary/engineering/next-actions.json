@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "updated_at": "2026-11-29T03:04:11.811366Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -137,6 +137,10 @@
       "Review final privacy disclosures against the exact candidate and any purchases implementation.",
       "Obtain owner approval for formal submission and separate approval before changing published prices."
     ],
-    "evidence": "tests.json"
+    "evidence": "tests.json",
+    "approval_gates": {
+      "app_review_submission": "separate_owner_confirmation_required",
+      "app_store_price_activation": "separate_owner_confirmation_required"
+    }
   }
 }
