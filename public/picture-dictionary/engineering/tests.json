@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:55:43.595052Z",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -4184,6 +4184,39 @@
       },
       "failures": [
         "Could not bind an actual Apple key because no authorized private key was found and Apple requires sign-in."
+      ]
+    },
+    {
+      "id": "wp12-subscription-zero-traffic-read-only-schema-check",
+      "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+      "at": "2026-11-29T08:02:32.959248Z",
+      "verified": {
+        "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+        "updated_at": "2026-11-29T08:02:32.959248Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/subscription-zero-traffic-preflight.json",
+        "candidate_backend_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "production_schema_read_only_preflight_passed": true,
+        "incumbent_health_http": 200,
+        "apple_key_list_accessed": false,
+        "apple_active_key_exists": "unknown",
+        "usable_apple_private_key_found_locally_or_in_cloud": false,
+        "apple_key_created": false,
+        "apple_purchase_verifier_enabled": false,
+        "zero_traffic_revision_deployed": false,
+        "production_traffic_changed": false,
+        "production_catalog_or_existing_subscriptions_changed": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "apple_transaction_api_calls": 0,
+        "app_store_submission_or_pricing_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "App Store Connect Apps redirected to the sign-in screen and the purchase-key list could not be read."
       ]
     }
   ]

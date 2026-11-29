@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:55:43.595052Z",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "production_subscription_candidate_ready_apple_credential_pending",
-      "remaining": "Complete the production Apple key binding and legacy subscription verification. App Review and pricing remain separate, with mainland China excluded from the proposed update.",
+      "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+      "remaining": "Verify access to an existing In-App Purchase key or obtain confirmation to create a dedicated key. Complete zero-traffic startup and compatibility checks.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",

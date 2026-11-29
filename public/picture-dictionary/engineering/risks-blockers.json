@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:55:43.595052Z",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
   "status": "open",
   "items": [
     {
@@ -162,11 +162,11 @@
     ]
   },
   "subscription_update": {
-    "status": "production_subscription_candidate_ready_apple_credential_pending",
+    "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
     "open": [
-      "Restore Apple authentication and identify an active authorized In-App Purchase production key or ask for action-time authorization to generate a dedicated one if unavailable. Securely bind the key and issuer details to a zero-traffic Cloud Run revision, then verify before serving requests.",
-      "Verify the paired app production path and legacy subscriber continuity. Build 14 original source remains unavailable. The live offering retains the existing Apple products, prices, restoration and entitlements.",
-      "Resolve the previously recorded privacy and actual guardian operations evidence for the public update. China mainland is excluded from the requested update, so its filing work is removed from this release scope."
+      "Open the signed-in In-App Purchase key list on App Store Connect in the returned controlled browser tab. The Apps URL redirected to the sign-in form on the three visible Chrome sessions. Active Apple-hosted key status is unknown.",
+      "If a suitable active key and its downloaded private part are available, mount it in the zero-default-traffic candidate and verify startup and status without Sandbox. Ask the owner before generating a new key when reuse is unavailable.",
+      "Keep prices and the existing subscriber product and renewal state intact. App Store review and pricing require separate approval. Mainland China remains excluded from the proposed update, with no storefront change during this backend task."
     ],
     "note": "Apple Sandbox was cancelled by the owner. The current review status is based on the read-only App Store Connect, artifact, policy and Cloud Run audit.",
     "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
@@ -232,6 +232,7 @@
         "Once processor and operational settings are established, finalize the written privacy policy, App Store privacy matrix and candidate manifest against the paired release. The previously passed managed trace and Build 19 diagnostic evidence remain available. Keep regional and production subscription prerequisites under their prior approval gates."
       ]
     },
-    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json"
+    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json",
+    "zero_traffic_preflight_url": "https://glen.skillworks.dev/picture-dictionary/internal/subscription-zero-traffic-preflight.json"
   }
 }
