@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:25:07.823527Z",
+  "updated_at": "2026-11-29T06:31:58.469023Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "privacy_review_documented_release_held",
-      "remaining": "Resolve retention and processor evidence, production subscription compatibility and China mainland documentation before App Review. Submission and pricing stay separately gated.",
+      "status": "local_privacy_rehearsal_passed_release_gaps_open",
+      "remaining": "Verify actual vendor retention; prepare operable deletion and log redaction; close remaining release prerequisites.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",

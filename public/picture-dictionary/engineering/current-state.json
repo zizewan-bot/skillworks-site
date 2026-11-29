@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:25:07.823527Z",
+  "updated_at": "2026-11-29T06:31:58.469023Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -1406,6 +1406,34 @@
     "historical_backlog_replayed": false,
     "distribution_regions_changed": false,
     "sandbox_run": false,
+    "paid_tests": 0,
+    "approval_gates": {
+      "submission": "separate_owner_confirmation",
+      "pricing": "separate_owner_confirmation"
+    },
+    "followup": "privacy_retention_rehearsal"
+  },
+  "privacy_retention_rehearsal": {
+    "status": "local_privacy_rehearsal_passed_release_gaps_open",
+    "updated_at": "2026-11-29T06:31:58.469023Z",
+    "work_package": "WP12",
+    "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
+    "openai_effective_retention_verified": false,
+    "cloudinary_effective_retention_verified": false,
+    "isolated_tests_passed": 8,
+    "isolated_schema_cleanup_verified": true,
+    "expiry_prototype_verified": true,
+    "parent_request_fulfillment_prototype_verified": true,
+    "real_guardian_identity_workflow_verified": false,
+    "purchase_proof_handled_paths_sample_clear": true,
+    "candidate_unexpected_exception_log_failure_confirmed": true,
+    "isolated_log_boundary_remediation_verified": true,
+    "privacy_policy_finalized": false,
+    "app_store_privacy_finalized": false,
+    "sandbox_run": false,
+    "app_store_connect_changed": false,
+    "production_changed": false,
+    "distribution_regions_changed": false,
     "paid_tests": 0,
     "approval_gates": {
       "submission": "separate_owner_confirmation",
