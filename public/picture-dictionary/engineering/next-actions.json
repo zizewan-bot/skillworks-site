@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:15:54.303430Z",
+  "updated_at": "2026-11-29T06:25:07.823527Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,21 +123,21 @@
     }
   },
   "app_store_public_release": {
-    "status": "signed_build_18_and_review_drafts_ready_release_held",
+    "status": "privacy_review_documented_release_held",
     "approval_gate": true,
-    "action": "Review the filed drafts and resolve the gated production and compliance items before asking for submission approval.",
+    "action": "Review the verified privacy documentation and resolve the remaining release prerequisites before asking for submission approval.",
     "evidence": "tests.json",
-    "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json"
+    "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
+    "privacy_closeout_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json"
   },
   "subscription_update_release": {
-    "status": "signed_build_18_and_review_drafts_ready_release_held",
+    "status": "privacy_review_documented_release_held",
     "approval_gate": true,
     "remaining": [
-      "Review and approve the draft public policy and App Store privacy answers after resolving data retention, processor handling, linkability and purchase-proof logging.",
-      "Settle China mainland AI filing/authorization, Security Assessment and ICP applicability while preserving current territory settings. No compliance documentation has been filed.",
-      "Review the proposed subscription backend pairing and its remaining release risk. The current live API has no Apple verification environment or purchase-key configuration. No Sandbox test is scheduled.",
-      "Close reviewer-contact, export-compliance, new age rating answers, final media and submission-version selection after approval.",
-      "Keep App Review submission and price activation behind separate owner confirmations."
+      "Approve and implement bounded retention and parent request handling for server-side identifiers, quota, feedback and legacy lookup records. Verify downstream deletion and the actual processor controls.",
+      "Verify the upstream boundary for potentially identifying child input, provider terms and data controls. Reconcile the privacy policy and App Store answers against the final app and backend, including purchase-proof persistence and exact manifest selections.",
+      "Confirm production subscription credentials, existing and legacy client continuity, and an approved rollout. The production verifier is unconfigured.",
+      "Resolve China mainland AI declaration and filing or authorization, security assessment proof, APP/ICP status, delivered asset labels, and applicable child privacy or transfer controls. Hold current territories."
     ],
     "evidence": "tests.json",
     "approval_gates": {

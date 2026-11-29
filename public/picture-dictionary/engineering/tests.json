@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:15:54.303430Z",
+  "updated_at": "2026-11-29T06:25:07.823527Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3894,6 +3894,39 @@
         "Screenshot bootstrap on fresh simulators stalled in the boot-status wait. A narrower direct simulator workflow was used.",
         "The first screenshot command used an unsupported simulator battery-status value. Retried with the documented accepted status.",
         "The first launch stalled on both devices. The iPad recovered and a clean simulator restart recovered the iPhone. All draft captures were visually checked."
+      ]
+    },
+    {
+      "id": "wp12-privacy-production-read-only-and-subscription-compatibility",
+      "at": "2026-11-29T06:25:07.823527Z",
+      "status": "privacy_review_documented_release_held",
+      "verified": {
+        "status": "privacy_review_documented_release_held",
+        "updated_at": "2026-11-29T06:25:07.823527Z",
+        "work_package": "WP12",
+        "reviewed_build": 18,
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
+        "policy_copy_status": "prepared_for_owner_review_publication_held",
+        "label_matrix_status": "verified_rows_ready_purchase_and_provider_settings_held",
+        "production_read_only_review_completed": true,
+        "production_verifier_configured": false,
+        "legacy_client_subscription_continuity_verified": false,
+        "live_apple_signed_chain_verified": false,
+        "provider_free_allowance_tests_passed": 8,
+        "public_policy_changed": false,
+        "app_store_connect_changed": false,
+        "production_app_api_or_queue_changed": false,
+        "historical_backlog_replayed": false,
+        "distribution_regions_changed": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "The initial local route test invocation skipped all tests because its isolated PostgreSQL URL was unset. Re-ran on the pre-existing local QA PostgreSQL instance and all eight passed."
       ]
     }
   ]

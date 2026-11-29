@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:15:54.303430Z",
+  "updated_at": "2026-11-29T06:25:07.823527Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "signed_build_18_and_review_drafts_ready_release_held",
-      "remaining": "Review the Build 18 App Store draft package and resolve the production pairing, privacy and regional compliance items. Submission and pricing remain separately held.",
+      "status": "privacy_review_documented_release_held",
+      "remaining": "Resolve retention and processor evidence, production subscription compatibility and China mainland documentation before App Review. Submission and pricing stay separately gated.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
