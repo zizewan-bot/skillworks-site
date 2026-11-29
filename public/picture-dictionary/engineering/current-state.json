@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T04:50:33.396604Z",
+  "updated_at": "2026-11-29T05:11:02.613196Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -1039,5 +1039,58 @@
     "app_store_upload": false,
     "app_review_submitted": false,
     "price_changed": false
+  },
+  "apple_sandbox_build_17": {
+    "status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
+    "at": "2026-11-29T05:11:02.613196Z",
+    "work_package": "WP12",
+    "candidate": "1.0.1 (17)",
+    "iphone_preflight": {
+      "paired_test_device_seen": true,
+      "developer_mode_enabled": true,
+      "development_signed_device_build_verified": true,
+      "sandbox_products_require_real_app_identifier": true,
+      "local_storekit_configuration_bundled": false,
+      "sandbox_build_installed": false,
+      "temporary_loopback_build_target": true
+    },
+    "isolated_backend_preflight": {
+      "tests_passed": 2,
+      "apple_official_root_loaded": true,
+      "non_apple_signature_rejected": true,
+      "missing_verification_credentials_fail_closed": true,
+      "cached_lookup_still_succeeds": true,
+      "free_quota_preserved": true,
+      "test_provider_calls": 0
+    },
+    "apple_access": {
+      "login_restored": true,
+      "active_in_app_purchase_key_count": 0,
+      "sandbox_tester_accounts_present": false
+    },
+    "annual": {
+      "existing_subscriber_access": "blocked_not_run",
+      "purchase": "blocked_not_run",
+      "restore": "blocked_not_run",
+      "renewal": "blocked_not_run",
+      "expiry": "blocked_not_run",
+      "revocation": "blocked_not_run"
+    },
+    "monthly": {
+      "existing_subscriber_access": "blocked_not_run",
+      "purchase": "blocked_not_run",
+      "restore": "blocked_not_run",
+      "renewal": "blocked_not_run",
+      "expiry": "blocked_not_run",
+      "revocation": "blocked_not_run"
+    },
+    "signed_iphone_to_backend_transaction_observed": false,
+    "paid_test_calls": 0,
+    "production_mutation": false,
+    "historical_backlog_replayed": false,
+    "app_store_upload": false,
+    "app_review_submitted": false,
+    "retail_prices_changed": false,
+    "blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T04:50:33.396604Z",
+  "updated_at": "2026-11-29T05:11:02.613196Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3498,6 +3498,76 @@
         "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior.",
         "Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release.",
         "Obtain separate owner confirmations for App Review submission and any price activation."
+      ]
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-preflight",
+      "status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
+      "at": "2026-11-29T05:11:02.613196Z",
+      "verified": {
+        "status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
+        "at": "2026-11-29T05:11:02.613196Z",
+        "work_package": "WP12",
+        "candidate": "1.0.1 (17)",
+        "iphone_preflight": {
+          "paired_test_device_seen": true,
+          "developer_mode_enabled": true,
+          "development_signed_device_build_verified": true,
+          "sandbox_products_require_real_app_identifier": true,
+          "local_storekit_configuration_bundled": false,
+          "sandbox_build_installed": false,
+          "temporary_loopback_build_target": true
+        },
+        "isolated_backend_preflight": {
+          "tests_passed": 2,
+          "apple_official_root_loaded": true,
+          "non_apple_signature_rejected": true,
+          "missing_verification_credentials_fail_closed": true,
+          "cached_lookup_still_succeeds": true,
+          "free_quota_preserved": true,
+          "test_provider_calls": 0
+        },
+        "apple_access": {
+          "login_restored": true,
+          "active_in_app_purchase_key_count": 0,
+          "sandbox_tester_accounts_present": false
+        },
+        "annual": {
+          "existing_subscriber_access": "blocked_not_run",
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "monthly": {
+          "existing_subscriber_access": "blocked_not_run",
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "signed_iphone_to_backend_transaction_observed": false,
+        "paid_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_store_upload": false,
+        "app_review_submitted": false,
+        "retail_prices_changed": false,
+        "blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+      },
+      "failures": [
+        "App Store Connect initial browser session had expired. The owner restored it and the read-only setup check finished.",
+        "Manual signing rejected the locally available Xcode-managed provisioning profile. Automatic signing using the existing profile passed. The bundle verified after Finder metadata was removed from the copied artifact.",
+        "The first isolated test collection used the repository database fallback. Explicitly setting the bootstrap database to in-memory and the test database to local PostgreSQL fixed the runner. No production connection was configured.",
+        "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+      ],
+      "remaining": [
+        "Supply an existing In-App Purchase key or have the owner authorize a new one, and create or supply two dedicated Sandbox testers. Retain any signing material outside the repository and documentation.",
+        "Use a development-signed Build 17 with the unmodified App Store bundle identifier and an HTTPS isolated backend. Confirm the iPhone Sandbox account before any test purchase.",
+        "For each plan, test a purchase, a clean candidate launch as an existing subscriber, restoration, a renewed transaction, expiry after cancellation, and revocation on a fresh controlled purchase. Verify Apple-signed evidence, daily quota and synthetic-only provider counters.",
+        "Keep App Review submission and any pricing change behind separate owner confirmations."
       ]
     }
   ]
