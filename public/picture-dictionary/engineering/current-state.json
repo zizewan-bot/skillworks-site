@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:41:12.025205Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -644,8 +644,8 @@
   },
   "latest_candidate_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
   "app_store_public_release_preflight": {
-    "status": "public_update_blocked_subscription_regression",
-    "subscription_entitlement": "failed_candidate_regresses_existing_public_subscriptions",
+    "status": "public_update_blocked_subscriber_compatibility_unverified",
+    "subscription_entitlement": "candidate_lacks_verified_existing_subscription_paths",
     "isolated_tests_passed": 14,
     "tested_free_allowance": true,
     "tested_forged_subscription_header_denied_at_free_limit": true,

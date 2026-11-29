@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:41:12.025205Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3144,11 +3144,11 @@
     },
     {
       "id": "wp11-ios-subscriptions-and-release-preflight",
-      "status": "public_update_blocked_subscription_regression",
-      "updated_at": "2026-11-29T02:39:39.283292Z",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
+      "updated_at": "2026-11-29T02:41:12.025205Z",
       "verified": {
-        "status": "public_update_blocked_subscription_regression",
-        "subscription_entitlement": "failed_candidate_regresses_existing_public_subscriptions",
+        "status": "public_update_blocked_subscriber_compatibility_unverified",
+        "subscription_entitlement": "candidate_lacks_verified_existing_subscription_paths",
         "isolated_tests_passed": 14,
         "tested_free_allowance": true,
         "tested_forged_subscription_header_denied_at_free_limit": true,
@@ -3206,7 +3206,8 @@
           ],
           "financial_record_through": "2026-10-31"
         },
-        "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval."
+        "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+        "historical_archive_evidence": "Local historical production candidate 1.0 (11) also has no direct StoreKit linkage or imports. App Store public lookup gives version 1.0 but not its build number; the archive-to-store mapping remains unverified."
       }
     }
   ]

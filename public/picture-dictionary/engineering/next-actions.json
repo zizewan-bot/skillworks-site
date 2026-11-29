@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:41:12.025205Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,7 +123,7 @@
     }
   },
   "app_store_public_release": {
-    "status": "public_update_blocked_subscription_regression",
+    "status": "public_update_blocked_subscriber_compatibility_unverified",
     "approval_gate": true,
     "action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
     "evidence": "tests.json"

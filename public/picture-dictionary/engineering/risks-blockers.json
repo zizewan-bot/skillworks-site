@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:41:12.025205Z",
   "status": "open",
   "items": [
     {
@@ -152,7 +152,7 @@
     ]
   },
   "app_store_public_release": {
-    "status": "public_update_blocked_subscription_regression",
+    "status": "public_update_blocked_subscriber_compatibility_unverified",
     "open": [
       "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
       "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",

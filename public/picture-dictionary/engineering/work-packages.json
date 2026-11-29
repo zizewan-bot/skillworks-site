@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "updated_at": "2026-11-29T02:41:12.025205Z",
   "status": "in_progress",
   "packages": [
     {
@@ -28,7 +28,7 @@
     {
       "id": "WP03",
       "title": "Shared iOS connection recovery",
-      "status": "public_update_blocked_subscription_regression",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
       "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
       "evidence": "tests.json"
     },
@@ -81,7 +81,7 @@
     {
       "id": "WP11",
       "title": "Billing closeout and App Store public-release preflight",
-      "status": "public_update_blocked_subscription_regression",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
       "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
       "evidence": "tests.json"
     }
