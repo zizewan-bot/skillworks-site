@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:16:32.670553Z",
+  "updated_at": "2026-11-29T03:17:51.826723Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -879,6 +879,29 @@
       "runtime_setup": "installed_from_apple; selected the variant-specific runtime identifier and its supported device",
       "independent_synthetic_test_run": "started; result not yet established",
       "next_owner_action": "Open the App Store Connect Apps page in the authenticated Chrome window and leave that actual app list tab available for read-only control."
+    },
+    "isolated_fixture_retest": {
+      "status": "synthetic_monthly_and_yearly_lifecycle_passed",
+      "at": "2026-11-29T03:17:51.826723Z",
+      "runtime": "iOS 27.2 build 24B91016s, Apple iPhone Duo simulator",
+      "transaction_environment": "Xcode local StoreKit",
+      "passes": 2,
+      "failed": 0,
+      "skipped": 0,
+      "scenarios_for_each_synthetic_plan": [
+        "purchase",
+        "restore",
+        "renewal",
+        "expiry",
+        "revocation"
+      ],
+      "verified_original_transaction_chain_on_restore_and_renewal": true,
+      "verified_expiry_and_refund_removal_from_current_entitlements": true,
+      "scope": "Synthetic fixture identifiers and a fixture-only application. Live Apple products and original app integration still await authoritative ID and source matching.",
+      "live_store_product_purchase_attempts": 0,
+      "paid_tests": 0,
+      "production_mutation": false,
+      "local_result_bundle": "storekit-27-evidence.xcresult"
     }
   }
 }

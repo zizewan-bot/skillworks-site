@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:16:32.670553Z",
+  "updated_at": "2026-11-29T03:17:51.826723Z",
   "status": "in_progress",
   "version": "1.1.0",
   "url": "https://skillworks.dev/picture-dictionary/engineering/manifest.json",
@@ -75,7 +75,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/current-state.json",
       "path": "current-state.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:16:32.670553Z",
+      "updated_at": "2026-11-29T03:17:51.826723Z",
       "status": "production_image_and_durable_text_live"
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/tests.json",
       "path": "tests.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T02:58:28.263446Z",
+      "updated_at": "2026-11-29T03:17:51.826723Z",
       "status": "provider_free_staging_verified"
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/timeline.jsonl",
       "path": "timeline.jsonl",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T03:16:32.670553Z",
+      "updated_at": "2026-11-29T03:17:51.826723Z",
       "status": "append_only"
     },
     {

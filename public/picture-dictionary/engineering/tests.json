@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "updated_at": "2026-11-29T03:17:51.826723Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3311,6 +3311,35 @@
         "First isolated StoreKit fixture compile rejected the refund transaction identifier type; corrected to UInt.",
         "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
       ]
+    },
+    {
+      "id": "wp12-storekit-27-synthetic-lifecycle",
+      "status": "synthetic_monthly_and_yearly_lifecycle_passed",
+      "at": "2026-11-29T03:17:51.826723Z",
+      "verified": {
+        "status": "synthetic_monthly_and_yearly_lifecycle_passed",
+        "at": "2026-11-29T03:17:51.826723Z",
+        "runtime": "iOS 27.2 build 24B91016s, Apple iPhone Duo simulator",
+        "transaction_environment": "Xcode local StoreKit",
+        "passes": 2,
+        "failed": 0,
+        "skipped": 0,
+        "scenarios_for_each_synthetic_plan": [
+          "purchase",
+          "restore",
+          "renewal",
+          "expiry",
+          "revocation"
+        ],
+        "verified_original_transaction_chain_on_restore_and_renewal": true,
+        "verified_expiry_and_refund_removal_from_current_entitlements": true,
+        "scope": "Synthetic fixture identifiers and a fixture-only application. Live Apple products and original app integration still await authoritative ID and source matching.",
+        "live_store_product_purchase_attempts": 0,
+        "paid_tests": 0,
+        "production_mutation": false,
+        "local_result_bundle": "storekit-27-evidence.xcresult"
+      },
+      "blocking": "Authentication required to identify the originally shipped build and the two App Store Connect product IDs. This synthetic exercise does not validate current subscriber behavior."
     }
   ]
 }
