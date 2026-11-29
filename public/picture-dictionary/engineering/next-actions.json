@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:19:46.886332Z",
+  "updated_at": "2026-11-29T07:26:02.721782Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,9 +123,9 @@
     }
   },
   "app_store_public_release": {
-    "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
+    "status": "guardian_role_rehearsal_passed_external_release_gates_open",
     "approval_gate": true,
-    "action": "Review Build 19 and the operator evidence pack. Close the remaining release prerequisites before final disclosures and review.",
+    "action": "Resolve live guardian and account-specific retention evidence before approving privacy disclosures.",
     "evidence": "tests.json",
     "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
     "privacy_closeout_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
@@ -133,7 +133,8 @@
     "privacy_vendor_restore_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
     "privacy_identity_trace_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
     "privacy_managed_guardian_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
-    "privacy_build19_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json"
+    "privacy_build19_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
+    "privacy_operator_handoff_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json"
   },
   "subscription_update_release": {
     "status": "privacy_review_documented_release_held",

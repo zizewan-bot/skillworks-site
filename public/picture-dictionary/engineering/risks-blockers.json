@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:19:46.886332Z",
+  "updated_at": "2026-11-29T07:26:02.721782Z",
   "status": "open",
   "items": [
     {
@@ -222,6 +222,15 @@
         "Verify vendor-specific abuse-monitoring, CDN request logs and historical backup controls before claiming final retention periods. The owner asked to continue other work without waiting for vendor replies.",
         "Approve and verify live guardian evidence sources, responsible staff, secure intake and notification. Confirm production retention and restored-data deletion controls before committing to external guarantees.",
         "Finalize the exact App Store privacy answers and manifest against the paired app/API release. Purchase History remains conditional, and the earlier subscription and China mainland release prerequisites remain active."
+      ]
+    },
+    "privacy_operator_handoff": {
+      "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+      "open": [
+        "Select and verify the live evidence sources for the adult parent or guardian and the guardian-to-child relationship. Designate authorized personnel and the secure intake and notification channels, approve a retention schedule and verify production operations before family-facing use. The prototype separation uses two different actors for verification and approval; the actual role mapping remains an operational decision.",
+        "Confirm OpenAI abuse-monitoring settings and Cloudinary account CDN requests, IP processing and historic backups. Cloudinary #398787 still contains its receipt only in the consulted thread. The earlier OpenAI escalation was already recorded; the Help Center tab was unavailable in this follow-up and no matching reply was in the connected mailbox.",
+        "Once processor and operational settings are established, finalize the written privacy policy, App Store privacy matrix and candidate manifest against the paired release. The previously passed managed trace and Build 19 diagnostic evidence remain available. Keep regional and production subscription prerequisites under their prior approval gates."
       ]
     }
   }

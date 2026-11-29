@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:19:46.886332Z",
+  "updated_at": "2026-11-29T07:26:02.721782Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -4111,6 +4111,42 @@
       },
       "failures": [
         "Build 18 echoed an invalid response request ID into the diagnostics. Build 19 fixed the two simulated cases. All seven managed spans were subsequently inspected clean."
+      ]
+    },
+    {
+      "id": "wp12-guardian-operator-authorization-and-journal-handoff",
+      "at": "2026-11-29T07:26:02.721782Z",
+      "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+      "verified": {
+        "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+        "updated_at": "2026-11-29T07:26:02.721782Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "signed_iOS_build": 19,
+        "signed_iOS_commit": "3fabe1becefc302312ab6c6725f8b1d837e79e97",
+        "signed_candidate_package_hash_matches": true,
+        "isolated_staff_approval_cases_passed": 10,
+        "distinct_approval_principals_enforced_in_fixture": true,
+        "independent_replay_journal_handoff_tested": true,
+        "manual_notice_send_enabled": false,
+        "verified_actual_guardian_or_staff_enrollment": false,
+        "cloudinary_status": "receipt_only_latest_thread_check",
+        "openai_status": "no_account_specific_reply_found_in_mail",
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "production_app_api_or_queue_changed": false,
+        "distribution_regions_changed": false,
+        "app_store_connect_changed": false,
+        "sandbox_run": false,
+        "paid_ai_or_apple_requests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "No new vendor reply was available. Existing signed app checksum matched."
       ]
     }
   ]

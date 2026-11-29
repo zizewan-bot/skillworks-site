@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:19:46.886332Z",
+  "updated_at": "2026-11-29T07:26:02.721782Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
-      "remaining": "Build 19 signed locally. Resolve formal guardian controls and processor evidence before finalizing disclosures.",
+      "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+      "remaining": "Approve live guardian fulfillment and resolve vendor-side retention evidence before finalizing privacy disclosures.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
