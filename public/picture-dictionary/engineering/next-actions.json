@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:31:58.469023Z",
+  "updated_at": "2026-11-29T06:40:59.152490Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,13 +123,14 @@
     }
   },
   "app_store_public_release": {
-    "status": "local_privacy_rehearsal_passed_release_gaps_open",
+    "status": "candidate_log_and_restore_passed_privacy_evidence_open",
     "approval_gate": true,
-    "action": "Resolve vendor setting access, deployable deletion and purchase-log evidence before finalizing disclosures.",
+    "action": "Confirm remaining vendor and operational privacy evidence before final disclosures and submission approval.",
     "evidence": "tests.json",
     "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
     "privacy_closeout_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
-    "privacy_retention_rehearsal_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json"
+    "privacy_retention_rehearsal_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
+    "privacy_vendor_restore_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json"
   },
   "subscription_update_release": {
     "status": "privacy_review_documented_release_held",

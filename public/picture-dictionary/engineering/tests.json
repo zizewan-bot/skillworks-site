@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:31:58.469023Z",
+  "updated_at": "2026-11-29T06:40:59.152490Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3962,6 +3962,45 @@
       },
       "failures": [
         "A synthetic unexpected-exception log leak was reproduced in the candidate; an isolated mitigation passed its regression test."
+      ]
+    },
+    {
+      "id": "wp12-purchase-log-candidate-and-restore-deletion",
+      "at": "2026-11-29T06:40:59.152490Z",
+      "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+      "verified": {
+        "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+        "updated_at": "2026-11-29T06:40:59.152490Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+        "private_candidate_fixed": true,
+        "candidate_log_protection_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "candidate_not_deployed": true,
+        "candidate_database_allowance_tests_passed": 9,
+        "candidate_isolated_privacy_tests_passed": 8,
+        "postgres_archive_restore_and_reapply_verified": true,
+        "isolated_schema_cleanup_verified": true,
+        "exact_approved_subject_removal_on_restore_verified": true,
+        "openai_console_api_logging_and_sharing_verified": true,
+        "openai_special_or_effective_content_retention_verified": false,
+        "cloudinary_automatic_backup_off_verified": true,
+        "cloudinary_cdn_access_log_retention_verified": false,
+        "real_guardian_identity_workflow_verified": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "production_app_api_or_queue_changed": false,
+        "app_store_connect_changed": false,
+        "distribution_regions_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "The organization-level page shows per-call API logging and sharing controls. The hydrated project page did not expose an effective special data-retention policy.",
+        "Cloudinary’s visible settings establish the backup toggle only. They do not answer the account CDN access-log window or inventory historical backups."
       ]
     }
   ]

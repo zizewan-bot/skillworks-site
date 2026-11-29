@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:31:58.469023Z",
+  "updated_at": "2026-11-29T06:40:59.152490Z",
   "status": "open",
   "items": [
     {
@@ -181,6 +181,17 @@
         "Inspect the bound Cloudinary environment backup toggle, storage and lifecycle, versions, CDN log retention and provider confirmation where not exposed.",
         "Approve per-category retention periods, implement a production-grade parent ownership procedure and operator intake, automate deletion and verify backups, copy/restore replay, child-data upstream boundaries, legal holds and vendor-side deletion.",
         "Bring the unexpected-exception fix into the exact release artifact and verify body, proxy, managed logging, trace, exporter and client boundaries before concluding purchase proofs are ephemeral."
+      ]
+    },
+    "privacy_vendor_and_restore": {
+      "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+      "open": [
+        "Confirm the effective OpenAI abuse-monitoring setting and model or endpoint eligibility with existing organization evidence or provider confirmation. Verify what fully satisfies the under-18 data transfer boundary for potentially identifying inputs.",
+        "Obtain Cloudinary CDN request log retention and IP masking for the bound environment. Inventory any older or manual asset revisions and backups before claiming a deletion window.",
+        "Approve and implement production retention rules, parent ownership verification, durable separate approval records and restore-before-exposure controls. The archive replay here used a synthetic journal and local PostgreSQL, with no managed Cloud SQL restore or live deletion.",
+        "Verify managed request body capture, proxy, log/trace exporter, and candidate iOS diagnostics against the paired release before finalizing Purchase History disclosure.",
+        "Keep production subscription pairing, China mainland evidence, App Review and pricing gates from the previous closeout."
       ]
     }
   }
