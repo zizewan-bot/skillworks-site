@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T07:06:50.149739Z",
+  "updated_at": "2026-11-29T07:19:46.886332Z",
   "status": "open",
   "items": [
     {
@@ -213,6 +213,15 @@
         "Approve and verify actual guardian identity and relationship sources, enrolled support roles, notice delivery, handling of disputes and identity material, independent deletion journal, and restore replay in the approved release process.",
         "Close Cloud Trace evidence for each applicable request pathway before classifying purchase proofs as ephemeral for the paired release. Check if trace storage or observability scope prevents span retrieval; do not treat absent API data as a no-capture result.",
         "Keep prior subscription backend, privacy classification, regional and separate App Review and pricing prerequisites active."
+      ]
+    },
+    "privacy_release_build19": {
+      "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
+      "open": [
+        "Verify vendor-specific abuse-monitoring, CDN request logs and historical backup controls before claiming final retention periods. The owner asked to continue other work without waiting for vendor replies.",
+        "Approve and verify live guardian evidence sources, responsible staff, secure intake and notification. Confirm production retention and restored-data deletion controls before committing to external guarantees.",
+        "Finalize the exact App Store privacy answers and manifest against the paired app/API release. Purchase History remains conditional, and the earlier subscription and China mainland release prerequisites remain active."
       ]
     }
   }
