@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:13:39.748820Z",
-  "status": "production_image_generation_live_text_release_pending",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
     "manifest.json",
@@ -43,16 +43,16 @@
     "Twenty-five synthetic samples passed with production provider credentials, assets cleaned, and production admission and delivery held.",
     "Ordinary authenticated image generation opened, automatic production Scheduler verified and historical work held.",
     "Authenticated production operations dashboard and test alert delivery verified.",
-    "WP10: PostgreSQL outbox, process interruption, bounded retry, and scoped migration passed in isolation."
+    "WP10: PostgreSQL outbox, process interruption, bounded retry, and scoped migration passed in isolation.",
+    "WP10: Production rollout of the recoverable text job candidate."
   ],
   "not_completed": [
-    "Owner approval and production rollout of durable progressive text completion.",
     "Representative automatic production generation volumes for queue timing, failure rates and usage costs.",
     "Text and provider invoice reconciliation and current-period infrastructure attribution.",
     "Public App Store distribution and subscriber entitlements remain outside the verified scope."
   ],
-  "production_changed": false,
-  "phase": "Image generation live; progressive text recovery verified in isolation",
+  "production_changed": true,
+  "phase": "Production image and durable progressive text generation enabled",
   "code_commits": {
     "backend": "24c119f8cbad0068fb155c2d51015520a0818f16",
     "ios": "31ca2779c0a7fd54e63f49f3f8315d69709e097e"
@@ -64,7 +64,7 @@
     "restricted_records": "https://glen.skillworks.dev/picture-dictionary/internal/",
     "site_pr": "https://github.com/zizewan-bot/skillworks-site/pull/2"
   },
-  "production_change_scope": "This package published engineering records only. Application revisions, database, queue and Scheduler were unchanged.",
+  "production_change_scope": "Approved API and private worker deployment, additive text job table, and a temporary dispatch hold during cutover.",
   "documentation_updated": true,
   "latest_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
   "iphone_offline_recovery": {
@@ -601,7 +601,45 @@
       "An interrupted upstream provider call can have unknown billing. The claim consumes one bounded attempt even when the application receives no result.",
       "No new production generation samples are available for queue latency, failure rate, or usage-based cost."
     ],
-    "next_action": "Obtain explicit approval for production release of the API and private worker."
+    "next_action": "Obtain explicit approval for production release of the API and private worker.",
+    "production_release": {
+      "id": "production-durable-progressive-text-release",
+      "work_package": "WP10",
+      "status": "production_live_verified",
+      "updated_at": "2026-11-29T01:28:11.853859Z",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+      "production_release_confirmed": true,
+      "production_admission_restored_at": "2026-11-29T01:26:34.656693+00:00",
+      "durable_text_cohort_from_utc": "2026-11-29T01:25:02.945943+00:00",
+      "verified": {
+        "fresh_managed_backup_successful": true,
+        "prior_restore_data_plane_verified": true,
+        "production_default_traffic_percent": 100,
+        "automatic_scheduler_http": 200,
+        "text_dispatch_cycle_logged": true,
+        "production_text_job_table_verified": true,
+        "production_scheduler_enabled": true,
+        "production_queue_running": true,
+        "text_jobs_by_status": {},
+        "historical_image_rows_held": 1508,
+        "historical_text_rows_held": 7,
+        "historical_image_job_attempts": 0,
+        "historical_text_jobs_enqueued": 0,
+        "paid_synthetic_calls": 0,
+        "manual_scheduler_triggers": 0
+      },
+      "failures": [
+        "A local script import shadowed datetime before any production change. Corrected the import and reran preflight.",
+        "The first public API authorization probe timed out during a local TLS handshake. Production traffic had not moved. The rollback restored the original admission and automatic delivery and retained the empty additive table. The retry used a cloud-native identity probe and a fresh historical boundary without rebuilding the candidate."
+      ],
+      "unverified": [
+        "The first natural dispatcher cycle verifies routing and the new dispatcher, while a real text completion needs an organic new lookup.",
+        "Cost attribution remains coverage-limited. A provider request interrupted after it starts may remain unpriced."
+      ],
+      "rollback": null,
+      "initial_attempt_rolled_back_before_traffic_shift": true,
+      "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
+    }
   },
   "latest_candidate_backend_code_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
 }

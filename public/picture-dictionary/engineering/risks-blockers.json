@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "open",
   "items": [
     {
@@ -144,12 +144,11 @@
     }
   ],
   "durable_progressive_text": {
-    "status": "isolated_verified_awaiting_owner_production_approval",
+    "status": "production_live_verified",
     "open": [
-      "Owner production approval pending.",
-      "Maintain the history cutoff and keep unresolved durable rows fenced during rollback.",
-      "Provider billing may remain unknown after an interrupted started call.",
-      "Production organic task latency and cost series await eligible traffic."
+      "Organic text completions, queue latency, failure rate and usage-based cost need production samples.",
+      "An interrupted request may still incur provider billing without returning usage.",
+      "Keep managed rows fenced during any rollback and preserve the historical cutoff."
     ]
   }
 }

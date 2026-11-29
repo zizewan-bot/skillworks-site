@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "partial",
   "actual_billing_usd": null,
   "estimated_cost_usd": null,
@@ -171,5 +171,49 @@
       "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "https://developers.openai.com/api/docs/models/gpt-4o-mini"
     ]
+  },
+  "monthly_reconciliation": {
+    "status": "google_cloud_reconciled_other_providers_pending",
+    "target": "2026-10",
+    "evidence_available": [
+      "Published rate usage estimates for covered OpenAI calls"
+    ],
+    "access_checks": [
+      "Google Cloud billing account is visible",
+      "No BigQuery dataset visible in application project",
+      "No matching invoice in the searched connected mailbox",
+      "Accessible BigQuery project search found no datasets in six projects and could not list one project."
+    ],
+    "blockers": [
+      "Supplier statements for OpenAI and Cloudinary are not available in the current session."
+    ],
+    "actual_invoice_amounts_verified": true,
+    "reconciliation_complete": false,
+    "actual_invoices": {
+      "openai": "pending",
+      "google_cloud": "reconciled",
+      "cloudinary": "pending",
+      "postgresql": "pending_independent_supplier_confirmation"
+    },
+    "google_cloud": {
+      "scope": "Google Cloud only",
+      "period": "2026-10",
+      "status": "project_cost_table_reconciled_to_statement",
+      "source_documents_downloaded": [
+        "account statement PDF",
+        "project-filtered cost table CSV"
+      ],
+      "statement_reconciles_to_project_cost": true,
+      "costs_shared_publicly": false,
+      "other_provider_invoice_reconciliation": "pending"
+    }
+  },
+  "durable_text_production_release": {
+    "status": "production_live_verified",
+    "at": "2026-11-29T01:27:38.112178+00:00",
+    "synthetic_paid_calls": 0,
+    "organic_openai_estimate_usd": null,
+    "text_billing_attribution": "unreconciled",
+    "note": "Empty usage estimates require organic task samples; this is not an infrastructure or provider invoice."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "frozen_production_cutover_complete_delivery_held",
   "owner_approval_required": false,
   "production_switch_performed": true,
@@ -1010,5 +1010,43 @@
       "The ordinary App route uses the deployed authenticated-account allowance. Subscriber entitlements are not part of this launch acceptance."
     ],
     "next_action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
+  },
+  "durable_text_production_release": {
+    "id": "production-durable-progressive-text-release",
+    "work_package": "WP10",
+    "status": "production_live_verified",
+    "updated_at": "2026-11-29T01:28:11.853859Z",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "production_release_confirmed": true,
+    "production_admission_restored_at": "2026-11-29T01:26:34.656693+00:00",
+    "durable_text_cohort_from_utc": "2026-11-29T01:25:02.945943+00:00",
+    "verified": {
+      "fresh_managed_backup_successful": true,
+      "prior_restore_data_plane_verified": true,
+      "production_default_traffic_percent": 100,
+      "automatic_scheduler_http": 200,
+      "text_dispatch_cycle_logged": true,
+      "production_text_job_table_verified": true,
+      "production_scheduler_enabled": true,
+      "production_queue_running": true,
+      "text_jobs_by_status": {},
+      "historical_image_rows_held": 1508,
+      "historical_text_rows_held": 7,
+      "historical_image_job_attempts": 0,
+      "historical_text_jobs_enqueued": 0,
+      "paid_synthetic_calls": 0,
+      "manual_scheduler_triggers": 0
+    },
+    "failures": [
+      "A local script import shadowed datetime before any production change. Corrected the import and reran preflight.",
+      "The first public API authorization probe timed out during a local TLS handshake. Production traffic had not moved. The rollback restored the original admission and automatic delivery and retained the empty additive table. The retry used a cloud-native identity probe and a fresh historical boundary without rebuilding the candidate."
+    ],
+    "unverified": [
+      "The first natural dispatcher cycle verifies routing and the new dispatcher, while a real text completion needs an organic new lookup.",
+      "Cost attribution remains coverage-limited. A provider request interrupted after it starts may remain unpriced."
+    ],
+    "rollback": null,
+    "initial_attempt_rolled_back_before_traffic_shift": true,
+    "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
   }
 }

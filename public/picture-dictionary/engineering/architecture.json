@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "source_and_staging_verified",
   "current": [
     "SwiftUI iOS with local learning history",
@@ -25,7 +25,7 @@
     "glen_specification_version": 153
   },
   "progressive_text_recovery": {
-    "status": "isolated_verified_awaiting_owner_production_approval",
+    "status": "production_live_verified",
     "write": "Commit one text job with the dictionary word and daily debit.",
     "deliver": "Existing Scheduler dispatches through the authenticated private worker route using the same managed queue.",
     "recover": "Database lease, fenced completion, persistent attempt budget and timed redispatch.",

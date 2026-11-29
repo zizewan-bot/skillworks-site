@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:13:39.748820Z",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -260,5 +260,26 @@
     "historical_retroactive_jobs": 0,
     "historical_attempts": 0,
     "release_experiment_provider_calls": 0
+  },
+  "durable_text_production_release_observation": {
+    "status": "production_live_verified",
+    "observed_at": "2026-11-29T01:27:38.112178+00:00",
+    "lookback": "24h",
+    "anonymous_metrics": {
+      "requests": 1.0,
+      "image_cache_pct": 100.0,
+      "new_words": null,
+      "quota_denials": null,
+      "lookup_p95_ms": 97.5,
+      "queue_p95_ms": null,
+      "worker_finish_p95_ms": null,
+      "image_failure_pct": null,
+      "openai_estimate_usd": null,
+      "unattributed_calls": null
+    },
+    "durable_text_jobs_by_status": {},
+    "new_image_jobs_since_public_opening": 0,
+    "daily_debits_observed_in_database_since_public_opening": 0,
+    "notes": "Missing organic task data remain null. Usage estimates do not represent invoices."
   }
 }

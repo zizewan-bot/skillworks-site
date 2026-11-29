@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:25:35.856518+00:00",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
   "status": "in_progress",
   "packages": [
     {
@@ -73,8 +73,8 @@
     {
       "id": "WP10",
       "title": "Recoverable progressive text jobs",
-      "status": "production_release_retry_after_pretraffic_rollback",
-      "remaining": "The first authorization probe timed out before traffic changed. Original admission and delivery were restored. Retry approved candidate with a native identity probe.",
+      "status": "production_live_verified",
+      "remaining": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives.",
       "evidence": "tests.json",
       "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
     }
