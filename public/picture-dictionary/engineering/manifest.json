@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:01:51.631149Z",
   "status": "in_progress",
   "version": "1.1.0",
   "url": "https://skillworks.dev/picture-dictionary/engineering/manifest.json",
@@ -43,7 +43,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/work-packages.json",
       "path": "work-packages.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-28T02:59:52.801257Z",
+      "updated_at": "2026-11-29T01:01:51.631149Z",
       "status": "in_progress"
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/monitoring-baseline.json",
       "path": "monitoring-baseline.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-28T20:04:32.579247Z",
+      "updated_at": "2026-11-29T00:57:08.515349Z",
       "status": "partial"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/costs.json",
       "path": "costs.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-28T20:04:32.579247Z",
+      "updated_at": "2026-11-28T21:19:10.246432Z",
       "status": "partial"
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/next-actions.json",
       "path": "next-actions.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-28T20:04:32.579247Z",
+      "updated_at": "2026-11-29T01:01:51.631149Z",
       "status": "pending"
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/timeline.jsonl",
       "path": "timeline.jsonl",
       "version": "1.0.0",
-      "updated_at": "2026-11-28T20:04:32.579247Z",
+      "updated_at": "2026-11-29T01:01:51.631149Z",
       "status": "append_only"
     },
     {

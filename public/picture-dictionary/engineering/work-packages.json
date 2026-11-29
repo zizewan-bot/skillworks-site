@@ -1,45 +1,50 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T02:59:52.801257Z",
+  "updated_at": "2026-11-29T01:01:51.631149Z",
   "status": "in_progress",
   "packages": [
     {
       "id": "WP00",
       "title": "Audit records and publication skeleton",
       "status": "published",
-      "remaining": "Owner browser-session positive check of internal route remains unverified"
+      "remaining": "Public records and the authenticated operations dashboard are verified.",
+      "evidence": "manifest.json"
     },
     {
       "id": "WP01",
       "title": "Production/staging baseline",
-      "status": "partial",
-      "remaining": "Generation success percentiles and billing unmeasured"
+      "status": "live_baseline_collecting",
+      "remaining": "Organic generation percentiles and failure rates need production samples.",
+      "evidence": "monitoring-baseline.json"
     },
     {
       "id": "WP02",
       "title": "Durable image jobs and worker",
-      "status": "cloud_fixture_recovery_verified",
-      "remaining": "Real provider acceptance and production activation remain gated"
+      "status": "image_generation_live",
+      "remaining": "Authenticated production opening and controlled real-provider acceptance passed. Historical work remains held.",
+      "evidence": "production-cutover-review.json"
     },
     {
       "id": "WP03",
       "title": "Shared iOS connection recovery",
       "status": "internal_testflight_device_acceptance_complete",
-      "remaining": "Production mobile rollout is tracked separately",
+      "remaining": "Public App Store distribution and subscriber entitlements remain unverified.",
       "evidence": "tests.json"
     },
     {
       "id": "WP04",
       "title": "Anonymous operations and costs",
-      "status": "partial",
-      "remaining": "Image/vision ledger and GCP monitoring configured; text/billing attribution and notification destination pending"
+      "status": "production_monitoring_live_reconciliation_partial",
+      "remaining": "Anonymous operations and archived Google Cloud reconciliation are documented. Current provider and platform invoice attribution remain incomplete.",
+      "evidence": "costs.json"
     },
     {
       "id": "WP05",
       "title": "Regression, staging and showcase",
-      "status": "partial",
-      "remaining": "Showcase published without unmeasured success claims; paid provider acceptance and production rollout pending"
+      "status": "showcase_published_backend_live",
+      "remaining": "The public showcase and production backend are live. Mobile public distribution is tracked separately.",
+      "evidence": "production-cutover-review.json"
     },
     {
       "id": "WP06",
@@ -64,6 +69,13 @@
       "title": "Single live model sample through Cloud Tasks",
       "status": "live_queued_single_sample_passed",
       "evidence": "provider-pilot.json"
+    },
+    {
+      "id": "WP10",
+      "title": "Recoverable progressive text jobs",
+      "status": "isolated_implementation_in_progress",
+      "remaining": "Verify durable text delivery and recovery with provider-free fixtures; wait for separate production approval.",
+      "evidence": "tests.json"
     }
   ]
 }

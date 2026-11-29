@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-28T20:04:32.579247Z",
+  "updated_at": "2026-11-29T01:01:51.631149Z",
   "status": "pending",
   "actions": [
     {
@@ -77,5 +77,9 @@
   "ordinary_public_launch": {
     "status": "public_generation_live",
     "action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
+  },
+  "durable_progressive_text": {
+    "status": "isolated_implementation_in_progress",
+    "action": "Verify crash recovery and bounded retries without provider calls. Production release requires a separate approval."
   }
 }
