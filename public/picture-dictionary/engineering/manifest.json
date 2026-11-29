@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T01:19:33.050182Z",
+  "updated_at": "2026-11-29T01:25:35.856518+00:00",
   "status": "in_progress",
   "version": "1.1.0",
   "url": "https://skillworks.dev/picture-dictionary/engineering/manifest.json",
@@ -43,7 +43,7 @@
       "url": "https://skillworks.dev/picture-dictionary/engineering/work-packages.json",
       "path": "work-packages.json",
       "version": "1.0.0",
-      "updated_at": "2026-11-29T01:19:33.050182Z",
+      "updated_at": "2026-11-29T01:25:35.856518+00:00",
       "status": "in_progress"
     },
     {
