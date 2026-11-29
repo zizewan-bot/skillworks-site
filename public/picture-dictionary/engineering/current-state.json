@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:28:21.964183Z",
+  "updated_at": "2026-11-29T05:37:03.802292Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -1041,7 +1041,7 @@
     "price_changed": false
   },
   "apple_sandbox_build_17": {
-    "status": "apple_sandbox_validation_stopped_at_owner_direction",
+    "status": "sandbox_cleanup_complete_test_device_build_15_restored",
     "at": "2026-11-29T05:11:02.613196Z",
     "work_package": "WP12",
     "candidate": "1.0.1 (17)",
@@ -1130,6 +1130,40 @@
       "app_review_submission": false,
       "retail_price_change": false,
       "device_note": "Build 17 remains installed on the test iPhone. No uninstall or replacement was performed after the stop instruction."
+    },
+    "cleanup": {
+      "status": "sandbox_cleanup_complete_test_device_build_15_restored",
+      "at": "2026-11-29T05:37:03.802292Z",
+      "device_restore": {
+        "device_before": "1.0.1 (17)",
+        "device_after": "1.0.1 (15)",
+        "in_place_install": true,
+        "uninstall_performed": false,
+        "pre_and_post_container_files": 33,
+        "byte_identical_files": 31,
+        "only_os_app_ui_snapshots_changed": true,
+        "learning_history_byte_identical": true,
+        "preferences_byte_identical": true,
+        "independent_targeted_copies_passed": true,
+        "full_post_install_copy_console_timed_out": true,
+        "prior_development_archive_used": true,
+        "staging_binding_preserved": true,
+        "no_app_launch": true,
+        "keychain_modified": false
+      },
+      "dedicated_key": {
+        "apple_ui_active_key_count": 0,
+        "apple_ui_revoked_key_count": 1,
+        "dedicated_label_confirmed_in_revoked_list": true,
+        "local_iap_private_key_removed": true,
+        "isolated_local_credentials_removed": 5
+      },
+      "temporary_local_data_copies_removed": true,
+      "previous_sandbox_validation_remains_cancelled": true,
+      "production_mutation": false,
+      "sandbox_transactions_initiated": 0,
+      "app_review_submitted": false,
+      "retail_prices_changed": false
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:28:21.964183Z",
+  "updated_at": "2026-11-29T05:37:03.802292Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -144,7 +144,7 @@
     "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
     "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
     "compatibility_candidate": "1.0.1 (17)",
-    "apple_sandbox_status": "apple_sandbox_validation_stopped_at_owner_direction",
+    "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
     "apple_sandbox_next_actions": []
   }
 }

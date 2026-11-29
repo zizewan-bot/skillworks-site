@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:28:21.964183Z",
+  "updated_at": "2026-11-29T05:37:03.802292Z",
   "status": "open",
   "items": [
     {
@@ -169,7 +169,7 @@
       "Obtain separate owner confirmations for App Review submission and any price activation."
     ],
     "note": "Build 14 source remains unavailable. Candidate-local results apply to 1.0.1 (17). A separate signed Apple Sandbox rehearsal is pending.",
-    "apple_sandbox_status": "apple_sandbox_validation_stopped_at_owner_direction",
-    "apple_sandbox_blocker": "No Apple Sandbox result was obtained before the owner stopped validation."
+    "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
+    "apple_sandbox_blocker": "The owner cancelled Sandbox validation. The temporary key was revoked and the prior test iPhone build was restored with app data intact."
   }
 }

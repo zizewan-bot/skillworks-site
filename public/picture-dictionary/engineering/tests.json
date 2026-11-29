@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:28:21.964183Z",
+  "updated_at": "2026-11-29T05:37:03.802292Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3623,6 +3623,48 @@
         "The Apple create-key screen initially did not refresh after submission. A fresh signed-in page confirmed exactly one key; no second request was sent.",
         "The first isolated service start reached the test schema before it existed. Schema initialization was moved before app import; the corrected service passed local checks.",
         "The service stopped cleanly but its disposable schema remained. Verified that it contained no app users and only the seeded cache fixture, then removed the exact local schema."
+      ]
+    },
+    {
+      "id": "wp12-build-15-device-restore-and-sandbox-key-revocation",
+      "status": "sandbox_cleanup_complete_test_device_build_15_restored",
+      "at": "2026-11-29T05:37:03.802292Z",
+      "verified": {
+        "status": "sandbox_cleanup_complete_test_device_build_15_restored",
+        "at": "2026-11-29T05:37:03.802292Z",
+        "device_restore": {
+          "device_before": "1.0.1 (17)",
+          "device_after": "1.0.1 (15)",
+          "in_place_install": true,
+          "uninstall_performed": false,
+          "pre_and_post_container_files": 33,
+          "byte_identical_files": 31,
+          "only_os_app_ui_snapshots_changed": true,
+          "learning_history_byte_identical": true,
+          "preferences_byte_identical": true,
+          "independent_targeted_copies_passed": true,
+          "full_post_install_copy_console_timed_out": true,
+          "prior_development_archive_used": true,
+          "staging_binding_preserved": true,
+          "no_app_launch": true,
+          "keychain_modified": false
+        },
+        "dedicated_key": {
+          "apple_ui_active_key_count": 0,
+          "apple_ui_revoked_key_count": 1,
+          "dedicated_label_confirmed_in_revoked_list": true,
+          "local_iap_private_key_removed": true,
+          "isolated_local_credentials_removed": 5
+        },
+        "temporary_local_data_copies_removed": true,
+        "previous_sandbox_validation_remains_cancelled": true,
+        "production_mutation": false,
+        "sandbox_transactions_initiated": 0,
+        "app_review_submitted": false,
+        "retail_prices_changed": false
+      },
+      "failures": [
+        "The full post-install device copy timed out. Independent targeted downloads of the learning history and preferences succeeded, and both files matched the pre-install copy byte for byte."
       ]
     }
   ]
