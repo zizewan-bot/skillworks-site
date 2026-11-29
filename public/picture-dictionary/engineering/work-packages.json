@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:11:02.613196Z",
+  "updated_at": "2026-11-29T05:28:21.964183Z",
   "status": "in_progress",
   "packages": [
     {
@@ -89,14 +89,14 @@
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
       "status": "compatibility_candidate_local_acceptance_passed_release_held",
-      "remaining": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials.",
+      "remaining": "Apple Sandbox testing stopped at owner direction. App Review submission and price activation still require separate owner confirmations.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
       "verified_live_build": "1.0 (14)",
       "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
       "compatibility_candidate": "1.0.1 (17)",
-      "apple_sandbox_status": "apple_sandbox_17_preflight_passed_full_chain_blocked"
+      "apple_sandbox_status": "apple_sandbox_validation_stopped_at_owner_direction"
     }
   ]
 }

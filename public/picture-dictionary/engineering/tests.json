@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:12:52.598383Z",
+  "updated_at": "2026-11-29T05:28:21.964183Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3586,6 +3586,44 @@
         "note": "A local QA-only copy uses its own sign-in and learning-history storage. Its refund control requires a verified Apple Sandbox transaction and uses Apple’s refund sheet. Candidate subscription fulfillment logic was preserved."
       },
       "blocking": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-owner-stop",
+      "status": "apple_sandbox_validation_stopped_at_owner_direction",
+      "at": "2026-11-29T05:28:21.964183Z",
+      "verified": {
+        "status": "apple_sandbox_validation_stopped_at_owner_direction",
+        "at": "2026-11-29T05:28:21.964183Z",
+        "candidate": "1.0.1 (17)",
+        "owner_directed_stop": true,
+        "verified": {
+          "authorized_key_count_created": 1,
+          "new_key_retained_active": true,
+          "protected_local_key_storage": true,
+          "authorized_sandbox_server_probe": true,
+          "isolated_lan_tls_verified": true,
+          "qa_build_installed_on_test_iphone": true,
+          "qa_app_process_stopped": true,
+          "isolated_backend_stopped": true,
+          "isolated_test_database_schema_removed": true
+        },
+        "apple_test_accounts_created_by_agent": 0,
+        "tester_credential_form_submitted_by_agent": false,
+        "sandbox_signed_transactions_received": 0,
+        "apple_sandbox_lifecycle_executed": false,
+        "provider_calls": 0,
+        "paid_purchase_or_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_review_submission": false,
+        "retail_price_change": false,
+        "device_note": "Build 17 remains installed on the test iPhone. No uninstall or replacement was performed after the stop instruction."
+      },
+      "failures": [
+        "The Apple create-key screen initially did not refresh after submission. A fresh signed-in page confirmed exactly one key; no second request was sent.",
+        "The first isolated service start reached the test schema before it existed. Schema initialization was moved before app import; the corrected service passed local checks.",
+        "The service stopped cleanly but its disposable schema remained. Verified that it contained no app users and only the seeded cache fixture, then removed the exact local schema."
+      ]
     }
   ]
 }

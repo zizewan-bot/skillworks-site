@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:11:02.613196Z",
+  "updated_at": "2026-11-29T05:28:21.964183Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -144,12 +144,7 @@
     "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
     "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
     "compatibility_candidate": "1.0.1 (17)",
-    "apple_sandbox_status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
-    "apple_sandbox_next_actions": [
-      "Supply an existing In-App Purchase key or have the owner authorize a new one, and create or supply two dedicated Sandbox testers. Retain any signing material outside the repository and documentation.",
-      "Use a development-signed Build 17 with the unmodified App Store bundle identifier and an HTTPS isolated backend. Confirm the iPhone Sandbox account before any test purchase.",
-      "For each plan, test a purchase, a clean candidate launch as an existing subscriber, restoration, a renewed transaction, expiry after cancellation, and revocation on a fresh controlled purchase. Verify Apple-signed evidence, daily quota and synthetic-only provider counters.",
-      "Keep App Review submission and any pricing change behind separate owner confirmations."
-    ]
+    "apple_sandbox_status": "apple_sandbox_validation_stopped_at_owner_direction",
+    "apple_sandbox_next_actions": []
   }
 }

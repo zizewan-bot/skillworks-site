@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:11:02.613196Z",
+  "updated_at": "2026-11-29T05:28:21.964183Z",
   "status": "open",
   "items": [
     {
@@ -169,7 +169,7 @@
       "Obtain separate owner confirmations for App Review submission and any price activation."
     ],
     "note": "Build 14 source remains unavailable. Candidate-local results apply to 1.0.1 (17). A separate signed Apple Sandbox rehearsal is pending.",
-    "apple_sandbox_status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
-    "apple_sandbox_blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+    "apple_sandbox_status": "apple_sandbox_validation_stopped_at_owner_direction",
+    "apple_sandbox_blocker": "No Apple Sandbox result was obtained before the owner stopped validation."
   }
 }
