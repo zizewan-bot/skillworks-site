@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:36:51.698929Z",
+  "updated_at": "2026-11-29T02:39:39.283292Z",
   "status": "in_progress",
   "packages": [
     {
@@ -28,8 +28,8 @@
     {
       "id": "WP03",
       "title": "Shared iOS connection recovery",
-      "status": "internal_testflight_passed_public_preflight_blocked",
-      "remaining": "See App Store public-release preflight and choose purchase-free v1 or subscription scope.",
+      "status": "public_update_blocked_subscription_regression",
+      "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
       "evidence": "tests.json"
     },
     {
@@ -81,8 +81,8 @@
     {
       "id": "WP11",
       "title": "Billing closeout and App Store public-release preflight",
-      "status": "preflight_verified_submission_blocked",
-      "remaining": "Choose the public-release scope, resolve recorded release blockers, then request approval before submitting.",
+      "status": "public_update_blocked_subscription_regression",
+      "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
       "evidence": "tests.json"
     }
   ]

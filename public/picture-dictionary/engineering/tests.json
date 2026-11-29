@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:36:51.698929Z",
+  "updated_at": "2026-11-29T02:39:39.283292Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3144,11 +3144,11 @@
     },
     {
       "id": "wp11-ios-subscriptions-and-release-preflight",
-      "status": "preflight_verified_submission_blocked",
-      "updated_at": "2026-11-29T02:36:51.698929Z",
+      "status": "public_update_blocked_subscription_regression",
+      "updated_at": "2026-11-29T02:39:39.283292Z",
       "verified": {
-        "status": "preflight_verified_submission_blocked",
-        "subscription_entitlement": "blocked_missing_end_to_end_integration",
+        "status": "public_update_blocked_subscription_regression",
+        "subscription_entitlement": "failed_candidate_regresses_existing_public_subscriptions",
         "isolated_tests_passed": 14,
         "tested_free_allowance": true,
         "tested_forged_subscription_header_denied_at_free_limit": true,
@@ -3169,9 +3169,10 @@
           "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
           "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
           "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
-          "Decide the first public release scope. If it includes subscriptions, implement and test StoreKit purchase, restore, renewal, expiry and revocation with server-side verified entitlements and the parental controls required for the selected category."
+          "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
+          "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
         ],
-        "release_policy_conflict": "Existing product privacy text specifies a purchase-free v1; the broader backlog lists subscriptions. The owner must choose the intended public-release scope before review.",
+        "release_policy_conflict": "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app.",
         "approval_required_before_app_store_submission": true,
         "sources": {
           "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
@@ -3181,7 +3182,9 @@
           "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
           "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
           "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
-          "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/"
+          "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/",
+          "current_app_store_listing": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+          "apple_settlement": "https://glen.skillworks.dev/picture-dictionary/internal/cumulative-finances.json"
         },
         "failures": [
           "App Store Connect redirected to sign-in; current account-only metadata was not inspected.",
@@ -3190,7 +3193,20 @@
         "assumptions": [
           "Public privacy copy and Apple privacy declarations have not been re-signed off against the anonymous backend operational data.",
           "Tests used isolated PostgreSQL and substitutes rather than StoreKit or real paid services."
-        ]
+        ],
+        "existing_public_app": {
+          "current_public_version": "1.0",
+          "first_public_release_date": "2026-06-27",
+          "us_rating": "4+",
+          "source": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+          "lookup_source": "https://itunes.apple.com/lookup?id=6777171592&country=us",
+          "existing_subscriptions": [
+            "Monthly Premium",
+            "Yearly Premium"
+          ],
+          "financial_record_through": "2026-10-31"
+        },
+        "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval."
       }
     }
   ]

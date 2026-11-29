@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:36:51.698929Z",
+  "updated_at": "2026-11-29T02:39:39.283292Z",
   "status": "partial",
   "actual_billing_usd": null,
   "estimated_cost_usd": null,
@@ -235,13 +235,15 @@
       "November Google Cloud project-only report was exported and the unrounded service rows summed exactly to its total.",
       "Managed PostgreSQL is accounted for in the Cloud SQL line once.",
       "OpenAI project usage was verified on Analytics; organization prepayments were verified separately and excluded from project consumption.",
-      "The current Cloudinary product environment is on the Free plan; no matching 2026 bill was visible."
+      "The current Cloudinary product environment is on the Free plan; no matching 2026 bill was visible.",
+      "Apple subscription proceeds were separately reconciled through the verified October settlement period. Keep November project meter readings distinct from the closed period."
     ],
     "outstanding": [
       "Final November Google Cloud statement after month close.",
       "OpenAI prepayment-to-project allocation and per-task text attribution.",
       "Any Cloudinary invoice amount outside the visible account or period remains unverified."
     ],
-    "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
+    "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json",
+    "internal_apple_settlement_record": "https://glen.skillworks.dev/picture-dictionary/internal/cumulative-finances.json"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:36:51.698929Z",
+  "updated_at": "2026-11-29T02:39:39.283292Z",
   "status": "open",
   "items": [
     {
@@ -152,12 +152,13 @@
     ]
   },
   "app_store_public_release": {
-    "status": "preflight_verified_submission_blocked",
+    "status": "public_update_blocked_subscription_regression",
     "open": [
       "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
       "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
       "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
-      "Decide the first public release scope. If it includes subscriptions, implement and test StoreKit purchase, restore, renewal, expiry and revocation with server-side verified entitlements and the parental controls required for the selected category."
+      "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
+      "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
     ]
   }
 }
