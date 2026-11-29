@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:53:48.522611Z",
+  "updated_at": "2026-11-29T07:06:50.149739Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -4037,6 +4037,43 @@
       },
       "failures": [
         "The initial proxy startup was corrected. A separate caller debug log acted as a positive control for unsafe URL logging."
+      ]
+    },
+    {
+      "id": "wp12-manual-guardian-and-managed-observability",
+      "at": "2026-11-29T07:06:50.149739Z",
+      "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+      "verified": {
+        "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+        "updated_at": "2026-11-29T07:06:50.149739Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "openai_escalation_waiting_for_reply": true,
+        "cloudinary_reply_pending": true,
+        "local_manual_guardian_cases_passed": 7,
+        "real_parent_relationship_and_operator_controls_verified": false,
+        "native_cloud_run_log_cases_passed": 2,
+        "forced_context_cloud_run_log_cases_passed": 5,
+        "managed_proxy_and_cloud_logging_body_proof_absence_verified": true,
+        "managed_spans_inspected_with_no_proof_for_forced_context": 0,
+        "managed_spans_inspected_with_no_proof_for_native_context": 0,
+        "managed_span_coverage_complete": false,
+        "temporary_environment_cleanup_verified": true,
+        "production_application_and_delivery_unchanged": true,
+        "app_store_connect_changed": false,
+        "distribution_regions_changed": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "paid_ai_or_apple_requests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Managed request and container logs passed. Forced-context trace bodies were not retrievable."
       ]
     }
   ]

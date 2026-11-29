@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:53:48.522611Z",
+  "updated_at": "2026-11-29T07:06:50.149739Z",
   "status": "open",
   "items": [
     {
@@ -203,6 +203,16 @@
         "Before disclosure, verify real parent enrollment or representative identity checks and the operational support workflow, implement an authorized deletion process and validate the exact release infrastructure. The approval identity in the lab was synthetic.",
         "Verify managed production-equivalent logs and traces before closing Purchase History classification. The local NGINX and OpenTelemetry setup was a lab configuration with no traffic or changes on the serving application.",
         "Preserve prior subscription and regional prerequisites, and the separate submission and pricing approvals."
+      ]
+    },
+    "privacy_managed_guardian": {
+      "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
+      "open": [
+        "Wait for OpenAI human confirmation of the actual abuse-monitoring retention and for Cloudinary account-specific CDN request-log, IP masking and historical backup details.",
+        "Approve and verify actual guardian identity and relationship sources, enrolled support roles, notice delivery, handling of disputes and identity material, independent deletion journal, and restore replay in the approved release process.",
+        "Close Cloud Trace evidence for each applicable request pathway before classifying purchase proofs as ephemeral for the paired release. Check if trace storage or observability scope prevents span retrieval; do not treat absent API data as a no-capture result.",
+        "Keep prior subscription backend, privacy classification, regional and separate App Review and pricing prerequisites active."
       ]
     }
   }
