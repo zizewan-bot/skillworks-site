@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "updated_at": "2026-11-29T03:06:45.054625Z",
   "status": "partial",
   "window": {
     "requested_days": 7,
@@ -312,5 +312,16 @@
     "new_text_jobs_by_status": {},
     "new_image_jobs": 0,
     "paid_test_calls": 0
+  },
+  "pricing_approval_round_production_observation": {
+    "at": "2026-11-29T03:04:45.662687+00:00",
+    "same_revisions": true,
+    "scheduler": "ENABLED",
+    "queue": "RUNNING",
+    "historical_image_pending_held": 1508,
+    "historical_text_pending_held": 7,
+    "new_text_jobs_by_status": {},
+    "new_image_jobs": 0,
+    "synthetic_paid_calls": 0
   }
 }

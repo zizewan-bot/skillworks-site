@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:04:11.811366Z",
+  "updated_at": "2026-11-29T03:06:45.054625Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -141,6 +141,7 @@
     "approval_gates": {
       "app_review_submission": "separate_owner_confirmation_required",
       "app_store_price_activation": "separate_owner_confirmation_required"
-    }
+    },
+    "provenance_status": "awaiting_owner_app_store_connect_login"
   }
 }

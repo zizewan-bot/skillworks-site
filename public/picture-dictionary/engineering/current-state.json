@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "updated_at": "2026-11-29T03:06:45.054625Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -834,5 +834,40 @@
       "First isolated StoreKit fixture compile rejected the refund transaction identifier type; corrected to UInt.",
       "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
     ]
+  },
+  "published_build_and_subscription_provenance": {
+    "status": "awaiting_owner_app_store_connect_login",
+    "at": "2026-11-29T03:06:45.054625Z",
+    "app_store_version_publicly_verified": "1.0",
+    "protected_build_and_exact_product_ids_verified": false,
+    "source_commit_matched_to_published_build": false,
+    "signed_preflight_version": "1.0.1 (16)",
+    "signed_preflight_upload_or_submission_performed": false,
+    "public_storefront_prices_still_verified": true,
+    "new_test_runtime": "Apple iOS 27.2 Simulator runtime; staged for an independent local fixture retry",
+    "new_runtime_tests_status": "pending_download_and_run",
+    "real_product_lifecycle_tests": {
+      "purchase": "unverified",
+      "restore": "unverified",
+      "renewal": "unverified",
+      "expiry": "unverified",
+      "revocation": "unverified"
+    },
+    "production_observation": {
+      "at": "2026-11-29T03:04:45.662687+00:00",
+      "same_revisions": true,
+      "scheduler": "ENABLED",
+      "queue": "RUNNING",
+      "historical_image_pending_held": 1508,
+      "historical_text_pending_held": 7,
+      "new_text_jobs_by_status": {},
+      "new_image_jobs": 0,
+      "synthetic_paid_calls": 0
+    },
+    "owner_action_required": "Renew the App Store Connect sign-in to allow read-only inspection of the published 1.0 build and the two existing subscription product records.",
+    "separate_owner_gates": {
+      "app_review_submission": true,
+      "price_activation": true
+    }
   }
 }
