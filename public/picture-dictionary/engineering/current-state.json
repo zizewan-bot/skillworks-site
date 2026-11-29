@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:11:02.613196Z",
+  "updated_at": "2026-11-29T05:12:52.598383Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -1091,6 +1091,17 @@
     "app_store_upload": false,
     "app_review_submitted": false,
     "retail_prices_changed": false,
-    "blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+    "blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials.",
+    "qa_package": {
+      "candidate": "1.0.1 (17)",
+      "development_signature_verified": true,
+      "placeholder_loopback_endpoint": true,
+      "same_storekit_bundle_id": true,
+      "isolated_test_keychain_and_learning_history": true,
+      "other_transaction_environments_omitted_in_test_client": true,
+      "sandbox_refund_action_prepared": true,
+      "installed": false,
+      "note": "A local QA-only copy uses its own sign-in and learning-history storage. Its refund control requires a verified Apple Sandbox transaction and uses Apple’s refund sheet. Candidate subscription fulfillment logic was preserved."
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T05:11:02.613196Z",
+  "updated_at": "2026-11-29T05:12:52.598383Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3569,6 +3569,23 @@
         "For each plan, test a purchase, a clean candidate launch as an existing subscriber, restoration, a renewed transaction, expiry after cancellation, and revocation on a fresh controlled purchase. Verify Apple-signed evidence, daily quota and synthetic-only provider counters.",
         "Keep App Review submission and any pricing change behind separate owner confirmations."
       ]
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-qa-package",
+      "status": "device_build_verified_uninstalled",
+      "at": "2026-11-29T05:12:52.598383Z",
+      "verified": {
+        "candidate": "1.0.1 (17)",
+        "development_signature_verified": true,
+        "placeholder_loopback_endpoint": true,
+        "same_storekit_bundle_id": true,
+        "isolated_test_keychain_and_learning_history": true,
+        "other_transaction_environments_omitted_in_test_client": true,
+        "sandbox_refund_action_prepared": true,
+        "installed": false,
+        "note": "A local QA-only copy uses its own sign-in and learning-history storage. Its refund control requires a verified Apple Sandbox transaction and uses Apple’s refund sheet. Candidate subscription fulfillment logic was preserved."
+      },
+      "blocking": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
     }
   ]
 }
