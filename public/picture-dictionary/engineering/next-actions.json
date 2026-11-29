@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:40:59.152490Z",
+  "updated_at": "2026-11-29T06:53:48.522611Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -123,14 +123,15 @@
     }
   },
   "app_store_public_release": {
-    "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+    "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
     "approval_gate": true,
-    "action": "Confirm remaining vendor and operational privacy evidence before final disclosures and submission approval.",
+    "action": "Await account-specific vendor answers and resolve operational identity and telemetry evidence before final store disclosures.",
     "evidence": "tests.json",
     "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
     "privacy_closeout_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
     "privacy_retention_rehearsal_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
-    "privacy_vendor_restore_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json"
+    "privacy_vendor_restore_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+    "privacy_identity_trace_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json"
   },
   "subscription_update_release": {
     "status": "privacy_review_documented_release_held",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:40:59.152490Z",
+  "updated_at": "2026-11-29T06:53:48.522611Z",
   "status": "in_progress",
   "packages": [
     {
@@ -88,8 +88,8 @@
     {
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
-      "status": "candidate_log_and_restore_passed_privacy_evidence_open",
-      "remaining": "Close the actual vendor retention, operational deletion and managed logging evidence before finalizing disclosure and seeking separate approvals.",
+      "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+      "remaining": "Vendor responses, fully verified guardian operations and managed telemetry remain open for final privacy disclosures.",
       "evidence": "tests.json",
       "pricing_status": "approved_us_new_subscriber_price_plan_held",
       "provenance_status": "store_build_and_products_verified_source_snapshot_missing",

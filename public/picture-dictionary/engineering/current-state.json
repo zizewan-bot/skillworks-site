@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:40:59.152490Z",
+  "updated_at": "2026-11-29T06:53:48.522611Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -1466,6 +1466,35 @@
     "production_app_api_or_queue_changed": false,
     "app_store_connect_changed": false,
     "distribution_regions_changed": false,
+    "approval_gates": {
+      "submission": "separate_owner_confirmation",
+      "pricing": "separate_owner_confirmation"
+    },
+    "followup": "privacy_vendor_inquiries_and_identity_trace"
+  },
+  "privacy_vendor_inquiries_and_identity_trace": {
+    "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+    "updated_at": "2026-11-29T06:53:48.522611Z",
+    "work_package": "WP12",
+    "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
+    "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+    "openai_specialist_escalation_confirmed": true,
+    "openai_account_specific_reply_received": false,
+    "cloudinary_ticket_received": true,
+    "cloudinary_account_specific_reply_received": false,
+    "isolated_tests_passed": 2,
+    "synthetic_guardian_verifier_passed": true,
+    "synthetic_log_and_trace_lookup_scenarios_passed": 5,
+    "isolated_cleanup_verified": true,
+    "live_guardian_enrollment_or_relationship_verified": false,
+    "managed_proxy_and_trace_configuration_verified": false,
+    "privacy_policy_finalized": false,
+    "app_store_privacy_finalized": false,
+    "sandbox_run": false,
+    "production_app_api_or_queue_changed": false,
+    "distribution_regions_changed": false,
+    "store_metadata_changed": false,
+    "paid_tests": 0,
     "approval_gates": {
       "submission": "separate_owner_confirmation",
       "pricing": "separate_owner_confirmation"

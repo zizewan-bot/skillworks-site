@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T06:40:59.152490Z",
+  "updated_at": "2026-11-29T06:53:48.522611Z",
   "status": "open",
   "items": [
     {
@@ -192,6 +192,17 @@
         "Approve and implement production retention rules, parent ownership verification, durable separate approval records and restore-before-exposure controls. The archive replay here used a synthetic journal and local PostgreSQL, with no managed Cloud SQL restore or live deletion.",
         "Verify managed request body capture, proxy, log/trace exporter, and candidate iOS diagnostics against the paired release before finalizing Purchase History disclosure.",
         "Keep production subscription pairing, China mainland evidence, App Review and pricing gates from the previous closeout."
+      ]
+    },
+    "privacy_identity_and_trace": {
+      "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
+      "open": [
+        "Await written OpenAI confirmation of effective abuse-monitoring policy, content/metadata retention and endpoint exceptions for the bound API project.",
+        "Await written Cloudinary confirmation of raw/derived CDN request-log windows, IP masking, and extant manual or historical backups and inventory access.",
+        "Before disclosure, verify real parent enrollment or representative identity checks and the operational support workflow, implement an authorized deletion process and validate the exact release infrastructure. The approval identity in the lab was synthetic.",
+        "Verify managed production-equivalent logs and traces before closing Purchase History classification. The local NGINX and OpenTelemetry setup was a lab configuration with no traffic or changes on the serving application.",
+        "Preserve prior subscription and regional prerequisites, and the separate submission and pricing approvals."
       ]
     }
   }
