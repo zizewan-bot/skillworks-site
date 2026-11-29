@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:06:45.054625Z",
+  "updated_at": "2026-11-29T03:40:04.586668Z",
   "status": "production_live_verified",
   "actions": [
     {
@@ -132,7 +132,7 @@
     "status": "signed_preflight_held_subscriber_compatibility_unverified",
     "approval_gate": true,
     "remaining": [
-      "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
+      "Recover the exact Build 14 source tree or verify a historical Git revision against preserved archive evidence. The live build and both real subscription product IDs have been verified.",
       "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
       "Review final privacy disclosures against the exact candidate and any purchases implementation.",
       "Obtain owner approval for formal submission and separate approval before changing published prices."
@@ -142,6 +142,6 @@
       "app_review_submission": "separate_owner_confirmation_required",
       "app_store_price_activation": "separate_owner_confirmation_required"
     },
-    "provenance_status": "awaiting_owner_app_store_connect_login"
+    "provenance_status": "store_build_and_products_verified_source_snapshot_missing"
   }
 }

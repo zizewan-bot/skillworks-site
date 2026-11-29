@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:17:51.826723Z",
+  "updated_at": "2026-11-29T03:40:04.586668Z",
   "status": "provider_free_staging_verified",
   "runs": [
     {
@@ -3340,6 +3340,36 @@
         "local_result_bundle": "storekit-27-evidence.xcresult"
       },
       "blocking": "Authentication required to identify the originally shipped build and the two App Store Connect product IDs. This synthetic exercise does not validate current subscriber behavior."
+    },
+    {
+      "id": "wp12-app-store-live-14-read-only-provenance",
+      "status": "store_build_and_products_verified_source_snapshot_missing",
+      "at": "2026-11-29T03:40:04.586668Z",
+      "verified": {
+        "version": "1.0",
+        "build_number": "14",
+        "distribution_status": "Ready for Distribution",
+        "monthly_and_yearly_products_approved": true,
+        "archived_sdk_matches_uploaded_build": true,
+        "archived_subscription_object_contains_both_exact_store_product_ids": true,
+        "compiled_source_files": [
+          "SubscriptionStore.swift",
+          "PremiumView.swift",
+          "ParentalGateView.swift"
+        ],
+        "source_commit_matched_to_published_build": false,
+        "original_source_snapshot_available": false,
+        "original_uploaded_ipa_available": false,
+        "full_app_entitlement_lifecycle_verified": false,
+        "apple_edits": 0,
+        "paid_test_calls": 0,
+        "app_submission": false,
+        "retail_price_change": false,
+        "historical_backlog_replayed": false,
+        "application_production_mutation": false
+      },
+      "blocking": "The original editable archive source tree and uploaded IPA were not located. The exact Git commit and binary identity remain unverified.",
+      "evidence_scope": "App Store Connect and retained archive compiler artifacts. This audit did not exercise subscription transactions."
     }
   ]
 }

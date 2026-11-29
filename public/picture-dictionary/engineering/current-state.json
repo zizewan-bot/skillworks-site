@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:17:51.826723Z",
+  "updated_at": "2026-11-29T03:40:04.586668Z",
   "status": "production_image_and_durable_text_live",
   "agent": "codex/root",
   "read_first": [
@@ -652,7 +652,7 @@
     "positive_subscription_lifecycle_test": "unavailable_no_storekit_transaction_client_server_receipt_endpoint_or_entitlement_model",
     "public_submission_performed": false,
     "new_apple_upload_performed": false,
-    "read_only_app_store_connect_metadata_verified": false,
+    "read_only_app_store_connect_metadata_verified": true,
     "verification": {
       "existing_internal_testflight_version": "1.0.1 (15)",
       "existing_internal_testflight_points_to": "staging",
@@ -665,7 +665,7 @@
     "submission_blockers": [
       "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
       "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
-      "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
+      "Review the proposed version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts in App Store Connect.",
       "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
       "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
     ],
@@ -703,7 +703,8 @@
       ],
       "financial_record_through": "2026-10-31"
     },
-    "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval."
+    "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+    "read_only_app_store_connect_metadata_scope": "The live 1.0 build and both approved subscription products were checked. Proposed update metadata remains to be reviewed."
   },
   "remaining_cost_closeout": {
     "status": "project_usage_and_available_statements_reconciled_partially",
@@ -836,16 +837,16 @@
     ]
   },
   "published_build_and_subscription_provenance": {
-    "status": "awaiting_owner_app_store_connect_login",
-    "at": "2026-11-29T03:06:45.054625Z",
+    "status": "store_build_and_products_verified_source_snapshot_missing",
+    "at": "2026-11-29T03:40:04.586668Z",
     "app_store_version_publicly_verified": "1.0",
-    "protected_build_and_exact_product_ids_verified": false,
+    "protected_build_and_exact_product_ids_verified": true,
     "source_commit_matched_to_published_build": false,
     "signed_preflight_version": "1.0.1 (16)",
     "signed_preflight_upload_or_submission_performed": false,
     "public_storefront_prices_still_verified": true,
     "new_test_runtime": "Apple iOS 27.2 Simulator runtime; staged for an independent local fixture retry",
-    "new_runtime_tests_status": "pending_download_and_run",
+    "new_runtime_tests_status": "synthetic_monthly_and_yearly_lifecycle_passed",
     "real_product_lifecycle_tests": {
       "purchase": "unverified",
       "restore": "unverified",
@@ -864,7 +865,6 @@
       "new_image_jobs": 0,
       "synthetic_paid_calls": 0
     },
-    "owner_action_required": "Renew the App Store Connect sign-in to allow read-only inspection of the published 1.0 build and the two existing subscription product records.",
     "separate_owner_gates": {
       "app_review_submission": true,
       "price_activation": true
@@ -897,11 +897,39 @@
       ],
       "verified_original_transaction_chain_on_restore_and_renewal": true,
       "verified_expiry_and_refund_removal_from_current_entitlements": true,
-      "scope": "Synthetic fixture identifiers and a fixture-only application. Live Apple products and original app integration still await authoritative ID and source matching.",
+      "scope": "Synthetic fixture identifiers and a fixture-only application. Live product identifiers have since been verified in App Store Connect. Original application integration remains unverified.",
       "live_store_product_purchase_attempts": 0,
       "paid_tests": 0,
       "production_mutation": false,
       "local_result_bundle": "storekit-27-evidence.xcresult"
+    },
+    "app_store_connect_apps_page_visible": true,
+    "store_build_id_available": true,
+    "exact_monthly_and_yearly_product_ids_available": true,
+    "verified_live_build": "1.0 (14)",
+    "source_recovery_blocker": "The original editable archive source tree and uploaded IPA were not located. The exact Git commit and binary identity remain unverified.",
+    "read_only_verification": {
+      "version": "1.0",
+      "build_number": "14",
+      "distribution_status": "Ready for Distribution",
+      "monthly_and_yearly_products_approved": true,
+      "archived_sdk_matches_uploaded_build": true,
+      "archived_subscription_object_contains_both_exact_store_product_ids": true,
+      "compiled_source_files": [
+        "SubscriptionStore.swift",
+        "PremiumView.swift",
+        "ParentalGateView.swift"
+      ],
+      "source_commit_matched_to_published_build": false,
+      "original_source_snapshot_available": false,
+      "original_uploaded_ipa_available": false,
+      "full_app_entitlement_lifecycle_verified": false,
+      "apple_edits": 0,
+      "paid_test_calls": 0,
+      "app_submission": false,
+      "retail_price_change": false,
+      "historical_backlog_replayed": false,
+      "application_production_mutation": false
     }
   }
 }

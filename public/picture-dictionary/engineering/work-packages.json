@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "picture-dictionary-kids",
-  "updated_at": "2026-11-29T03:04:11.811366Z",
+  "updated_at": "2026-11-29T03:40:04.586668Z",
   "status": "in_progress",
   "packages": [
     {
@@ -89,9 +89,11 @@
       "id": "WP12",
       "title": "Subscriber continuity, signed update preflight and pricing review",
       "status": "signed_preflight_held_subscriber_compatibility_unverified",
-      "remaining": "Verify the live build, exact product IDs and existing subscriber entitlements, then request separate approval for submission and for any price activation.",
+      "remaining": "Recover the exact Build 14 source tree or a verifiable historical revision. Validate the existing subscriber entitlement lifecycle in isolation, then request separate approval for submission and price activation.",
       "evidence": "tests.json",
-      "pricing_status": "approved_us_new_subscriber_price_plan_held"
+      "pricing_status": "approved_us_new_subscriber_price_plan_held",
+      "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
+      "verified_live_build": "1.0 (14)"
     }
   ]
 }
