@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
+  "status": "in_progress",
+  "packages": [
+    {
+      "id": "WP00",
+      "title": "Audit records and publication skeleton",
+      "status": "published",
+      "remaining": "Public records and the authenticated operations dashboard are verified.",
+      "evidence": "manifest.json"
+    },
+    {
+      "id": "WP01",
+      "title": "Production/staging baseline",
+      "status": "live_baseline_collecting",
+      "remaining": "Organic generation percentiles and failure rates need production samples.",
+      "evidence": "monitoring-baseline.json"
+    },
+    {
+      "id": "WP02",
+      "title": "Durable image jobs and worker",
+      "status": "image_generation_live",
+      "remaining": "Authenticated production opening and controlled real-provider acceptance passed. Historical work remains held.",
+      "evidence": "production-cutover-review.json"
+    },
+    {
+      "id": "WP03",
+      "title": "Shared iOS connection recovery",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
+      "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+      "evidence": "tests.json"
+    },
+    {
+      "id": "WP04",
+      "title": "Anonymous operations and costs",
+      "status": "current_project_usage_verified_invoice_attribution_partial",
+      "remaining": "November final Cloud statement and remaining OpenAI invoice allocation.",
+      "evidence": "costs.json"
+    },
+    {
+      "id": "WP05",
+      "title": "Regression, staging and showcase",
+      "status": "showcase_published_backend_live",
+      "remaining": "The public showcase and production backend are live. Mobile public distribution is tracked separately.",
+      "evidence": "production-cutover-review.json"
+    },
+    {
+      "id": "WP06",
+      "title": "Provider-free staging end-to-end acceptance",
+      "status": "complete_provider_free",
+      "evidence": "staging-acceptance.json"
+    },
+    {
+      "id": "WP07",
+      "title": "Limited live-provider staging acceptance",
+      "status": "live_single_sample_passed",
+      "evidence": "provider-pilot.json"
+    },
+    {
+      "id": "WP08",
+      "title": "Staging supported-model worker integration",
+      "status": "staging_wired_provider_disabled",
+      "evidence": "provider-pilot.json"
+    },
+    {
+      "id": "WP09",
+      "title": "Single live model sample through Cloud Tasks",
+      "status": "live_queued_single_sample_passed",
+      "evidence": "provider-pilot.json"
+    },
+    {
+      "id": "WP10",
+      "title": "Recoverable progressive text jobs",
+      "status": "production_live_verified",
+      "remaining": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives.",
+      "evidence": "tests.json",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
+    },
+    {
+      "id": "WP11",
+      "title": "Billing closeout and App Store public-release preflight",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
+      "remaining": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+      "evidence": "tests.json"
+    },
+    {
+      "id": "WP12",
+      "title": "Subscriber continuity, signed update preflight and pricing review",
+      "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+      "remaining": "Verify access to an existing In-App Purchase key or obtain confirmation to create a dedicated key. Complete zero-traffic startup and compatibility checks.",
+      "evidence": "tests.json",
+      "pricing_status": "approved_us_new_subscriber_price_plan_held",
+      "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
+      "verified_live_build": "1.0 (14)",
+      "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
+      "compatibility_candidate": "1.0.1 (17)",
+      "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T03:04:11.811366Z",
+  "status": "partial",
+  "actual_billing_usd": null,
+  "estimated_cost_usd": null,
+  "requirements": [
+    "Associate every provider attempt with a job",
+    "Track image generation and validation separately",
+    "Do not estimate a dollar value without a versioned price source",
+    "Reconcile estimates with billing exports"
+  ],
+  "no_real_ai_calls_authorized_by_this_record": true,
+  "attribution_implemented": [
+    "durable image call reservations and outcomes",
+    "durable vision validation reservations and outcomes",
+    "provider-reported usage when present",
+    "unknown interrupted requests remain explicitly started"
+  ],
+  "not_covered": [
+    "text calls",
+    "Cloud Run and PostgreSQL actual billing",
+    "Cloudinary billing",
+    "price-version reconciliation"
+  ],
+  "staging_guardrails": [
+    "provider execution disabled",
+    "queue paused",
+    "dedicated worker min instances 0, max instances 1",
+    "synthetic nonexistent job only; no real generation"
+  ],
+  "note": "Infrastructure validation may incur standard hosting/storage charges. No real AI provider calls performed; no claim of zero infrastructure cost.",
+  "billing_access": {
+    "first_attempt": "HTTP 429 quota exceeded",
+    "target_project_quota_attempt": "Cloud Billing API disabled; no billing data retrieved",
+    "bigquery_metadata": "no datasets listed in target project; does not prove no exports elsewhere"
+  },
+  "wp07": {
+    "status": "live_single_sample_passed",
+    "model_entitlement_verified": true,
+    "image_calls": 1,
+    "vision_calls": 1,
+    "text_calls": 0,
+    "openai_usage_estimate_usd": "0.02743055",
+    "actual_billed_usd": null,
+    "storage_cost_usd": null,
+    "cloud_infrastructure_cost_usd": null,
+    "image_seconds": 5.201,
+    "vision_seconds": 2.846,
+    "vision_accepted": true,
+    "cloudinary_authenticated_download_verified": true,
+    "cloudinary_unsigned_access_denied": true,
+    "cleanup_verified": true,
+    "scope": "One synthetic apple in a one-shot staging credential harness. Real calls did not traverse the Cloud Tasks worker; WP06 separately verified that chain with fixtures."
+  },
+  "wp07_price_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+    "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  ],
+  "wp09": {
+    "status": "live_queued_single_sample_passed",
+    "work_package": "WP09",
+    "tested_commit": "3c2a7fe11822735df54f1fbccd21b8c46c35d238",
+    "word": "apple",
+    "job_state": "succeeded",
+    "image_state": "ready",
+    "attempts": 1,
+    "persisted_dispatches": 1,
+    "image_calls": 1,
+    "vision_calls": 1,
+    "text_calls": 0,
+    "provider_durations_ms": {
+      "image": 6726,
+      "validation": 3768
+    },
+    "openai_usage_estimate_usd": "0.02743855",
+    "actual_invoiced_usd": null,
+    "cloudinary_cost_usd": null,
+    "cloud_cost_usd": null,
+    "worker_delivery_http": 200,
+    "worker_request_seconds": 12.852549072,
+    "cloudinary_authenticated_png_verified": true,
+    "unsigned_access_denied": true,
+    "cleanup_verified": true,
+    "queue_state": "PAUSED",
+    "model_execution_enabled": false,
+    "provider_secret_references_removed_from_serving_revision": true,
+    "physical_iphone": "not_present_in_xcode_device_list",
+    "limits": [
+      "Seeded synthetic word and persisted Job in a dedicated staging schema",
+      "Private authenticated test asset, not production CDN delivery",
+      "Single sample does not establish SLA or model quality across vocabulary",
+      "Physical iPhone and production activation remain pending"
+    ]
+  },
+  "production_one_sample_latest": {
+    "usage_derived_openai": {
+      "image_usd": "0.02721",
+      "vision_usd": "0.00022005",
+      "total_usd": "0.02743005",
+      "basis": "Provider response token counters and published Standard rates, before taxes or contract adjustments."
+    },
+    "actual_invoice_usd": null,
+    "cloudinary_invoice_usd": null
+  },
+  "production_three_sample_latest": {
+    "openai_estimated_usd_for_metered_responses": "0.08246815",
+    "paid_responses_with_token_cost": 6,
+    "all_started_paid_calls_had_priced_usage": true,
+    "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+    "actual_invoice_usd": null,
+    "cloudinary_invoice_usd": null
+  },
+  "production_ten_sample_latest": {
+    "openai_estimated_usd_for_metered_responses": "0.274814125",
+    "paid_responses_with_token_cost": 20,
+    "all_started_paid_calls_had_priced_usage": true,
+    "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+    "approved_budget_estimate_usd": "0.35",
+    "actual_invoice_usd": null,
+    "cloudinary_invoice_usd": null
+  },
+  "production_25_sample_latest": {
+    "openai_estimated_usd_for_metered_responses": "0.687098625",
+    "paid_responses_with_token_cost": 50,
+    "all_started_paid_calls_had_priced_usage": true,
+    "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+    "approved_budget_estimate_usd": "0.85",
+    "actual_invoice_usd": null,
+    "cloudinary_invoice_usd": null
+  },
+  "controlled_stage2_latest": {
+    "status": "passed_controlled_production_retest",
+    "at": "2026-11-28T19:44:20.064550Z",
+    "usage_priced_usd": "0.0275088",
+    "provider_invoice_verified": false,
+    "cost_basis": "Actual provider-reported usage with published Standard rates",
+    "provider_calls": [
+      {
+        "kind": "image",
+        "duration_ms": 6754,
+        "model": "gpt-image-2.6-flare",
+        "status": "succeeded",
+        "amount_usd": "0.027285"
+      },
+      {
+        "kind": "validation",
+        "duration_ms": 6380,
+        "model": "gpt-6-luna",
+        "status": "succeeded",
+        "amount_usd": "0.0002238"
+      }
+    ],
+    "price_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "https://developers.openai.com/api/docs/pricing"
+    ]
+  },
+  "ordinary_public_launch": {
+    "status": "live",
+    "scope": "Production text, image and visual validation calls with provider usage",
+    "basis": "Provider-reported usage and OpenAI published Standard rates. Interrupted or missing usage is counted separately.",
+    "invoice_reconciliation": null,
+    "paid_synthetic_testing_calls": 0,
+    "initial_durable_calls": 0,
+    "rate_sources": [
+      "https://developers.openai.com/api/docs/pricing",
+      "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "https://developers.openai.com/api/docs/models/gpt-4o-mini"
+    ]
+  },
+  "monthly_reconciliation": {
+    "status": "october_cloud_reconciled_november_project_usage_verified_provider_allocation_partial",
+    "target": "2026-10",
+    "evidence_available": [
+      "Published rate usage estimates for covered OpenAI calls"
+    ],
+    "access_checks": [
+      "Google Cloud billing account is visible",
+      "No BigQuery dataset visible in application project",
+      "No matching invoice in the searched connected mailbox",
+      "Accessible BigQuery project search found no datasets in six projects and could not list one project."
+    ],
+    "blockers": [
+      "November Google Cloud final statement pending month close; OpenAI organization credit invoices do not establish project-level invoice attribution."
+    ],
+    "actual_invoice_amounts_verified": true,
+    "reconciliation_complete": false,
+    "actual_invoices": {
+      "openai": "organization_prepaid_invoices_verified_project_allocation_pending",
+      "google_cloud": "reconciled",
+      "cloudinary": "free_current_environment_no_matching_2026_document_visible",
+      "postgresql": "managed_cloud_sql_counted_under_google_cloud"
+    },
+    "google_cloud": {
+      "scope": "Google Cloud only",
+      "period": "2026-10",
+      "status": "project_cost_table_reconciled_to_statement",
+      "source_documents_downloaded": [
+        "account statement PDF",
+        "project-filtered cost table CSV"
+      ],
+      "statement_reconciles_to_project_cost": true,
+      "costs_shared_publicly": false,
+      "other_provider_invoice_reconciliation": "pending"
+    }
+  },
+  "durable_text_production_release": {
+    "status": "production_live_verified",
+    "at": "2026-11-29T01:27:38.112178+00:00",
+    "synthetic_paid_calls": 0,
+    "organic_openai_estimate_usd": null,
+    "text_billing_attribution": "unreconciled",
+    "note": "Empty usage estimates require organic task samples; this is not an infrastructure or provider invoice."
+  },
+  "closeout_current_month": {
+    "status": "project_usage_and_available_statements_reconciled_partially",
+    "sources": {
+      "google_cloud_costs": "https://docs.cloud.google.com/billing/docs/how-to/cost-table",
+      "google_cloud_statements": "https://docs.cloud.google.com/billing/docs/how-to/get-invoice",
+      "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
+      "apple_first_iap": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase",
+      "apple_privacy_manifest": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+      "apple_required_reason_api": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+      "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
+      "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
+      "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+      "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "verified": [
+      "October Google Cloud project charges matched the retained statement and filtered Cost table.",
+      "November Google Cloud project-only report was exported and the unrounded service rows summed exactly to its total.",
+      "Managed PostgreSQL is accounted for in the Cloud SQL line once.",
+      "OpenAI project usage was verified on Analytics; organization prepayments were verified separately and excluded from project consumption.",
+      "The current Cloudinary product environment is on the Free plan; no matching 2026 bill was visible.",
+      "Apple subscription proceeds were separately reconciled through the verified October settlement period. Keep November project meter readings distinct from the closed period."
+    ],
+    "outstanding": [
+      "Final November Google Cloud statement after month close.",
+      "OpenAI prepayment-to-project allocation and per-task text attribution.",
+      "Any Cloudinary invoice amount outside the visible account or period remains unverified."
+    ],
+    "internal_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json",
+    "internal_apple_settlement_record": "https://glen.skillworks.dev/picture-dictionary/internal/cumulative-finances.json"
+  },
+  "subscription_price_review": {
+    "status": "approved_us_new_subscriber_price_plan_held",
+    "owner_confirmed_plan": true,
+    "current_prices_changed": false,
+    "existing_subscriber_prices_and_entitlements_preserved": true,
+    "activation_approval_pending": true,
+    "owner_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
+  }
+}

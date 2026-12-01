@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T01:28:11.853859Z",
+  "status": "accepted",
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "decision": "Use versioned JSON and append-only JSONL under the existing Picture Dictionary path",
+      "reason": "Static hosting supports stable unauthenticated machine-readable public evidence"
+    },
+    {
+      "id": "ADR-002",
+      "decision": "Private repository holds restricted operational evidence until authenticated site access is verified",
+      "reason": "No existing Glen or access-control implementation was found in the current repository or live homepage"
+    },
+    {
+      "id": "ADR-003",
+      "decision": "Feature-gate durable jobs; preserve existing paths until staging validation",
+      "reason": "Production configuration and compatibility must be checked before activation"
+    },
+    {
+      "id": "ADR-004",
+      "decision": "Use a separate narrowly routed Worker for public records and protected records beneath the existing Glen host",
+      "reason": "Glen was verified as a separate Worker system. Reuse the current signed owner login boundary without changing Glen business code or widening reader/service access."
+    },
+    {
+      "id": "ADR-005",
+      "decision": "Run provider-free full-chain/fault acceptance through real private cloud infrastructure with fixture providers and a separate PostgreSQL schema/queue/service",
+      "reason": "Avoid exercising synthetic faults against the real vocabulary or credentials. Keep test-adapter failures distinct from production defects; commit outbox with the outer transaction across explicit flushes and savepoints."
+    },
+    {
+      "id": "ADR-006",
+      "work_package": "WP10",
+      "decision": "Persist progressive text completion in a PostgreSQL outbox with leased Cloud Tasks delivery.",
+      "reason": "Commit quota and pending completion together. Recover interrupted background work while holding historical tasks. Fenced commits protect dictionary state and image handoff, while provider billing after a lost response can remain unknown.",
+      "status": "production_live_verified",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa"
+    }
+  ]
+}

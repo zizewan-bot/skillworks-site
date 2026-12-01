@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T02:39:39.283292Z",
+  "status": "approved",
+  "preserve": [
+    "existing vocabulary",
+    "OpenAI generation and vision validation",
+    "Cloudinary",
+    "PostgreSQL",
+    "Cloud Run",
+    "single-word lookup and normalization",
+    "5 new free words daily",
+    "subscriptions",
+    "children privacy and local history"
+  ],
+  "acceptance": [
+    "network errors never become terminal image failures",
+    "durable job can recover after worker interruption",
+    "bounded retries and attributable provider calls",
+    "no private data in public documentation"
+  ],
+  "public_release_scope_reconciliation": "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
+}

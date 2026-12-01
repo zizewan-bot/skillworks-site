@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
+  "status": "open",
+  "items": [
+    {
+      "id": "B001",
+      "status": "open",
+      "summary": "Local Git credentials cannot read private repositories; authenticated connector works",
+      "impact": "Use connector for source and commits"
+    },
+    {
+      "id": "B002",
+      "status": "resolved",
+      "summary": "Glen is a separate authenticated Worker system on glen.skillworks.dev; inspected specification version 153 and existing source boundaries",
+      "impact": "New Picture Dictionary routes can coexist without editing Glen business code"
+    },
+    {
+      "id": "B003",
+      "status": "partially_resolved",
+      "summary": "Protected record route deployed under existing Glen Access boundary with signed owner-only validation",
+      "impact": "Live positive owner browser check remains unverified; private source remains in backend repository"
+    },
+    {
+      "id": "R001",
+      "status": "open",
+      "summary": "Existing background image work can be interrupted and client network errors can mark images unavailable",
+      "evidence": "Source audit; production incidence not measured"
+    },
+    {
+      "id": "B004",
+      "status": "resolved",
+      "summary": "Dedicated Worker published new documentation paths; actual public manifest HTTP 200",
+      "impact": "No Pages access required"
+    },
+    {
+      "id": "B005",
+      "status": "resolved",
+      "summary": "Cloud Tasks API enabled; staging queue created and paused",
+      "impact": "Authenticated staging delivery still under validation"
+    },
+    {
+      "id": "R002",
+      "status": "open",
+      "summary": "Progressive text completion still uses existing BackgroundTasks",
+      "impact": "Image queue upgrade does not fix interrupted text completion; measure and migrate separately"
+    },
+    {
+      "id": "R003",
+      "status": "open",
+      "summary": "Provider execution is at least once; a crash after submission can leave billing unknown",
+      "impact": "Reserve bounded call budget before API request; do not claim exactly-once AI execution"
+    },
+    {
+      "id": "R004",
+      "status": "open",
+      "summary": "Full cost attribution and external alert notifications remain incomplete",
+      "impact": "Image/vision ledger, three metrics, dashboard and staging failure incident policy exist. Text attribution, billing and notification destination remain pending."
+    },
+    {
+      "id": "B006",
+      "status": "open",
+      "summary": "Billing reads hit shared-client quota; target-project retry reports Cloud Billing API disabled",
+      "impact": "Actual spending remains unknown; no export dataset listed in target project"
+    },
+    {
+      "id": "R005",
+      "status": "open",
+      "summary": "Public document retrieval works via curl but Python urllib received HTTP 403",
+      "impact": "Investigate transport compatibility before claiming access from every Agent client"
+    },
+    {
+      "id": "R006",
+      "status": "fixed_in_branch_verified_staging",
+      "summary": "Real lookup helpers flushed a pending word before the former before-commit listener could detect it",
+      "impact": "Flush-aware outbox with outer transaction handling tested locally and through actual cloud lookup; production durable path remains disabled until reviewed"
+    },
+    {
+      "id": "R007",
+      "status": "closed_for_fixture_acceptance",
+      "summary": "Timed race fixture and progressive fixture timeout signature were test-adapter defects",
+      "impact": "Replaced race timing with a bounded persistent barrier; aligned text fixture signatures; retained failures in append-only timeline and passed remaining cases"
+    },
+    {
+      "id": "B007",
+      "status": "resolved",
+      "summary": "App Store Connect redirected to sign-in during TestFlight verification",
+      "impact": "Authenticated read confirmed with user session",
+      "next_action": "N08"
+    },
+    {
+      "id": "B008",
+      "status": "resolved",
+      "summary": "No active iOS 1.0 TestFlight build was visible in App Store Connect",
+      "impact": "Internal-only iOS 1.0.1 (15), staging backend. Apple upload: received and verified in App Store Connect. TestFlight: Ready to Test. Export compliance: Saved owner-confirmed declaration: none of the listed algorithms; Missing Compliance cleared.",
+      "next_action": "N08"
+    },
+    {
+      "id": "B009",
+      "status": "resolved",
+      "summary": "TestFlight 1.0.1 (15) installed on connected iPhone and app launch confirmed",
+      "impact": "Exact-build connectivity interruption remains a separate device test",
+      "next_action": "N08"
+    },
+    {
+      "id": "B010",
+      "status": "resolved_for_frozen_cutover",
+      "summary": "Legacy runtime independently fenced and drained at the frozen production cutover. Paid generation and delivery remain held.",
+      "impact": "No production dispatch, image generation by the new worker, traffic cutover, or application migration has occurred.",
+      "evidence": "production-cutover-review.json"
+    },
+    {
+      "id": "B011",
+      "status": "repair_deployed_to_public_api",
+      "summary": "Progressive iPhone lookup did not debit new-image quota on the production-equivalent path",
+      "impact": "Daily accounting and authenticated cache access repair deployed. Live metrics reflect organic requests as they arrive.",
+      "evidence": "production-cutover-review.json",
+      "next_action": "ordinary_public_launch"
+    },
+    {
+      "id": "B012",
+      "status": "repair_deployed_to_public_api",
+      "summary": "The generation freeze is evaluated before cached lookup",
+      "impact": "Daily accounting and authenticated cache access repair deployed. Live metrics reflect organic requests as they arrive.",
+      "evidence": "production-cutover-review.json",
+      "next_action": "ordinary_public_launch"
+    },
+    {
+      "id": "B011",
+      "status": "repair_deployed_to_public_api",
+      "summary": "Progressive iPhone lookup did not debit new-image quota on the production-equivalent path",
+      "impact": "Daily accounting and authenticated cache access repair deployed. Live metrics reflect organic requests as they arrive.",
+      "evidence": "production-cutover-review.json",
+      "next_action": "ordinary_public_launch"
+    },
+    {
+      "id": "B012",
+      "status": "repair_deployed_to_public_api",
+      "summary": "The generation freeze is evaluated before cached lookup",
+      "impact": "Daily accounting and authenticated cache access repair deployed. Live metrics reflect organic requests as they arrive.",
+      "evidence": "production-cutover-review.json",
+      "next_action": "ordinary_public_launch"
+    }
+  ],
+  "durable_progressive_text": {
+    "status": "production_live_verified",
+    "open": [
+      "Organic text completions, queue latency, failure rate and usage-based cost need production samples.",
+      "An interrupted request may still incur provider billing without returning usage.",
+      "Keep managed rows fenced during any rollback and preserve the historical cutoff."
+    ]
+  },
+  "app_store_public_release": {
+    "status": "public_update_blocked_subscriber_compatibility_unverified",
+    "open": [
+      "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
+      "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
+      "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
+      "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
+      "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
+    ]
+  },
+  "subscription_update": {
+    "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+    "open": [
+      "Open the signed-in In-App Purchase key list on App Store Connect in the returned controlled browser tab. The Apps URL redirected to the sign-in form on the three visible Chrome sessions. Active Apple-hosted key status is unknown.",
+      "If a suitable active key and its downloaded private part are available, mount it in the zero-default-traffic candidate and verify startup and status without Sandbox. Ask the owner before generating a new key when reuse is unavailable.",
+      "Keep prices and the existing subscriber product and renewal state intact. App Store review and pricing require separate approval. Mainland China remains excluded from the proposed update, with no storefront change during this backend task."
+    ],
+    "note": "Apple Sandbox was cancelled by the owner. The current review status is based on the read-only App Store Connect, artifact, policy and Cloud Run audit.",
+    "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
+    "apple_sandbox_blocker": "The owner cancelled Sandbox validation. The temporary key was revoked and the prior test iPhone build was restored with app data intact.",
+    "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
+    "privacy_retention_rehearsal": {
+      "status": "local_privacy_rehearsal_passed_release_gaps_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
+      "open": [
+        "Inspect the actual OpenAI workload-project and organization retention controls with existing authorized console access. If inherited, record the organization policy and endpoint/model eligibility.",
+        "Inspect the bound Cloudinary environment backup toggle, storage and lifecycle, versions, CDN log retention and provider confirmation where not exposed.",
+        "Approve per-category retention periods, implement a production-grade parent ownership procedure and operator intake, automate deletion and verify backups, copy/restore replay, child-data upstream boundaries, legal holds and vendor-side deletion.",
+        "Bring the unexpected-exception fix into the exact release artifact and verify body, proxy, managed logging, trace, exporter and client boundaries before concluding purchase proofs are ephemeral."
+      ]
+    },
+    "privacy_vendor_and_restore": {
+      "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+      "open": [
+        "Confirm the effective OpenAI abuse-monitoring setting and model or endpoint eligibility with existing organization evidence or provider confirmation. Verify what fully satisfies the under-18 data transfer boundary for potentially identifying inputs.",
+        "Obtain Cloudinary CDN request log retention and IP masking for the bound environment. Inventory any older or manual asset revisions and backups before claiming a deletion window.",
+        "Approve and implement production retention rules, parent ownership verification, durable separate approval records and restore-before-exposure controls. The archive replay here used a synthetic journal and local PostgreSQL, with no managed Cloud SQL restore or live deletion.",
+        "Verify managed request body capture, proxy, log/trace exporter, and candidate iOS diagnostics against the paired release before finalizing Purchase History disclosure.",
+        "Keep production subscription pairing, China mainland evidence, App Review and pricing gates from the previous closeout."
+      ]
+    },
+    "privacy_identity_and_trace": {
+      "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
+      "open": [
+        "Await written OpenAI confirmation of effective abuse-monitoring policy, content/metadata retention and endpoint exceptions for the bound API project.",
+        "Await written Cloudinary confirmation of raw/derived CDN request-log windows, IP masking, and extant manual or historical backups and inventory access.",
+        "Before disclosure, verify real parent enrollment or representative identity checks and the operational support workflow, implement an authorized deletion process and validate the exact release infrastructure. The approval identity in the lab was synthetic.",
+        "Verify managed production-equivalent logs and traces before closing Purchase History classification. The local NGINX and OpenTelemetry setup was a lab configuration with no traffic or changes on the serving application.",
+        "Preserve prior subscription and regional prerequisites, and the separate submission and pricing approvals."
+      ]
+    },
+    "privacy_managed_guardian": {
+      "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
+      "open": [
+        "Wait for OpenAI human confirmation of the actual abuse-monitoring retention and for Cloudinary account-specific CDN request-log, IP masking and historical backup details.",
+        "Approve and verify actual guardian identity and relationship sources, enrolled support roles, notice delivery, handling of disputes and identity material, independent deletion journal, and restore replay in the approved release process.",
+        "Close Cloud Trace evidence for each applicable request pathway before classifying purchase proofs as ephemeral for the paired release. Check if trace storage or observability scope prevents span retrieval; do not treat absent API data as a no-capture result.",
+        "Keep prior subscription backend, privacy classification, regional and separate App Review and pricing prerequisites active."
+      ]
+    },
+    "privacy_release_build19": {
+      "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
+      "open": [
+        "Verify vendor-specific abuse-monitoring, CDN request logs and historical backup controls before claiming final retention periods. The owner asked to continue other work without waiting for vendor replies.",
+        "Approve and verify live guardian evidence sources, responsible staff, secure intake and notification. Confirm production retention and restored-data deletion controls before committing to external guarantees.",
+        "Finalize the exact App Store privacy answers and manifest against the paired app/API release. Purchase History remains conditional, and the earlier subscription and China mainland release prerequisites remain active."
+      ]
+    },
+    "privacy_operator_handoff": {
+      "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+      "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+      "open": [
+        "Select and verify the live evidence sources for the adult parent or guardian and the guardian-to-child relationship. Designate authorized personnel and the secure intake and notification channels, approve a retention schedule and verify production operations before family-facing use. The prototype separation uses two different actors for verification and approval; the actual role mapping remains an operational decision.",
+        "Confirm OpenAI abuse-monitoring settings and Cloudinary account CDN requests, IP processing and historic backups. Cloudinary #398787 still contains its receipt only in the consulted thread. The earlier OpenAI escalation was already recorded; the Help Center tab was unavailable in this follow-up and no matching reply was in the connected mailbox.",
+        "Once processor and operational settings are established, finalize the written privacy policy, App Store privacy matrix and candidate manifest against the paired release. The previously passed managed trace and Build 19 diagnostic evidence remain available. Keep regional and production subscription prerequisites under their prior approval gates."
+      ]
+    },
+    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json",
+    "zero_traffic_preflight_url": "https://glen.skillworks.dev/picture-dictionary/internal/subscription-zero-traffic-preflight.json"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T02:58:28.263446Z",
+  "status": "published_docs_provider_free_acceptance_complete",
+  "environments": {
+    "backend_production": {
+      "changed": false,
+      "live_cutover": {
+        "id": "replacement-window-final",
+        "at": "2026-11-28T07:04:47.804385Z",
+        "status": "frozen_production_cutover_complete_delivery_held",
+        "recovered_production_backup_in_isolation": true,
+        "backup_completed_before_production_migration": true,
+        "restore_target_connector_enforced_and_read_only_validation": true,
+        "temporary_restore_target_cleaned": true,
+        "temporary_synthetic_smoke_identity_cleaned": true,
+        "preconditions_verified": true,
+        "bounded_additive_migration_applied": true,
+        "legacy_schema_preserved": true,
+        "shared_admission_frozen": true,
+        "legacy_original_traffic_percent": 0,
+        "frozen_candidate_traffic_percent": 100,
+        "independently_fenced_rollback_traffic_percent": 0,
+        "candidate_provider_free_pre_switch_probes_passed": true,
+        "legacy_admin_hold_applied": true,
+        "legacy_drain_status": "verified",
+        "legacy_drain_observation_seconds": 502.6,
+        "legacy_no_new_requests_or_recent_unresolved_markers_observed": true,
+        "old_instance_metric_samples_available_after_timeout": false,
+        "legacy_backlog_kept_held": true,
+        "independent_rollback_validation_passed": true,
+        "rollback": "not_triggered_or_not_needed",
+        "production_queue_paused": true,
+        "production_scheduler_paused": true,
+        "paid_calls_initiated_by_this_execution": 0,
+        "new_provider_execution_enabled": false
+      }
+    },
+    "backend_staging_api": {
+      "changed": false
+    },
+    "dedicated_staging_worker": {
+      "deployed": true,
+      "provider_execution": false,
+      "synthetic_delivery": {
+        "status": 200,
+        "latency_seconds": 4.733358015,
+        "observed_at": "2026-11-23T07:12:59.681118Z"
+      },
+      "queue": "paused",
+      "revision": "picture-dictionary-image-worker-staging-00003-tcg",
+      "source_commit": "cc8fdf2ea69ed7c248a024ea0a59cfb51b489812",
+      "latest_synthetic_delivery": {
+        "status": 200,
+        "latency_seconds": 1.169067977,
+        "observed_at": "2026-11-23T07:30:20.489230Z",
+        "revision": "picture-dictionary-image-worker-staging-00003-tcg",
+        "real_provider_calls": 0
+      }
+    },
+    "documentation_public": {
+      "status": "published",
+      "manifest_http_status": 200,
+      "verified_documents": 12,
+      "worker_version": "696feb9e-3d19-4ff2-9d27-c68da5e8e9f3",
+      "note": "Showcase and records release verified; subsequent receipt-only updates retain the same functional code.",
+      "source_commit": "53fbf433c896dbcb9d18208b19990e252aa4c1b1",
+      "homepage_both_projects": true,
+      "product_page_record_link": true
+    },
+    "documentation_internal": {
+      "status": "published",
+      "unauthenticated_status": 302,
+      "public_host_private_path_status": 404,
+      "live_owner_session_check": "unverified"
+    },
+    "wp06_acceptance": {
+      "status": "passed_provider_free",
+      "deployed_code_commit_for_full_suite": "4b435265714a634883b52fad553349f5e7d6f2f2",
+      "image_digest_for_full_suite": "sha256:7c4c0dc06ebd3b86ed92ff7e198fca917dcb403fd6b3c93192dfde87f634be2a",
+      "revision": "picture-dictionary-acceptance-wp06-00008-dr6",
+      "all_ten_cases_same_frozen_source": true,
+      "real_provider_execution": false,
+      "queue": "PAUSED",
+      "scheduler": "PAUSED",
+      "natural_tick_http_status": 200,
+      "test_data": "fresh isolated synthetic schema; original failed fixture evidence retained separately",
+      "registry_index_digest": "sha256:5f652cb37faefc99565daca143f589961afae0f126bef6b39810d4f5ebb01c49",
+      "cloud_run_resolved_image_digest": "sha256:7c4c0dc06ebd3b86ed92ff7e198fca917dcb403fd6b3c93192dfde87f634be2a"
+    },
+    "supported_model_worker": {
+      "status": "staging_wired_provider_disabled",
+      "work_package": "WP08",
+      "code_commit": "a503e368fceaf9bf20addebda5d9018083a614bb",
+      "worker_revision": "picture-dictionary-image-worker-staging-00004-9mn",
+      "image_model": "gpt-image-2.6-flare",
+      "vision_model": "gpt-6-luna",
+      "real_provider_gate": false,
+      "provider_credentials_attached": false,
+      "additional_real_calls": 0,
+      "staging_queue": "PAUSED",
+      "synthetic_oidc_delivery": {
+        "http": 200,
+        "observed_at": "2026-11-23T10:16:51.610762Z"
+      },
+      "tests": {
+        "passed": 129,
+        "subtests": 36,
+        "skipped": 1,
+        "new_cases": [
+          "positive vision verdict uploads after validation",
+          "unsafe verdict consumes bounded attempts and never uploads"
+        ]
+      },
+      "limits": [
+        "Synthetic cloud request used a nonexistent Job and verified authenticated delivery only",
+        "Real model calls through Cloud Tasks and physical iPhone QA remain pending",
+        "Legacy image routes retain their existing behavior pending migration"
+      ]
+    },
+    "wp09_live_acceptance": {
+      "status": "live_queued_single_sample_passed",
+      "tested_commit": "3c2a7fe11822735df54f1fbccd21b8c46c35d238",
+      "live_revision": "picture-dictionary-live-acceptance-wp09-00004-9nv",
+      "serving_closed_revision": "picture-dictionary-live-acceptance-wp09-00006-xqq",
+      "queue_state": "PAUSED",
+      "real_provider_execution": false,
+      "provider_secret_references_attached": false
+    },
+    "ios_internal_testflight_candidate": {
+      "version": "1.0.1",
+      "build": 15,
+      "deployed": true,
+      "state": "internal_testflight_ready",
+      "evidence": "tests.json"
+    },
+    "production_worker_preflight": {
+      "status": "deployed_read_only_generation_disabled",
+      "commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "queue": "paused and empty",
+      "scheduler": "paused",
+      "serving_api_traffic_changed": false
+    }
+  },
+  "note": "Only a new staging worker and paused queue were deployed; no real AI call or production API rollout.",
+  "ordinary_public_launch": {
+    "status": "live",
+    "production_api_traffic_percent": 100,
+    "production_worker_traffic_percent": 100,
+    "automatic_dispatch_active": true,
+    "activated_at": "2026-11-28T20:02:36.659140+00:00",
+    "source_commit": "d20563fcc63b925dcd6b71c4c31df9e7333967ad"
+  },
+  "durable_progressive_text": {
+    "id": "durable-progressive-text-recovery",
+    "work_package": "WP10",
+    "status": "isolated_verified_awaiting_owner_production_approval",
+    "updated_at": "2026-11-29T01:13:39.748820Z",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "verified": {
+      "postgresql": "PostgreSQL with independent disposable schemas and a restricted worker role",
+      "full_regression_tests": 145,
+      "full_regression_subtests": 44,
+      "dedicated_durable_text_tests": 7,
+      "real_worker_process_exit_and_restart": true,
+      "transport_scope": "Authenticated worker HTTP with local identity fixture and Cloud Tasks-compatible transport fixture",
+      "duplicate_lookup_quota_debits": 1,
+      "duplicate_lookup_text_jobs": 1,
+      "recovered_job_committed_image_outbox_rows": 1,
+      "first_delivery_before_lease_expiry_http": 503,
+      "worker_role_access_to_accounts_and_devices": false,
+      "live_real_provider_calls": 0,
+      "production_application_changed": false
+    },
+    "failures": [
+      "The first local image build selected the host platform for a Linux amd64 base. Rebuilding from the matching local base succeeded.",
+      "The first direct monitoring query omitted its access token. Retrying with the existing authorized read-only identity returned the 24-hour measures.",
+      "Source comparison found two telemetry modules deployed in production but missing on the candidate branch. The follow-up commit restored the exact deployed modules and their telemetry regression test."
+    ],
+    "unverified": [
+      "Candidate is unpublished to live application services. The new route has not received a real production Scheduler or Cloud Tasks delivery.",
+      "The isolated cases use substitute text output and a substitute token verifier; Google Cloud identity checks for the existing production queue were verified separately in the preceding launch.",
+      "An interrupted upstream provider call can have unknown billing. The claim consumes one bounded attempt even when the application receives no result.",
+      "No new production generation samples are available for queue latency, failure rate, or usage-based cost."
+    ],
+    "next_action": "Obtain explicit approval for production release of the API and private worker."
+  },
+  "durable_text_production_release": {
+    "id": "production-durable-progressive-text-release",
+    "work_package": "WP10",
+    "status": "production_live_verified",
+    "updated_at": "2026-11-29T01:28:11.853859Z",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "production_release_confirmed": true,
+    "production_admission_restored_at": "2026-11-29T01:26:34.656693+00:00",
+    "durable_text_cohort_from_utc": "2026-11-29T01:25:02.945943+00:00",
+    "verified": {
+      "fresh_managed_backup_successful": true,
+      "prior_restore_data_plane_verified": true,
+      "production_default_traffic_percent": 100,
+      "automatic_scheduler_http": 200,
+      "text_dispatch_cycle_logged": true,
+      "production_text_job_table_verified": true,
+      "production_scheduler_enabled": true,
+      "production_queue_running": true,
+      "text_jobs_by_status": {},
+      "historical_image_rows_held": 1508,
+      "historical_text_rows_held": 7,
+      "historical_image_job_attempts": 0,
+      "historical_text_jobs_enqueued": 0,
+      "paid_synthetic_calls": 0,
+      "manual_scheduler_triggers": 0
+    },
+    "failures": [
+      "A local script import shadowed datetime before any production change. Corrected the import and reran preflight.",
+      "The first public API authorization probe timed out during a local TLS handshake. Production traffic had not moved. The rollback restored the original admission and automatic delivery and retained the empty additive table. The retry used a cloud-native identity probe and a fresh historical boundary without rebuilding the candidate."
+    ],
+    "unverified": [
+      "The first natural dispatcher cycle verifies routing and the new dispatcher, while a real text completion needs an organic new lookup.",
+      "Cost attribution remains coverage-limited. A provider request interrupted after it starts may remain unpriced."
+    ],
+    "rollback": null,
+    "initial_attempt_rolled_back_before_traffic_shift": true,
+    "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
+  },
+  "subscription_update_ios_preflight": {
+    "version": "1.0.1",
+    "build": "16",
+    "production_endpoint_verified": true,
+    "signed_with_apple_distribution": true,
+    "privacy_manifest_bundled": true,
+    "privacy_reason": "CA92.1",
+    "app_store_upload_performed": false,
+    "candidate_disposition": "Hold for subscriber compatibility and final privacy review."
+  }
+}

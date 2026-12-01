@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
+  "status": "production_live_verified",
+  "actions": [
+    {
+      "id": "N00",
+      "action": "Work packages have been reconciled against the deployed production receipt.",
+      "status": "complete"
+    },
+    {
+      "id": "N01",
+      "action": "Owner access to the protected records dashboard has already been verified.",
+      "status": "complete"
+    },
+    {
+      "id": "N02",
+      "action": "Real staging queue sample completed",
+      "requires": "See WP09 recorded evidence",
+      "status": "complete"
+    },
+    {
+      "id": "N03",
+      "action": "Physical iPhone offline recovery acceptance",
+      "status": "complete_user_confirmed",
+      "evidence": "tests.json"
+    },
+    {
+      "id": "N04",
+      "action": "Complete text-call attribution and reconcile actual provider, storage and infrastructure billing",
+      "requires": "Billing source/export access; current reads rate-limited or API disabled"
+    },
+    {
+      "id": "N05",
+      "action": "The production alert test was sent to the designated owner channel and receipt was verified.",
+      "status": "complete"
+    },
+    {
+      "id": "N06",
+      "action": "Observe image generation, now live for ordinary authenticated users. Keep historical work held.",
+      "status": "live_monitoring",
+      "evidence": "production-cutover-review.json"
+    },
+    {
+      "id": "N07",
+      "action": "Investigate public urllib 403 transport compatibility and orphan-asset reconciliation",
+      "requires": "No security-policy weakening or deletion of existing assets"
+    },
+    {
+      "id": "N08",
+      "status": "complete_user_confirmed",
+      "action": "Internal TestFlight 1.0.1 (15) Search and pending-image offline recovery accepted on physical iPhone; staging fixture removed and absence verified",
+      "requires": "None for this internal TestFlight work item",
+      "local_preflight": "passed",
+      "evidence": "tests.json",
+      "apple_verification": "completed",
+      "candidate_build": 15,
+      "candidate_version": "1.0.1",
+      "device_revalidation": "search_and_pending_image_offline_recovery_accepted",
+      "pending_fixture": "cleanup_verified"
+    }
+  ],
+  "production_paid_validation": {
+    "status": "production_25_paid_samples_passed_frozen",
+    "requires_separate_expansion_approval": true
+  },
+  "production_queue_canary": {
+    "status": "passed",
+    "action": "Await explicit Stage 2 approval before enabling any account-scoped iPhone production generation. Stage 1 was verified using the unchanged production queue in a paused state."
+  },
+  "controlled_iphone_stage2": {
+    "status": "passed_controlled_production_retest",
+    "action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held."
+  },
+  "ordinary_public_launch": {
+    "status": "public_generation_live",
+    "action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
+  },
+  "durable_progressive_text": {
+    "status": "production_live_verified",
+    "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+    "action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives.",
+    "scope": "Add text job table, deploy API and worker, enable recovery for new progressive text jobs after the agreed UTC boundary.",
+    "constraints": "Keep historical work held. Observe natural traffic only.",
+    "production_release": {
+      "id": "production-durable-progressive-text-release",
+      "work_package": "WP10",
+      "status": "production_live_verified",
+      "updated_at": "2026-11-29T01:28:11.853859Z",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+      "production_release_confirmed": true,
+      "production_admission_restored_at": "2026-11-29T01:26:34.656693+00:00",
+      "durable_text_cohort_from_utc": "2026-11-29T01:25:02.945943+00:00",
+      "verified": {
+        "fresh_managed_backup_successful": true,
+        "prior_restore_data_plane_verified": true,
+        "production_default_traffic_percent": 100,
+        "automatic_scheduler_http": 200,
+        "text_dispatch_cycle_logged": true,
+        "production_text_job_table_verified": true,
+        "production_scheduler_enabled": true,
+        "production_queue_running": true,
+        "text_jobs_by_status": {},
+        "historical_image_rows_held": 1508,
+        "historical_text_rows_held": 7,
+        "historical_image_job_attempts": 0,
+        "historical_text_jobs_enqueued": 0,
+        "paid_synthetic_calls": 0,
+        "manual_scheduler_triggers": 0
+      },
+      "failures": [
+        "A local script import shadowed datetime before any production change. Corrected the import and reran preflight.",
+        "The first public API authorization probe timed out during a local TLS handshake. Production traffic had not moved. The rollback restored the original admission and automatic delivery and retained the empty additive table. The retry used a cloud-native identity probe and a fresh historical boundary without rebuilding the candidate."
+      ],
+      "unverified": [
+        "The first natural dispatcher cycle verifies routing and the new dispatcher, while a real text completion needs an organic new lookup.",
+        "Cost attribution remains coverage-limited. A provider request interrupted after it starts may remain unpriced."
+      ],
+      "rollback": null,
+      "initial_attempt_rolled_back_before_traffic_shift": true,
+      "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
+    }
+  },
+  "app_store_public_release": {
+    "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+    "approval_gate": true,
+    "action": "Resolve live guardian and account-specific retention evidence before approving privacy disclosures.",
+    "evidence": "tests.json",
+    "draft_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
+    "privacy_closeout_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
+    "privacy_retention_rehearsal_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
+    "privacy_vendor_restore_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+    "privacy_identity_trace_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
+    "privacy_managed_guardian_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
+    "privacy_build19_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
+    "privacy_operator_handoff_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+    "mainland_china_scope": "excluded_from_next_update_pending_authorized_storefront_setup",
+    "production_subscription_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json"
+  },
+  "subscription_update_release": {
+    "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+    "approval_gate": true,
+    "remaining": [
+      "Open the signed-in In-App Purchase key list on App Store Connect in the returned controlled browser tab. The Apps URL redirected to the sign-in form on the three visible Chrome sessions. Active Apple-hosted key status is unknown.",
+      "If a suitable active key and its downloaded private part are available, mount it in the zero-default-traffic candidate and verify startup and status without Sandbox. Ask the owner before generating a new key when reuse is unavailable.",
+      "Keep prices and the existing subscriber product and renewal state intact. App Store review and pricing require separate approval. Mainland China remains excluded from the proposed update, with no storefront change during this backend task."
+    ],
+    "evidence": "tests.json",
+    "approval_gates": {
+      "app_review_submission": "separate_owner_confirmation_required",
+      "app_store_price_activation": "separate_owner_confirmation_required"
+    },
+    "provenance_status": "store_build_and_products_verified_source_snapshot_missing",
+    "source_recovery_status": "build_14_source_not_located_in_accessible_history_or_backups",
+    "compatibility_candidate": "1.0.1 (17)",
+    "apple_sandbox_status": "sandbox_cleanup_complete_test_device_build_15_restored",
+    "apple_sandbox_next_actions": [],
+    "production_integration_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json",
+    "zero_traffic_preflight_url": "https://glen.skillworks.dev/picture-dictionary/internal/subscription-zero-traffic-preflight.json"
+  }
+}

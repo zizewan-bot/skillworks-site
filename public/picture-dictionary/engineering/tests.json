@@ -1,0 +1,4223 @@
+{
+  "schema_version": "1.0.0",
+  "project": "picture-dictionary-kids",
+  "updated_at": "2026-11-29T08:02:32.959248Z",
+  "status": "provider_free_staging_verified",
+  "runs": [
+    {
+      "id": "backend-regression",
+      "result": "passed",
+      "tests_passed": 127,
+      "subtests_passed": 36,
+      "skipped": 1,
+      "note": "PostgreSQL concurrency test skipped in SQLite run; separately executed below",
+      "real_provider_calls": 0,
+      "evidence": "Full suite rerun after lock-order hardening; PostgreSQL-only test separately passed"
+    },
+    {
+      "id": "postgresql-17",
+      "result": "passed",
+      "tests_passed": 16,
+      "evidence": "Concurrent claims, stale fencing, explicit flush, rollback and nested transaction outbox coverage",
+      "real_provider_calls": 0
+    },
+    {
+      "id": "ios-build",
+      "result": "passed",
+      "tool": "Xcode 27.2",
+      "target": "iOS simulator Debug",
+      "limitations": [
+        "signing disabled",
+        "physical device and offline runtime QA pending"
+      ],
+      "evidence": "Full simulator build passed with original AppIcon assets restored from verified source"
+    },
+    {
+      "id": "site-records",
+      "result": "passed",
+      "documents": 12,
+      "evidence": "manifest consistency, required fields, UTC timeline and credential pattern checks; browser verified local engineering page"
+    },
+    {
+      "id": "cloud-tasks-oidc",
+      "result": "passed",
+      "method": "one synthetic nonexistent job UUID through actual Cloud Tasks OIDC delivery",
+      "http_status": 200,
+      "latency_seconds": 4.733358015,
+      "real_provider_calls": 0
+    },
+    {
+      "id": "documentation-auth",
+      "result": "passed",
+      "tests": 4,
+      "coverage": [
+        "public host rejects private paths",
+        "valid signed owner accepted",
+        "forged/expired/wrong audience/other identity denied",
+        "unavailable verifier reports 503"
+      ],
+      "platform_cpu": "not_measured"
+    },
+    {
+      "id": "live-public-records",
+      "result": "passed",
+      "documents_verified": 12,
+      "http_status": 200,
+      "method": "curl and JSON parsing",
+      "limitations": [
+        "Python urllib request received HTTP 403; generic agent transport compatibility still needs investigation"
+      ]
+    },
+    {
+      "id": "wp06-real-cloud-fixtures",
+      "result": "passed",
+      "cases_passed": 10,
+      "real_provider_calls": 0,
+      "details": "staging-acceptance.json",
+      "source_commit": "4b435265714a634883b52fad553349f5e7d6f2f2",
+      "revision": "picture-dictionary-acceptance-wp06-00008-dr6",
+      "fresh_frozen_cohort": true
+    },
+    {
+      "id": "wp06-swift-runtime",
+      "result": "passed",
+      "cases_passed": 5,
+      "uses": "Production poller/models/history and synthetic cloud DTOs",
+      "real_network_calls": 0,
+      "physical_device": false,
+      "source_commit": "31ca2779c0a7fd54e63f49f3f8315d69709e097e",
+      "fixtures": "DTOs from the final frozen cloud cohort",
+      "native_image_rendering": "not_exercised"
+    },
+    {
+      "id": "wp06-natural-scheduler-tick",
+      "result": "passed",
+      "observed_at": "2026-11-23T08:51:00.201908Z",
+      "http_status": 200,
+      "final_state": "PAUSED"
+    },
+    {
+      "id": "wp06-fixture-safety-guards",
+      "result": "passed",
+      "coverage": [
+        "Production-like service name rejected before DB access",
+        "Provider credentials introduced during configuration load rejected before DB access",
+        "Private cloud front-door and isolated schema verified"
+      ]
+    },
+    {
+      "id": "wp07-live-single-sample",
+      "result": "passed",
+      "details": "provider-pilot.json",
+      "scope": "one-shot provider and storage test"
+    },
+    {
+      "id": "wp08-worker",
+      "result": "passed",
+      "regression_tests": 129,
+      "subtests": 36,
+      "skipped": 1,
+      "cloud_synthetic_http": 200
+    },
+    {
+      "id": "wp09-queued-live-single-sample",
+      "result": "passed",
+      "evidence": "provider-pilot.json"
+    },
+    {
+      "id": "iphone-offline-recovery-owner-confirmed",
+      "result": "passed_user_confirmed",
+      "physical_device": true,
+      "evidence": {
+        "id": "iphone-offline-recovery-owner-confirmed",
+        "scope": "Physical iPhone offline recovery",
+        "status": "accepted",
+        "source": "user_confirmation",
+        "confirmed_on_local_date": "2026-11-27",
+        "timezone": "America/Los_Angeles",
+        "build": null,
+        "device_model": null,
+        "individual_scenario_results": null,
+        "testflight_release_review": "not_reported"
+      }
+    },
+    {
+      "id": "ios-release-archive-n08",
+      "result": "passed",
+      "tool": "Xcode 27.2",
+      "target": "iOS device Release archive",
+      "version": "1.0",
+      "local_build_number": "8",
+      "signing": "disabled",
+      "api_configuration": "non-production placeholder override verified in compiled bundle",
+      "evidence": "xcodebuild archive exited 0; compiled Info.plist version, build number and API override verified",
+      "limitations": [
+        "Workspace source snapshot",
+        "Distribution signing, exact uploaded build and Apple review status remain unverified"
+      ]
+    },
+    {
+      "id": "ios-testflight-n08-apple-verification",
+      "result": "blocked_no_active_beta_build",
+      "source": "authenticated App Store Connect TestFlight and Build Metadata",
+      "version": "1.0",
+      "visible_expired_build_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "latest_visible_build": {
+        "number": 14,
+        "upload_processing": "Complete",
+        "testflight_status": "Expired"
+      },
+      "historical_build_with_local_number": {
+        "number": 8,
+        "apple_upload_date": "2026-06-13",
+        "testflight_status": "Expired",
+        "uses_non_exempt_encryption": false
+      },
+      "physical_device_build_match": "unverified",
+      "beta_app_review_for_current_candidate": "unverified"
+    },
+    {
+      "id": "ios-testflight-candidate-15",
+      "result": "signed_archive_and_export_passed",
+      "evidence": {
+        "version": "1.0",
+        "build": 15,
+        "source_commit": "31ca2779c0a7fd54e63f49f3f8315d69709e097e",
+        "ipa_sha256": "697b9a55e46e0d54f98a508843ed0690af0876eb26161fe4f8e5b099664ab560",
+        "signature": "Apple Distribution, strict verification passed",
+        "distribution": "TestFlight Internal Only",
+        "environment": "staging",
+        "runtime_tests_passed": 5,
+        "staging_health": "healthy",
+        "uploaded": false
+      },
+      "local_source_blobs_verified": 41,
+      "limitations": [
+        "Provider-dependent end-to-end QA on the candidate has not been run",
+        "No Apple processing or internal tester availability yet",
+        "Previously accepted real-device build has not been tied to this candidate"
+      ]
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-delivery",
+      "result": "uploaded_processing",
+      "evidence": {
+        "version": "1.0.1",
+        "build": 15,
+        "source_commit": "361b245df1053477cc79685c137c991ba11526a4",
+        "local_export_ipa_sha256": "8ea1360342c69a4d9a484dad27d77cf5661cae1aaaaa4d249521fb7a8a0b6dd0",
+        "distribution": "TestFlight Internal Only",
+        "environment": "staging",
+        "exported_signature_verified": true,
+        "local_non_exempt_encryption_declaration": null,
+        "uploaded": true,
+        "upload_status": "Processing",
+        "testflight_status": "Processing",
+        "export_compliance": "pending"
+      },
+      "limitations": [
+        "Real device acceptance of this exact build has not been recorded",
+        "Prior local export checksum describes the locally verified export from the same archive"
+      ]
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-compliance-check",
+      "result": "uploaded_missing_compliance",
+      "evidence": {
+        "version": "1.0.1",
+        "build": 15,
+        "source_commit": "361b245df1053477cc79685c137c991ba11526a4",
+        "local_export_ipa_sha256": "8ea1360342c69a4d9a484dad27d77cf5661cae1aaaaa4d249521fb7a8a0b6dd0",
+        "distribution": "TestFlight Internal Only",
+        "environment": "staging",
+        "exported_signature_verified": true,
+        "local_non_exempt_encryption_declaration": null,
+        "uploaded": true,
+        "upload_status": "received and visible in builds",
+        "testflight_status": "Missing Compliance",
+        "export_compliance": "Apple encryption declaration pending account-holder confirmation"
+      },
+      "limitations": [
+        "Real device acceptance of this exact build has not been recorded",
+        "Prior local export checksum describes the locally verified export from the same archive"
+      ]
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-ready-to-test",
+      "result": "internal_testflight_ready",
+      "evidence": {
+        "version": "1.0.1",
+        "build": 15,
+        "source_commit": "361b245df1053477cc79685c137c991ba11526a4",
+        "local_export_ipa_sha256": "8ea1360342c69a4d9a484dad27d77cf5661cae1aaaaa4d249521fb7a8a0b6dd0",
+        "distribution": "TestFlight Internal Only",
+        "environment": "staging",
+        "exported_signature_verified": true,
+        "local_non_exempt_encryption_declaration": null,
+        "uploaded": true,
+        "upload_status": "received and verified in App Store Connect",
+        "testflight_status": "Ready to Test",
+        "export_compliance": "Saved owner-confirmed declaration: none of the listed algorithms; Missing Compliance cleared",
+        "internal_group_assignment_verified": true
+      },
+      "limitations": [
+        "Real device acceptance of this exact build has not been recorded",
+        "Prior local export checksum describes the locally verified export from the same archive"
+      ]
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-device-preflight",
+      "result": "blocked_waiting_for_physical_device_interaction",
+      "build": "1.0.1 (15)",
+      "environment": "staging",
+      "device_family": "iPhone 16 Pro Max",
+      "device_connection_verified": true,
+      "testflight_candidate_seen_in_installed_app_inventory": false,
+      "mirror_status": "iPhone in Use; lock iPhone to connect",
+      "exact_build_runtime_verified": false
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-install-check",
+      "result": "blocked_on_testflight_install_on_iphone",
+      "build": "1.0.1 (15)",
+      "mirror_connected_after_lock": true,
+      "testflight_candidate_seen_in_installed_app_inventory": false,
+      "exact_build_runtime_verified": false
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-physical-install-and-launch",
+      "result": "installed_and_launched_offline_revalidation_pending",
+      "version": "1.0.1",
+      "build": 15,
+      "environment": "staging",
+      "device": "physical iPhone",
+      "installation_source": "TestFlight per owner confirmation",
+      "version_evidence": "Connected device app inventory matched app version 1.0.1 and build 15",
+      "launch_evidence": "CoreDevice reported successful launch of the installed app",
+      "connectivity_interruption_exercised": false,
+      "ready_test_word_confirmed": false,
+      "paid_model_calls": 0
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-search-offline-recovery",
+      "result": "passed_user_confirmed",
+      "version": "1.0.1",
+      "build": 15,
+      "environment": "staging",
+      "device": "physical iPhone",
+      "source": "user confirmation following connected-device version and launch verification",
+      "offline_notice_shown": true,
+      "interface_remained_responsive": true,
+      "search_available_after_reconnect": true,
+      "post_reconnect_lookup_result": "not exercised",
+      "pending_image_poll_recovery": "not exercised"
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-pending-fixture-prepared",
+      "result": "staging_fixture_pending_verified",
+      "version": "1.0.1",
+      "build": 15,
+      "environment": "staging",
+      "fixture_scope": "one synthetic word uniquely marked for this test",
+      "exact_staging_image_smoke": "passed isolated authenticated lookup, pending response, controlled terminal result, and fixture cleanup with container network disabled",
+      "staging_probe": "confirmed no pre-existing row for this fixture",
+      "staging_write": "pending verified by one-off admin execution",
+      "provider_guard": "text complete, image applicability deferred, no image generation or paid provider calls from fixture operations",
+      "rollback": "remove only the marked fixture and records referring to it after acceptance",
+      "physical_device_pending_recovery": "not yet run"
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-pending-offline-checkpoint",
+      "result": "offline_pending_preserved_terminal_fixture_verified",
+      "version": "1.0.1",
+      "build": 15,
+      "environment": "staging",
+      "offline_seconds_approximate": 35,
+      "physical_device_observation": "Owner confirmed image still displayed as generating before reconnecting",
+      "controlled_server_transition": "pending to failed; verified by staging admin execution",
+      "fixture_image_attempt_count": 0,
+      "post_reconnection_refresh": "awaiting owner observation"
+    },
+    {
+      "id": "ios-testflight-1.0.1-15-physical-pending-image-recovery",
+      "result": "passed_user_confirmed",
+      "version": "1.0.1",
+      "build": 15,
+      "environment": "staging",
+      "offline_seconds_approximate": 35,
+      "offline_pending_preserved": true,
+      "manual_search_or_reload_after_reconnection": false,
+      "same_result_screen_applied_server_state_automatically": true,
+      "server_transition": "pending to controlled image unavailable",
+      "source": "owner device observation and staging fixture execution records",
+      "fixture_cleanup": "marked staging sample and only its fixture references removed; subsequent independent read verified absence",
+      "paid_ai_calls_for_fixture": 0,
+      "limitations": [
+        "Controlled terminal-result fixture, separate from real image generation",
+        "TestFlight internal testing only"
+      ]
+    },
+    {
+      "id": "production-cutover-review-postgresql16",
+      "result": "synthetic_rehearsal_passed_production_not_ready",
+      "runtime": "PostgreSQL 16, exact production image for legacy startup, verified candidate cutover files mounted",
+      "evidence": "production-cutover-review.json",
+      "durable_job_regression": {
+        "tests_passed": 17,
+        "tests_skipped": 1,
+        "backend": "SQLite",
+        "provider_calls": 0
+      }
+    },
+    {
+      "id": "production-cutover-isolated-rehearsal-final",
+      "result": "isolated_checks_passed_production_not_ready",
+      "environment": "disposable test resources using synthetic data only",
+      "backup_restore": {
+        "isolated_postgresql16_logical_restore": "passed",
+        "ddl_lock_timeout_and_no_partial_schema": "passed",
+        "managed_cloud_sql_backup_restore": "passed",
+        "database_content": "synthetic legacy schema and fixture rows only",
+        "production_backup_restored": false,
+        "managed_backup_seconds": 55.5,
+        "managed_restore_to_verified_query_seconds": 986.7,
+        "candidate_additive_startup_and_verification_seconds": 4.0,
+        "point_in_time_contents_verified": "pre-change backup fingerprint restored after changing the source; this was an on-demand backup, not a production PITR exercise"
+      },
+      "legacy_drain": {
+        "result": "passed_in_isolation",
+        "simulation_boundary": "test harness freeze around exact production image and candidate application; no deployed production control",
+        "tested": [
+          "generation entrances blocked while cached reads remained available",
+          "previously admitted callback completed before drain",
+          "historical attempt count and ambiguous start marker retained",
+          "no-provider candidate declined normal delivery",
+          "valid lease and started reservation blocked rollback",
+          "expired lease did not resolve open provider call and its stale result was fenced"
+        ]
+      },
+      "rollback": {
+        "result": "passed_in_isolation",
+        "synthetic_cloud_run_cutover_verified_seconds": 9.3,
+        "synthetic_cloud_run_rollback_verified_seconds": 9.8,
+        "condition": "synthetic generation endpoints remained frozen on both revisions",
+        "database_compatibility": "old API read retained candidate data and settled provider ledger on the same disposable database",
+        "full_production_rollback_rehearsed": false
+      },
+      "resource_cleanup": {
+        "cloud_run_verified_absent": true,
+        "managed_cloud_sql_synthetic_resources_verified_absent": true
+      },
+      "paid_ai_calls": 0,
+      "production_mutated": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "production-equivalence-and-representative-recovery",
+      "status": "equivalent_delivery_and_scale_recovery_verified_release_integration_pending",
+      "backlog_classification": {
+        "status": "verified_read_only",
+        "coverage": "All pending generatable entries fell into exclusive categories; no untouched candidate qualified in the observed snapshot.",
+        "no_automatic_replay_recommended": true,
+        "exact_aggregates": "restricted review"
+      },
+      "freeze_and_delivery": {
+        "status": "passed_in_production_equivalent_isolation",
+        "verified_packaged_runtime_blobs": 11,
+        "evidence": "Separate IAM-private API and worker, actual natural OIDC Scheduler tick, transactional outbox, Cloud Tasks at the planned limits, shared PostgreSQL freeze, blocked in-flight retry claim, text/image/scheduling callback guards, separate frozen admin invocation, successful reopen and duplicate acknowledgment.",
+        "frozen_delivery_returned_retryable": true,
+        "no_fixture_replay_and_zero_paid_provider_calls": true,
+        "release_limit": "The tested shared freeze was provided by a separate isolated rehearsal adapter. At the reviewed candidate revision, the two release Dockerfiles enter app.main:app and app.worker_app:app directly; neither uses the tested adapter. The running legacy production revision and release candidate have not been proven to enforce this gate."
+      },
+      "representative_managed_backup_restore": {
+        "status": "passed_at_representative_logical_scale",
+        "environment": "separate synthetic Cloud SQL PostgreSQL 16 with matching shared-core tier, storage allocation, selected table row counts, and dictionary payload width",
+        "logical_database_size_ratio_vs_read_only_production_aggregate": 1.073,
+        "used_production_rows_or_production_backup": false,
+        "limitations": "Managed synthetic snapshot restore under isolated load; the measured duration is not a guaranteed production recovery time or a production PITR test.",
+        "managed_backup_seconds": 88.3,
+        "managed_restore_operation_seconds": 862.2,
+        "managed_restore_to_verified_query_seconds": 888.5,
+        "candidate_additive_startup_and_verification_seconds": 3.9,
+        "pre_change_snapshot_and_selected_table_counts_match": true,
+        "matched_table_count": 8
+      },
+      "cleanup": {
+        "runtime_and_schema_verified_absent": true,
+        "synthetic_managed_instances_and_backup_verified_absent": true
+      },
+      "production_mutated": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "release-generation-freeze-candidate",
+      "status": "passed_isolated",
+      "candidate_commit": "3e355ed59d85a3ef7d55eafb632c38e585b33798",
+      "local_release_images": {
+        "status": "passed",
+        "stages": {
+          "missing_gate_fails_closed": true,
+          "confirmed_admin_commands_blocked": {
+            "app.repair_image_jobs": true,
+            "app.seed_starter_words": true,
+            "app.replace_selected_images": true,
+            "app.run_starter_backfill": true
+          },
+          "actual_api_queued_job_transactionally": true,
+          "image_admission_drained_before_reopen": true,
+          "actual_worker_published_and_duplicate_suppressed": true
+        },
+        "mock_provider_calls": {
+          "images": 1,
+          "vision": 1,
+          "uploads": 1
+        },
+        "paid_provider_calls": 0,
+        "api_and_worker_used_unmodified_dockerfile_entrypoints": true,
+        "worker_publisher_invoked_in_worker_image_without_cloud_identity_for_this_local_subtest": true
+      },
+      "cloud_release_images": {
+        "status": "passed",
+        "steps": {
+          "actual_frozen_admin_command_denied": true,
+          "scheduler_real_task_enqueued": true,
+          "existing_task_reached_candidate_worker_and_was_frozen": true,
+          "readonly_lookup_available_in_freeze": true,
+          "scheduler_owned_task_removed_before_provider_disabled_reopen": true,
+          "same_oidc_payload_frozen_503": true,
+          "candidate_acknowledged_safe_oidc_task_after_open": true,
+          "pending_outbox_preserved_and_attempt_unspent": true,
+          "queue_and_scheduler_paused": true,
+          "worker_http_attestation": {
+            "run_http200": 1,
+            "run_http503": 3,
+            "dispatch_http200": 1
+          }
+        },
+        "provider_execution_enabled": false,
+        "paid_provider_calls": 0
+      },
+      "regression": {
+        "passed": 129,
+        "skipped": 1,
+        "subtests_passed": 36
+      },
+      "cleanup": {
+        "temporary_cloud_resources_verified_absent": true,
+        "temporary_staging_schema_verified_absent": true
+      },
+      "production_changed": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "production-delivery-review-and-legacy-fence-checkpoint",
+      "status": "production_delivery_reviewed_cloud_route_proof_in_progress",
+      "candidate_commit": "3e355ed59d85a3ef7d55eafb632c38e585b33798",
+      "legacy_isolated_local": {
+        "status": "passed",
+        "steps": {
+          "live_image_and_normal_entrypoint_verified": true,
+          "legacy_not_reachable_directly_from_front_network": true,
+          "blocked_http_probes": 8,
+          "isolated_admin_launch_gate_blocked": true,
+          "zero_edge_requests_did_not_mark_background_drained": true,
+          "isolated_drain_then_disjoint_historical_marker_preserved": true,
+          "post_freeze_legacy_http_read_and_ready_verified": true
+        },
+        "isolated_resources_verified_absent": true,
+        "paid_provider_calls": 0
+      },
+      "candidate_postgres_worker_role": {
+        "status": "passed",
+        "stages": {
+          "narrow_worker_role_verified_no_user_tables_or_schema_create": true,
+          "confirmed_admin_commands_blocked": {
+            "app.repair_image_jobs": true,
+            "app.seed_starter_words": true,
+            "app.replace_selected_images": true,
+            "app.run_starter_backfill": true
+          },
+          "actual_api_queued_job_transactionally": true,
+          "image_admission_drained_before_reopen": true,
+          "actual_worker_published_and_duplicate_suppressed": true
+        },
+        "mock_provider_calls": {
+          "images": 1,
+          "vision": 1,
+          "uploads": 1
+        },
+        "paid_provider_calls": 0,
+        "api_and_worker_used_unmodified_dockerfile_entrypoints": true,
+        "worker_publisher_invoked_in_worker_image_without_cloud_identity_for_this_local_subtest": true
+      },
+      "cloud_run_same_service_route": {
+        "status": "in_progress"
+      },
+      "production_changed": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "production-delivery-review-and-legacy-fence-final",
+      "status": "legacy_fence_rehearsed_production_bindings_unprovisioned",
+      "candidate_commit": "3e355ed59d85a3ef7d55eafb632c38e585b33798",
+      "legacy_isolated_local": {
+        "status": "passed",
+        "steps": {
+          "live_image_and_normal_entrypoint_verified": true,
+          "legacy_not_reachable_directly_from_front_network": true,
+          "blocked_http_probes": 8,
+          "isolated_admin_launch_gate_blocked": true,
+          "zero_edge_requests_did_not_mark_background_drained": true,
+          "isolated_drain_then_disjoint_historical_marker_preserved": true,
+          "post_freeze_legacy_http_read_and_ready_verified": true
+        },
+        "isolated_resources_verified_absent": true,
+        "paid_provider_calls": 0
+      },
+      "candidate_postgres_worker_role": {
+        "status": "passed",
+        "stages": {
+          "narrow_worker_role_verified_no_user_tables_or_schema_create": true,
+          "confirmed_admin_commands_blocked": {
+            "app.repair_image_jobs": true,
+            "app.seed_starter_words": true,
+            "app.replace_selected_images": true,
+            "app.run_starter_backfill": true
+          },
+          "actual_api_queued_job_transactionally": true,
+          "image_admission_drained_before_reopen": true,
+          "actual_worker_published_and_duplicate_suppressed": true
+        },
+        "mock_provider_calls": {
+          "images": 1,
+          "vision": 1,
+          "uploads": 1
+        },
+        "paid_provider_calls": 0,
+        "api_and_worker_used_unmodified_dockerfile_entrypoints": true,
+        "worker_publisher_invoked_in_worker_image_without_cloud_identity_for_this_local_subtest": true
+      },
+      "cloud_run_same_service_route": {
+        "status": "passed",
+        "steps": {
+          "actual_legacy_image_cached_lookup_through_service_url": true,
+          "same_url_moved_to_actual_frozen_candidate_and_reads_continue": true,
+          "legacy_tag_bypasses_zero_percent_traffic": true,
+          "tag_removal_and_default_url_fence_verified": true
+        },
+        "temporary_service_and_schema_verified_absent": true,
+        "paid_provider_calls": 0
+      },
+      "legacy_progressive_text_drain": {
+        "status": "passed",
+        "steps": {
+          "live_image_and_normal_entrypoint_verified": true,
+          "legacy_not_reachable_directly_from_front_network": true,
+          "blocked_http_probes": 8,
+          "isolated_admin_launch_gate_blocked": true,
+          "zero_edge_requests_did_not_mark_background_drained": true,
+          "preadmitted_text_spawned_image_while_frozen_and_both_drained": true,
+          "progressive_text_remained_active_after_image_drained_then_settled": true,
+          "isolated_drain_then_disjoint_historical_marker_preserved": true,
+          "post_freeze_legacy_http_read_and_ready_verified": true
+        },
+        "isolated_resources_verified_absent": true,
+        "paid_provider_calls": 0
+      },
+      "production_changed": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "production-preconfiguration-checkpoint",
+      "status": "production_preconfigured_pending_remaining_checks",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "scope": "User-authorized production preconfiguration while serving legacy traffic.",
+      "worker": {
+        "ready": true,
+        "generation_disabled": true,
+        "provider_credentials_present": false,
+        "postgres_binding_verified_on_startup": true,
+        "read_only_worker_database_role": true,
+        "application_table_schema_or_rows_changed": false,
+        "control_and_durable_tables_installed": false
+      },
+      "queue_paused_and_empty": true,
+      "scheduler_paused_and_never_attempted": true,
+      "scheduler_target_and_audience_verified": true,
+      "effective_runtime_permissions_verified": true,
+      "dedicated_caller_oidc_verified": true,
+      "notification_channel_provisioned": true,
+      "synthetic_alert_submitted": true,
+      "notification_delivered_inbox_verified": false,
+      "isolated_full_dispatch_batch": {
+        "status": "pending"
+      },
+      "live_legacy_api_traffic_changed": false,
+      "production_generation_enabled_by_this_work": false,
+      "production_queue_or_scheduler_resumed": false,
+      "cutover_window_submitted": false
+    },
+    {
+      "id": "production-preconfiguration-final",
+      "status": "production_preconfiguration_verified_awaiting_switch_approval",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "scope": "User-authorized production preconfiguration while serving legacy traffic.",
+      "worker": {
+        "ready": true,
+        "generation_disabled": true,
+        "provider_credentials_present": false,
+        "postgres_binding_verified_on_startup": true,
+        "read_only_worker_database_role": true,
+        "application_table_schema_or_rows_changed": false,
+        "control_and_durable_tables_installed": false
+      },
+      "queue_paused_and_empty": true,
+      "scheduler_paused_and_never_attempted": true,
+      "scheduler_target_and_audience_verified": true,
+      "effective_runtime_permissions_verified": true,
+      "dedicated_caller_oidc_verified": true,
+      "notification_channel_provisioned": true,
+      "synthetic_alert_submitted": true,
+      "notification_delivered_inbox_verified": true,
+      "isolated_full_dispatch_batch": {
+        "status": "passed",
+        "distinct_cloud_tasks": 20,
+        "scheduler_request_seconds": 6.479,
+        "scheduler_deadline_seconds": 240,
+        "queue_deliveries": 0,
+        "paid_provider_calls": 0,
+        "isolation": "staging-only disposable schema and queue",
+        "worker_is_same_candidate_digest": true,
+        "cleanup": {
+          "temporary_cloud_resources_verified_absent": true,
+          "temporary_staging_schema_verified_absent": true
+        }
+      },
+      "backend_regression": {
+        "passed": 129,
+        "skipped": 1,
+        "subtests_passed": 36
+      },
+      "operational_alert_policies_bound_held_disabled": 2,
+      "live_legacy_api_traffic_changed": false,
+      "production_generation_enabled_by_this_work": false,
+      "production_queue_or_scheduler_resumed": false,
+      "cutover_window_submitted": true
+    },
+    {
+      "id": "pre_window_live_status_audit",
+      "observed_at": "2026-11-28T05:53:51.530678Z",
+      "status": "scheduled_cutover_not_started",
+      "before_approved_window": true,
+      "traffic": {
+        "old_revision_percent": 100,
+        "cutover_performed": false
+      },
+      "database": {
+        "read_only_catalog_verified": true,
+        "migration_applied": false,
+        "expected_tables_present": {
+          "generation_admission_state": false,
+          "image_jobs": false,
+          "image_provider_calls": false
+        }
+      },
+      "legacy_drain": {
+        "status": "not_performed_or_attested",
+        "old_revision_still_receives_traffic": true,
+        "recent_pending_image_or_text_marker_observed": false,
+        "legacy_admin_active_observed_in_recent_inventory": false,
+        "historical_pending_markers_present": true,
+        "scope": "A read-only snapshot before the approved window. It cannot prove that legacy admission was fenced or that its background work has drained."
+      },
+      "cloud_tasks": {
+        "state": "PAUSED",
+        "task_count": 0
+      },
+      "cloud_scheduler": {
+        "state": "PAUSED",
+        "attempt_observed": false
+      },
+      "new_worker": {
+        "preflight_only": true,
+        "provider_execution_disabled": true
+      },
+      "production_mutated_by_status_audit": false
+    },
+    {
+      "id": "pre-window-live-status-audit-20261128T061353Z",
+      "observed_at": "2026-11-28T06:13:53.326970Z",
+      "status": "scheduled_cutover_not_started",
+      "before_approved_window": true,
+      "traffic": {
+        "old_revision_percent": 100,
+        "cutover_performed": false
+      },
+      "database": {
+        "read_only_catalog_verified": true,
+        "migration_applied": false,
+        "expected_tables_present": {
+          "generation_admission_state": false,
+          "image_jobs": false,
+          "image_provider_calls": false
+        }
+      },
+      "legacy_drain": {
+        "status": "not_performed_or_attested",
+        "old_revision_still_receives_traffic": true,
+        "recent_pending_image_or_text_marker_observed": false,
+        "legacy_admin_active_observed_in_recent_inventory": false,
+        "historical_pending_markers_present": true,
+        "scope": "A read-only snapshot before the approved window. It cannot prove that legacy admission was fenced or that its background work has drained."
+      },
+      "cloud_tasks": {
+        "state": "PAUSED",
+        "task_count": 0
+      },
+      "cloud_scheduler": {
+        "state": "PAUSED",
+        "attempt_observed": false
+      },
+      "new_worker": {
+        "preflight_only": true,
+        "provider_execution_disabled": true
+      },
+      "execution": {
+        "cutover_started": false,
+        "cutover_failure_observed": false,
+        "rollback_observed": false,
+        "cloud_run_production_api_admin_events_since_approval": 0,
+        "scope": "Scoped Cloud Run Admin Activity and deployed state checked before the approved window."
+      },
+      "production_mutated_by_status_audit": false
+    },
+    {
+      "id": "replacement-window-restore_started",
+      "at": "2026-11-28T06:36:36.983965Z",
+      "status": "live_preflight_managed_restore_in_progress",
+      "recovered_production_backup_in_isolation": false,
+      "backup_completed_before_production_migration": true,
+      "restore_target_connector_enforced_and_read_only_validation": false,
+      "temporary_restore_target_cleaned": false,
+      "preconditions_verified": false,
+      "bounded_additive_migration_applied": false,
+      "legacy_schema_preserved": false,
+      "shared_admission_frozen": false,
+      "legacy_original_traffic_percent": 100,
+      "frozen_candidate_traffic_percent": 0,
+      "independently_fenced_rollback_traffic_percent": 0,
+      "candidate_provider_free_pre_switch_probes_passed": false,
+      "legacy_admin_hold_applied": false,
+      "legacy_drain_status": "pending_or_not_attempted",
+      "independent_rollback_validation_passed": false,
+      "rollback": "not_triggered_or_not_needed",
+      "production_queue_paused": true,
+      "production_scheduler_paused": true,
+      "paid_calls_initiated_by_this_execution": 0,
+      "new_provider_execution_enabled": false
+    },
+    {
+      "id": "replacement-window-preconditions_verified",
+      "at": "2026-11-28T06:51:36.180419Z",
+      "status": "live_preflight_verified_authorized_migration_next",
+      "recovered_production_backup_in_isolation": true,
+      "backup_completed_before_production_migration": true,
+      "restore_target_connector_enforced_and_read_only_validation": true,
+      "temporary_restore_target_cleaned": false,
+      "preconditions_verified": true,
+      "bounded_additive_migration_applied": false,
+      "legacy_schema_preserved": false,
+      "shared_admission_frozen": false,
+      "legacy_original_traffic_percent": 100,
+      "frozen_candidate_traffic_percent": 0,
+      "independently_fenced_rollback_traffic_percent": 0,
+      "candidate_provider_free_pre_switch_probes_passed": false,
+      "legacy_admin_hold_applied": false,
+      "legacy_drain_status": "pending_or_not_attempted",
+      "independent_rollback_validation_passed": false,
+      "rollback": "not_triggered_or_not_needed",
+      "production_queue_paused": true,
+      "production_scheduler_paused": true,
+      "paid_calls_initiated_by_this_execution": 0,
+      "new_provider_execution_enabled": false
+    },
+    {
+      "id": "replacement-window-migration_complete",
+      "at": "2026-11-28T06:53:53.831111Z",
+      "status": "production_additive_migration_verified_routing_validation",
+      "recovered_production_backup_in_isolation": true,
+      "backup_completed_before_production_migration": true,
+      "restore_target_connector_enforced_and_read_only_validation": true,
+      "temporary_restore_target_cleaned": true,
+      "preconditions_verified": true,
+      "bounded_additive_migration_applied": true,
+      "legacy_schema_preserved": true,
+      "shared_admission_frozen": true,
+      "legacy_original_traffic_percent": 100,
+      "frozen_candidate_traffic_percent": 0,
+      "independently_fenced_rollback_traffic_percent": 0,
+      "candidate_provider_free_pre_switch_probes_passed": false,
+      "legacy_admin_hold_applied": true,
+      "legacy_drain_status": "pending_or_not_attempted",
+      "independent_rollback_validation_passed": false,
+      "rollback": "not_triggered_or_not_needed",
+      "production_queue_paused": true,
+      "production_scheduler_paused": true,
+      "paid_calls_initiated_by_this_execution": 0,
+      "new_provider_execution_enabled": false
+    },
+    {
+      "id": "replacement-window-frozen_traffic_live",
+      "at": "2026-11-28T06:56:13.202043Z",
+      "status": "frozen_candidate_live_legacy_drain_observing",
+      "recovered_production_backup_in_isolation": true,
+      "backup_completed_before_production_migration": true,
+      "restore_target_connector_enforced_and_read_only_validation": true,
+      "temporary_restore_target_cleaned": true,
+      "preconditions_verified": true,
+      "bounded_additive_migration_applied": true,
+      "legacy_schema_preserved": true,
+      "shared_admission_frozen": true,
+      "legacy_original_traffic_percent": 0,
+      "frozen_candidate_traffic_percent": 100,
+      "independently_fenced_rollback_traffic_percent": 0,
+      "candidate_provider_free_pre_switch_probes_passed": true,
+      "legacy_admin_hold_applied": true,
+      "legacy_drain_status": "pending_or_not_attempted",
+      "independent_rollback_validation_passed": true,
+      "rollback": "not_triggered_or_not_needed",
+      "production_queue_paused": true,
+      "production_scheduler_paused": true,
+      "paid_calls_initiated_by_this_execution": 0,
+      "new_provider_execution_enabled": false
+    },
+    {
+      "id": "replacement-window-final",
+      "at": "2026-11-28T07:04:47.804385Z",
+      "status": "frozen_production_cutover_complete_delivery_held",
+      "recovered_production_backup_in_isolation": true,
+      "backup_completed_before_production_migration": true,
+      "restore_target_connector_enforced_and_read_only_validation": true,
+      "temporary_restore_target_cleaned": true,
+      "temporary_synthetic_smoke_identity_cleaned": true,
+      "preconditions_verified": true,
+      "bounded_additive_migration_applied": true,
+      "legacy_schema_preserved": true,
+      "shared_admission_frozen": true,
+      "legacy_original_traffic_percent": 0,
+      "frozen_candidate_traffic_percent": 100,
+      "independently_fenced_rollback_traffic_percent": 0,
+      "candidate_provider_free_pre_switch_probes_passed": true,
+      "legacy_admin_hold_applied": true,
+      "legacy_drain_status": "verified",
+      "legacy_drain_observation_seconds": 502.6,
+      "legacy_no_new_requests_or_recent_unresolved_markers_observed": true,
+      "old_instance_metric_samples_available_after_timeout": false,
+      "legacy_backlog_kept_held": true,
+      "independent_rollback_validation_passed": true,
+      "rollback": "not_triggered_or_not_needed",
+      "production_queue_paused": true,
+      "production_scheduler_paused": true,
+      "paid_calls_initiated_by_this_execution": 0,
+      "new_provider_execution_enabled": false
+    },
+    {
+      "id": "production-single-paid-validation-authorized",
+      "status": "production_paid_single_sample_authorized",
+      "observed_at": "2026-11-28T07:08:51.740316Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "sample_count": 0,
+      "data_scope": "One synthetic fixture description. No user data or production dictionary rows were read for generation.",
+      "path": "Operator one-shot with the production provider references and existing image prompt and vision helper. Production API, worker and delivery were held.",
+      "calls_started": {
+        "image": 0,
+        "vision": 0,
+        "standalone_text": 0
+      },
+      "provider_responses_received": {
+        "image": 0,
+        "vision": 0
+      },
+      "provider_durations_seconds": {},
+      "validation_total_seconds": null,
+      "authenticated_storage_roundtrip": false,
+      "safety_and_subject_checks_passed": false,
+      "test_asset_cleanup_verified": false,
+      "production_database_test_rows_created": false,
+      "ordinary_generation_opened": false,
+      "queue_and_scheduler_remain_paused": true,
+      "production_backlog_replayed": false,
+      "production_shared_admission_remains_frozen": true,
+      "before_after_hold_verification": false,
+      "model_access_verified": true,
+      "cost": {
+        "usage_derived_openai": null,
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "expansion_authorized": false
+    },
+    {
+      "id": "production-single-paid-validation-final",
+      "status": "production_paid_single_sample_passed_frozen",
+      "observed_at": "2026-11-28T07:10:04.504465Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "sample_count": 1,
+      "data_scope": "One synthetic fixture description. No user data or production dictionary rows were read for generation.",
+      "path": "Operator one-shot with the production provider references and existing image prompt and vision helper. Production API, worker and delivery were held.",
+      "calls_started": {
+        "image": 1,
+        "vision": 1,
+        "standalone_text": 0
+      },
+      "provider_responses_received": {
+        "image": 1,
+        "vision": 1
+      },
+      "provider_durations_seconds": {
+        "image": 4.735,
+        "vision": 2.594
+      },
+      "validation_total_seconds": 17.144,
+      "authenticated_storage_roundtrip": true,
+      "safety_and_subject_checks_passed": true,
+      "test_asset_cleanup_verified": true,
+      "production_database_test_rows_created": false,
+      "ordinary_generation_opened": false,
+      "queue_and_scheduler_remain_paused": true,
+      "production_backlog_replayed": false,
+      "production_shared_admission_remains_frozen": true,
+      "before_after_hold_verification": true,
+      "model_access_verified": true,
+      "cost": {
+        "usage_derived_openai": {
+          "image_usd": "0.02721",
+          "vision_usd": "0.00022005",
+          "total_usd": "0.02743005",
+          "basis": "Provider response token counters and published Standard rates, before taxes or contract adjustments."
+        },
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "expansion_authorized": false
+    },
+    {
+      "id": "production-three-paid-samples-approved",
+      "status": "production_three_paid_samples_approved",
+      "observed_at": "2026-11-28T07:35:38.033612Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Three synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved three production synthetic fixtures, each at most one generated image and one safety and subject vision check.",
+        "synthetic_fixtures": [
+          "pear",
+          "umbrella",
+          "kite"
+        ],
+        "maximum_paid_calls": 6,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "samples": [
+        {
+          "fixture_word": "pear",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "umbrella",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "kite",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        }
+      ],
+      "total_calls_started": {
+        "image": 0,
+        "vision": 0,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": null,
+        "paid_responses_with_token_cost": 0,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": null,
+      "production_frozen_before_and_after_verified": false,
+      "all_three_temporary_assets_absent_verified": false,
+      "expansion_requires_new_approval": true
+    },
+    {
+      "id": "production-three-paid-samples-final",
+      "status": "production_three_paid_samples_passed_frozen",
+      "observed_at": "2026-11-28T07:37:33.836682Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Three synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved three production synthetic fixtures, each at most one generated image and one safety and subject vision check.",
+        "synthetic_fixtures": [
+          "pear",
+          "umbrella",
+          "kite"
+        ],
+        "maximum_paid_calls": 6,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "samples": [
+        {
+          "fixture_word": "pear",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02748805",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027265",
+            "vision": "0.00022305"
+          },
+          "timings_seconds": {
+            "image": 5.158,
+            "vision": 2.99
+          },
+          "sample_pipeline_seconds": 13.011,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "umbrella",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.0274698",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027235",
+            "vision": "0.0002348"
+          },
+          "timings_seconds": {
+            "image": 6.97,
+            "vision": 2.482
+          },
+          "sample_pipeline_seconds": 13.902,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "kite",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.0275103",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02727",
+            "vision": "0.0002403"
+          },
+          "timings_seconds": {
+            "image": 5.964,
+            "vision": 2.158
+          },
+          "sample_pipeline_seconds": 13.541,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        }
+      ],
+      "total_calls_started": {
+        "image": 3,
+        "vision": 3,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": "0.08246815",
+        "paid_responses_with_token_cost": 6,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": 52.382,
+      "production_frozen_before_and_after_verified": true,
+      "all_three_temporary_assets_absent_verified": true,
+      "expansion_requires_new_approval": true
+    },
+    {
+      "id": "production-ten-paid-samples-approved",
+      "status": "production_ten_paid_samples_approved",
+      "observed_at": "2026-11-28T07:45:00.623170Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Ten synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved ten synthetic words and up to twenty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "bicycle",
+          "sailboat",
+          "dolphin",
+          "butterfly",
+          "sunflower",
+          "teapot",
+          "violin",
+          "lighthouse",
+          "ladybug",
+          "snowman"
+        ],
+        "maximum_paid_calls": 20,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.35",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "samples": [
+        {
+          "fixture_word": "bicycle",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "sailboat",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "dolphin",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "butterfly",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "sunflower",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "teapot",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "violin",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "lighthouse",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "ladybug",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "snowman",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        }
+      ],
+      "total_calls_started": {
+        "image": 0,
+        "vision": 0,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": null,
+        "paid_responses_with_token_cost": 0,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.35",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": null,
+      "production_frozen_before_and_after_verified": false,
+      "all_ten_temporary_assets_absent_verified": false,
+      "expansion_requires_new_approval": true
+    },
+    {
+      "id": "production-ten-paid-samples-running",
+      "status": "production_ten_paid_samples_in_progress",
+      "observed_at": "2026-11-28T07:47:12.792362Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Ten synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved ten synthetic words and up to twenty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "bicycle",
+          "sailboat",
+          "dolphin",
+          "butterfly",
+          "sunflower",
+          "teapot",
+          "violin",
+          "lighthouse",
+          "ladybug",
+          "snowman"
+        ],
+        "maximum_paid_calls": 20,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.35",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "samples": [
+        {
+          "fixture_word": "bicycle",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02745905",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02724",
+            "vision": "0.00021905"
+          },
+          "timings_seconds": {
+            "image": 6.244,
+            "vision": 2.527
+          },
+          "sample_pipeline_seconds": 13.732,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "sailboat",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027455425",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02723",
+            "vision": "0.000225425"
+          },
+          "timings_seconds": {
+            "image": 4.931,
+            "vision": 1.809
+          },
+          "sample_pipeline_seconds": 13.285,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "dolphin",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027512925",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02726",
+            "vision": "0.000252925"
+          },
+          "timings_seconds": {
+            "image": 4.606,
+            "vision": 2.835
+          },
+          "sample_pipeline_seconds": 15.787,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "butterfly",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02748455",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.00023955"
+          },
+          "timings_seconds": {
+            "image": 5.55,
+            "vision": 2.135
+          },
+          "sample_pipeline_seconds": 11.921,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "sunflower",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.0274833",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.0002383"
+          },
+          "timings_seconds": {
+            "image": 4.721,
+            "vision": 2.359
+          },
+          "sample_pipeline_seconds": 12.202,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "teapot",
+          "status": "in_progress",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027468675",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.000223675"
+          },
+          "timings_seconds": {
+            "image": 4.924,
+            "vision": 1.758
+          },
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "violin",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "lighthouse",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "ladybug",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        },
+        {
+          "fixture_word": "snowman",
+          "status": "not_run",
+          "paid_calls_started": {
+            "image": 0,
+            "vision": 0
+          },
+          "response_cost_estimate_usd": null,
+          "response_cost_estimate_breakdown_usd": {},
+          "timings_seconds": {},
+          "sample_pipeline_seconds": null,
+          "safety_and_subject_approved": false,
+          "authenticated_storage_roundtrip": false,
+          "temporary_asset_absent_verified": false
+        }
+      ],
+      "total_calls_started": {
+        "image": 6,
+        "vision": 6,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": "0.164863925",
+        "paid_responses_with_token_cost": 12,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.35",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": null,
+      "production_frozen_before_and_after_verified": false,
+      "all_ten_temporary_assets_absent_verified": false,
+      "expansion_requires_new_approval": true
+    },
+    {
+      "id": "production-ten-paid-samples-final",
+      "status": "production_ten_paid_samples_passed_frozen",
+      "observed_at": "2026-11-28T07:48:33.481497Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Ten synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved ten synthetic words and up to twenty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "bicycle",
+          "sailboat",
+          "dolphin",
+          "butterfly",
+          "sunflower",
+          "teapot",
+          "violin",
+          "lighthouse",
+          "ladybug",
+          "snowman"
+        ],
+        "maximum_paid_calls": 20,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.35",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "samples": [
+        {
+          "fixture_word": "bicycle",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02745905",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02724",
+            "vision": "0.00021905"
+          },
+          "timings_seconds": {
+            "image": 6.244,
+            "vision": 2.527
+          },
+          "sample_pipeline_seconds": 13.732,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "sailboat",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027455425",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02723",
+            "vision": "0.000225425"
+          },
+          "timings_seconds": {
+            "image": 4.931,
+            "vision": 1.809
+          },
+          "sample_pipeline_seconds": 13.285,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "dolphin",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027512925",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.02726",
+            "vision": "0.000252925"
+          },
+          "timings_seconds": {
+            "image": 4.606,
+            "vision": 2.835
+          },
+          "sample_pipeline_seconds": 15.787,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "butterfly",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02748455",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.00023955"
+          },
+          "timings_seconds": {
+            "image": 5.55,
+            "vision": 2.135
+          },
+          "sample_pipeline_seconds": 11.921,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "sunflower",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.0274833",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.0002383"
+          },
+          "timings_seconds": {
+            "image": 4.721,
+            "vision": 2.359
+          },
+          "sample_pipeline_seconds": 12.202,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "teapot",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027468675",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.000223675"
+          },
+          "timings_seconds": {
+            "image": 4.924,
+            "vision": 1.758
+          },
+          "sample_pipeline_seconds": 11.018,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "violin",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027483925",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.000238925"
+          },
+          "timings_seconds": {
+            "image": 4.566,
+            "vision": 1.823
+          },
+          "sample_pipeline_seconds": 10.524,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "lighthouse",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.027490675",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027255",
+            "vision": "0.000235675"
+          },
+          "timings_seconds": {
+            "image": 4.177,
+            "vision": 1.68
+          },
+          "sample_pipeline_seconds": 10.412,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "ladybug",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02748405",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.00023905"
+          },
+          "timings_seconds": {
+            "image": 5.129,
+            "vision": 3.382
+          },
+          "sample_pipeline_seconds": 12.616,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        },
+        {
+          "fixture_word": "snowman",
+          "status": "passed",
+          "paid_calls_started": {
+            "image": 1,
+            "vision": 1
+          },
+          "response_cost_estimate_usd": "0.02749155",
+          "response_cost_estimate_breakdown_usd": {
+            "image": "0.027245",
+            "vision": "0.00024655"
+          },
+          "timings_seconds": {
+            "image": 5.324,
+            "vision": 2.011
+          },
+          "sample_pipeline_seconds": 11.585,
+          "safety_and_subject_approved": true,
+          "authenticated_storage_roundtrip": true,
+          "temporary_asset_absent_verified": true
+        }
+      ],
+      "total_calls_started": {
+        "image": 10,
+        "vision": 10,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": "0.274814125",
+        "paid_responses_with_token_cost": 20,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.35",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": 136.404,
+      "production_frozen_before_and_after_verified": true,
+      "all_ten_temporary_assets_absent_verified": true,
+      "expansion_requires_new_approval": true
+    },
+    {
+      "id": "production-25-paid-samples-approved",
+      "status": "production_25_paid_samples_approved",
+      "observed_at": "2026-11-28T07:55:01.746195Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Twenty-five synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved twenty-five production synthetic words and up to fifty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "acorn",
+          "anchor",
+          "backpack",
+          "banana",
+          "basket",
+          "bell",
+          "binoculars",
+          "broom",
+          "cactus",
+          "candle",
+          "carrot",
+          "chessboard",
+          "compass",
+          "dragonfly",
+          "drum",
+          "flashlight",
+          "flamingo",
+          "guitar",
+          "hourglass",
+          "jellyfish",
+          "mushroom",
+          "octopus",
+          "penguin",
+          "scissors",
+          "telescope"
+        ],
+        "maximum_paid_calls": 50,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.85",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "total_calls_started": {
+        "image": 0,
+        "vision": 0,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": null,
+        "paid_responses_with_token_cost": 0,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.85",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": null,
+      "production_frozen_before_and_after_verified": false,
+      "all_25_temporary_assets_absent_verified": false,
+      "expansion_requires_new_approval": true,
+      "sample_totals": {
+        "planned": 25,
+        "passed": 0,
+        "processed": 0
+      },
+      "per_word_results": "https://skillworks.dev/picture-dictionary/engineering/provider-pilot.json"
+    },
+    {
+      "id": "production-25-paid-samples-running",
+      "status": "production_25_paid_samples_in_progress",
+      "observed_at": "2026-11-28T07:58:26.214930Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Twenty-five synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved twenty-five production synthetic words and up to fifty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "acorn",
+          "anchor",
+          "backpack",
+          "banana",
+          "basket",
+          "bell",
+          "binoculars",
+          "broom",
+          "cactus",
+          "candle",
+          "carrot",
+          "chessboard",
+          "compass",
+          "dragonfly",
+          "drum",
+          "flashlight",
+          "flamingo",
+          "guitar",
+          "hourglass",
+          "jellyfish",
+          "mushroom",
+          "octopus",
+          "penguin",
+          "scissors",
+          "telescope"
+        ],
+        "maximum_paid_calls": 50,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.85",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "total_calls_started": {
+        "image": 14,
+        "vision": 14,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": "0.384632825",
+        "paid_responses_with_token_cost": 28,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.85",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": null,
+      "provider_latency_summary_seconds": {
+        "image": {
+          "responses": 14,
+          "min": 3.947,
+          "median": 4.983,
+          "max": 6.018
+        },
+        "vision": {
+          "responses": 14,
+          "min": 1.662,
+          "median": 2.1195,
+          "max": 3.556
+        }
+      },
+      "production_frozen_before_and_after_verified": false,
+      "all_25_temporary_assets_absent_verified": false,
+      "expansion_requires_new_approval": true,
+      "sample_totals": {
+        "planned": 25,
+        "passed": 13,
+        "processed": 13
+      },
+      "per_word_results": "https://skillworks.dev/picture-dictionary/engineering/provider-pilot.json"
+    },
+    {
+      "id": "production-25-paid-samples-final",
+      "status": "production_25_paid_samples_passed_frozen",
+      "observed_at": "2026-11-28T08:01:02.510985Z",
+      "candidate_commit": "24c119f8cbad0068fb155c2d51015520a0818f16",
+      "data_scope": "Twenty-five synthetic fixture descriptions processed through the one-shot provider flow with production credentials. No production dictionary rows created and no user data provided to models.",
+      "delivery_scope": "No production worker run, queue enqueue, scheduler dispatch, ordinary user opening, or historical replay.",
+      "scope_expansion_approved_for_this_run_only": {
+        "scope": "Owner approved twenty-five production synthetic words and up to fifty paid requests with one image and one vision maximum per fixture.",
+        "synthetic_fixtures": [
+          "acorn",
+          "anchor",
+          "backpack",
+          "banana",
+          "basket",
+          "bell",
+          "binoculars",
+          "broom",
+          "cactus",
+          "candle",
+          "carrot",
+          "chessboard",
+          "compass",
+          "dragonfly",
+          "drum",
+          "flashlight",
+          "flamingo",
+          "guitar",
+          "hourglass",
+          "jellyfish",
+          "mushroom",
+          "octopus",
+          "penguin",
+          "scissors",
+          "telescope"
+        ],
+        "maximum_paid_calls": 50,
+        "maximum_per_fixture": {
+          "image": 1,
+          "vision": 1
+        },
+        "openai_budget_estimate_usd": "0.85",
+        "automatic_retry_allowed": false,
+        "ordinary_user_generation_frozen": true,
+        "queue_and_scheduler_remain_paused": true,
+        "historical_jobs_replayed": false,
+        "expansion_requires_further_approval": true
+      },
+      "total_calls_started": {
+        "image": 25,
+        "vision": 25,
+        "standalone_text": 0
+      },
+      "cost": {
+        "openai_estimated_usd_for_metered_responses": "0.687098625",
+        "paid_responses_with_token_cost": 50,
+        "all_started_paid_calls_had_priced_usage": true,
+        "basis": "Actual response token counters and published OpenAI Standard rates. Invoice, contract adjustments, and Cloudinary charges not reconciled.",
+        "approved_budget_estimate_usd": "0.85",
+        "actual_invoice_usd": null,
+        "cloudinary_invoice_usd": null
+      },
+      "total_elapsed_seconds": 311.657,
+      "provider_latency_summary_seconds": {
+        "image": {
+          "responses": 25,
+          "min": 3.947,
+          "median": 4.941,
+          "max": 6.955
+        },
+        "vision": {
+          "responses": 25,
+          "min": 1.662,
+          "median": 2.112,
+          "max": 3.556
+        }
+      },
+      "production_frozen_before_and_after_verified": true,
+      "all_25_temporary_assets_absent_verified": true,
+      "expansion_requires_new_approval": true,
+      "sample_totals": {
+        "planned": 25,
+        "passed": 25,
+        "processed": 25
+      },
+      "per_word_results": "https://skillworks.dev/picture-dictionary/engineering/provider-pilot.json"
+    },
+    {
+      "id": "production-scheduler-canary-review",
+      "status": "awaiting_separate_production_execution_approval",
+      "observed_at": "2026-11-28T08:21:04.906821Z",
+      "production_snapshot": {
+        "frozen_api_traffic_percent": 100,
+        "durable_queue_paused_and_empty": true,
+        "scheduler_paused_no_attempt": true,
+        "worker_provider_execution_disabled": true,
+        "shared_admission_frozen": true,
+        "active_paid_job_leases_or_reservations_observed": false
+      },
+      "isolated_evidence": {
+        "local_provider_free_regression_passed": 17,
+        "local_skipped": 1,
+        "prior_private_cloud_fixture_duplicate_invocations": 1,
+        "previous_fixture_provider_rows": 0,
+        "actual_production_scheduler_canary_executed": false
+      },
+      "limits": {
+        "logical_test_job_count": 1,
+        "ordinary_generation_allowed": false,
+        "historical_replay_allowed": false,
+        "paid_ai_calls_allowed": 0,
+        "manual_cloud_task_deliveries_maximum": 2
+      },
+      "stage_2_pending": "A separate account-scoped gate is required before a controlled iPhone account can run new-word search. The current shared freeze also blocks the normal lookup route before cache resolution.",
+      "stage_3_pending": "Consider gradual opening only after both preceding checks pass and the operator approves the next scope."
+    },
+    {
+      "id": "production-scheduler-queue-provider-free-canary",
+      "status": "approved_fixture_preparation_in_progress",
+      "stage": "approved",
+      "observed_at": "2026-11-28T08:36:20.993794Z",
+      "approval_scope": {
+        "scheduler_manual_triggers_max": 1,
+        "logical_test_tasks_max": 1,
+        "named_deliveries_max": 2,
+        "paid_model_calls_max": 0
+      },
+      "evidence": {
+        "manual_scheduler_trigger_requests": 0,
+        "named_task_delivery_requests": 0,
+        "named_task_created": false,
+        "fixture_executions": null,
+        "duplicate_suppressions": null,
+        "terminal_task_status": null,
+        "fixture_provider_ledger_rows": null,
+        "actual_ai_cost_usd": 0,
+        "original_scheduler_target_restored": null,
+        "scheduler_paused": null,
+        "queue_paused_empty": null,
+        "shared_admission_frozen_verified": null,
+        "historical_replay_performed": false,
+        "monitoring_verified": null,
+        "temporary_resources_cleaned": null,
+        "isolated_database_role_verified": true,
+        "production_scheduler_mutated": false
+      },
+      "cost_scope": "The AI cost counts model calls for this exercise. Cloud infrastructure charges were not attributed.",
+      "failures": [
+        "First fixture setup stopped before mutation when the staging database URL used a different driver syntax from the URL parser. Setup resumed after using the application database URL parser."
+      ],
+      "unverified": [
+        "The real scheduler trigger, named deliveries, monitoring, and restoration evidence are pending."
+      ],
+      "next_gate": "Await explicit Stage 2 approval before any account-scoped normal iPhone search that can generate an image."
+    },
+    {
+      "id": "production-scheduler-queue-provider-free-canary",
+      "status": "blocked_or_partial",
+      "stage": "final",
+      "observed_at": "2026-11-28T08:41:09.636503Z",
+      "approval_scope": {
+        "scheduler_manual_triggers_max": 1,
+        "logical_test_tasks_max": 1,
+        "named_deliveries_max": 2,
+        "paid_model_calls_max": 0
+      },
+      "evidence": {
+        "manual_scheduler_trigger_requests": 1,
+        "named_task_delivery_requests": 0,
+        "named_task_created": false,
+        "fixture_executions": 0,
+        "duplicate_suppressions": 0,
+        "production_scheduler_http_status": 403,
+        "isolated_fixture_state_before_cleanup": "queued",
+        "scheduler_attempt_logged": true,
+        "terminal_task_status": null,
+        "fixture_provider_ledger_rows": 0,
+        "new_production_provider_rows": 0,
+        "actual_ai_cost_usd": 0,
+        "original_scheduler_target_restored": true,
+        "scheduler_paused": true,
+        "queue_paused_empty": true,
+        "shared_admission_frozen_verified": true,
+        "historical_replay_performed": false,
+        "monitoring_verified": false,
+        "temporary_resources_cleaned": true
+      },
+      "cost_scope": "The AI cost counts model calls for this exercise. Cloud infrastructure charges were not attributed.",
+      "failures": [
+        "First fixture setup stopped before mutation when the staging database URL used a different driver syntax from the URL parser. Setup resumed after using the application database URL parser.",
+        "An initial Secret Manager grant was rejected while the new fixture service account propagated. The scoped grants and fixture deployment were later verified.",
+        "The first setup attempt used the wrong REST separator for the Scheduler resume action. The job never resumed or triggered in that attempt and its target was restored. The action path was corrected before the one authorized trigger.",
+        "The single real Scheduler attempt received HTTP 403 PERMISSION_DENIED at the private Cloud Run IAM boundary. The Scheduler was paused and the original target and schedule restored. The queue remained paused and empty, with no task to deliver.",
+        "The deleted temporary service account returned an ambiguous denial on direct lookup. Cleanup verification switched to the project account inventory."
+      ],
+      "unverified": [
+        "The caller had the direct invoker grant when inspected afterward. The request-time effective IAM decision and cause of the observed rejection remain unverified. The operator lacked caller impersonation and access to the effective IAM troubleshooter.",
+        "Production named task delivery, a second arrival, duplicate suppression and a completed task state remain unverified. No additional Scheduler trigger or task delivery was issued."
+      ],
+      "next_gate": "Diagnose authenticated access in an isolated test before requesting a newly authorized Stage 1 rerun. Stage 2 remains pending."
+    },
+    {
+      "id": "production-scheduler-identity-read-only-access",
+      "status": "in_progress",
+      "updated_at": "2026-11-28T08:53:54.130210Z",
+      "verification": {
+        "same_production_scheduler_service_account": null,
+        "subject_and_audience_verified_by_read_only_endpoint": null,
+        "authenticated_http_status": null,
+        "anonymous_http_status": null,
+        "incorrect_audience_http_status": null,
+        "valid_identity_initial_iam_rejections": null,
+        "production_scheduler_triggered": false,
+        "production_scheduler_paused_and_queue_paused_empty": null,
+        "ordinary_generation_frozen": null,
+        "historical_backlog_replayed": false,
+        "new_production_provider_calls": null,
+        "temporary_probe_resources_removed": null
+      },
+      "scope": "A private, GET-only authorization fixture with no database, task or model routes was accessed using the production scheduler service account. The actual production Scheduler job was kept paused.",
+      "failures": [],
+      "unknowns": [
+        "The exact cause of the original 403 was not established.",
+        "The original Scheduler job-to-worker dispatch and delivery still require a separately approved rerun."
+      ],
+      "next_gate": "Complete the exact-principal read-only verification before asking for a production rerun. Keep Stage 2 on hold."
+    },
+    {
+      "id": "production-scheduler-identity-read-only-access",
+      "status": "passed",
+      "updated_at": "2026-11-28T08:55:37.642006Z",
+      "verification": {
+        "same_production_scheduler_service_account": true,
+        "subject_and_audience_verified_by_read_only_endpoint": true,
+        "authenticated_http_status": 200,
+        "anonymous_http_status": 403,
+        "incorrect_audience_http_status": 401,
+        "valid_identity_initial_iam_rejections": 2,
+        "production_scheduler_triggered": false,
+        "production_scheduler_paused_and_queue_paused_empty": true,
+        "ordinary_generation_frozen": true,
+        "historical_backlog_replayed": false,
+        "new_production_provider_calls": 0,
+        "temporary_probe_resources_removed": true
+      },
+      "scope": "A private, GET-only authorization fixture with no database, task or model routes was accessed using the production scheduler service account. The actual production Scheduler job was kept paused.",
+      "failures": [
+        "The isolated endpoint initially rejected the correctly scoped identity token, then accepted the same token without an IAM configuration change. This is consistent with IAM propagation delay."
+      ],
+      "unknowns": [
+        "The exact cause of the original 403 was not established.",
+        "The original Scheduler job-to-worker dispatch and delivery still require a separately approved rerun."
+      ],
+      "next_gate": "Request separate approval for one production Stage 1 rerun. Repeat authenticated readiness checks on the actual substitute before trigger. Keep Stage 2 on hold."
+    },
+    {
+      "id": "production-scheduler-provider-free-rerun",
+      "status": "approved_preparation_in_progress",
+      "updated_at": "2026-11-28T09:01:05.835334Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_read_only_status": null,
+        "original_scheduler_principal_and_actual_worker_revision_verified": null,
+        "production_scheduler_trigger_requests": 0,
+        "named_task_created": false,
+        "manual_named_delivery_requests": 0,
+        "worker_http_deliveries_observed": null,
+        "fixture_execution_count": null,
+        "duplicate_suppression_count": null,
+        "terminal_state": null,
+        "carrier_monitoring_verified": null,
+        "original_scheduler_target_restored": null,
+        "scheduler_paused": null,
+        "queue_paused_empty": null,
+        "ordinary_generation_frozen": null,
+        "historical_backlog_replayed": false,
+        "production_model_calls": null,
+        "fixture_provider_ledger_rows": null,
+        "ai_fee_usd": null,
+        "temporary_samples_and_permissions_cleaned": null
+      },
+      "next_gate": "Finish the one owner-approved provider-free production queue rerun; Stage 2 remains held.",
+      "failures": [],
+      "unverified": [
+        "Pending production delivery and restoration results."
+      ]
+    },
+    {
+      "id": "production-scheduler-provider-free-rerun",
+      "status": "actual_substitute_identity_verified",
+      "updated_at": "2026-11-28T09:03:42.857592Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_read_only_status": 200,
+        "original_scheduler_principal_and_actual_worker_revision_verified": true,
+        "production_scheduler_trigger_requests": 0,
+        "named_task_created": false,
+        "manual_named_delivery_requests": 0,
+        "worker_http_deliveries_observed": null,
+        "fixture_execution_count": null,
+        "duplicate_suppression_count": null,
+        "terminal_state": null,
+        "production_delivery_monitoring_verified": null,
+        "original_scheduler_target_restored": null,
+        "scheduler_paused": null,
+        "queue_paused_empty": null,
+        "ordinary_generation_frozen": null,
+        "historical_backlog_replayed": false,
+        "production_model_calls": null,
+        "fixture_provider_ledger_rows": null,
+        "ai_fee_usd": null,
+        "temporary_samples_and_permissions_cleaned": null
+      },
+      "next_gate": "Finish the one owner-approved provider-free production queue rerun; Stage 2 remains held.",
+      "failures": [
+        "Cloud Run initially rejected attachment of the newly created isolated runtime identity. The attempt stopped before any Scheduler target change or trigger. Deployment was retried after identity setup.",
+        "The same production identity initially received a permission rejection on the real substitute. The read-only probe continued without a permission change and recorded the final result. No production trigger was consumed during the probe."
+      ],
+      "unverified": [
+        "Pending production delivery and restoration results."
+      ]
+    },
+    {
+      "id": "production-scheduler-provider-free-rerun",
+      "status": "blocked_or_partial",
+      "updated_at": "2026-11-28T09:06:10.433067Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_read_only_status": 200,
+        "original_scheduler_principal_and_actual_worker_revision_verified": true,
+        "production_scheduler_trigger_requests": 1,
+        "named_task_created": false,
+        "manual_named_delivery_requests": 0,
+        "worker_http_deliveries_observed": 0,
+        "scheduler_dispatch_response_status": 403,
+        "dispatch_http_rejection_recorded_by_substitute_application": true,
+        "fixture_execution_count": 0,
+        "duplicate_suppression_count": 0,
+        "terminal_state": null,
+        "production_delivery_monitoring_verified": false,
+        "original_scheduler_target_restored": true,
+        "scheduler_paused": true,
+        "queue_paused_empty": true,
+        "ordinary_generation_frozen": true,
+        "historical_backlog_replayed": false,
+        "production_model_calls": 0,
+        "fixture_provider_ledger_rows": 0,
+        "ai_fee_usd": 0,
+        "temporary_samples_and_permissions_cleaned": true
+      },
+      "next_gate": "Distinguish the dispatch rejection checks in an isolated provider-free fixture before proposing a separately approved production retry. Keep Stage 2 on hold.",
+      "failures": [
+        "Cloud Run initially rejected attachment of the newly created isolated runtime identity. The attempt stopped before any Scheduler target change or trigger. Deployment was retried after identity setup.",
+        "The one approved production Scheduler request reached the actual substitute application and the application returned 403 on its dispatch route. Unlike the prior production try, Cloud Run request logs showed no ingress IAM rejection and the application access log recorded the 403. The fixture recorded no accepted Scheduler request and Cloud Tasks remained empty.",
+        "The same production identity initially received a permission rejection on the real substitute. The read-only probe continued without a permission change and recorded the final result. No production trigger was consumed during the probe."
+      ],
+      "unverified": [
+        "The exact application check that rejected the production request remains unverified. The substitute did not record discrimination between OIDC claim rejection and the additional Scheduler job-name header check. The read-only probe exercised the same account and OIDC verifier using a native Cloud Run workload token, independently of Scheduler request metadata.",
+        "No production task was created or delivered. The duplicate and terminal state checks are not verified in the production queue.",
+        "Before requesting another production trigger, instrument a provider-free isolated dispatch verification path to separately record authenticated-identity success and whether the expected Scheduler request metadata matches. Record outcomes without recording tokens, user data or raw headers. Keep the real queue and production Scheduler untouched for that diagnosis."
+      ]
+    },
+    {
+      "id": "isolated-scheduler-dispatch-diagnosis",
+      "status": "isolated_diagnosis_in_progress",
+      "updated_at": "2026-11-28T09:12:19.148688Z",
+      "diagnostic": {
+        "legacy_scheduler_http_status": null,
+        "token_signature_and_audience_verified": null,
+        "expected_service_account_email_and_subject": null,
+        "email_verified_representation": null,
+        "legacy_identity_check_passed": null,
+        "configured_scheduler_job_header_matched": null,
+        "documented_header_shape": null,
+        "isolated_root_cause": null
+      },
+      "fix": null,
+      "evidence": {
+        "fixed_scheduler_http_status": null,
+        "same_isolated_named_task_deliveries": null,
+        "fixture_execution_count": null,
+        "duplicate_suppressions": null,
+        "terminal_state": null,
+        "model_calls": null,
+        "ai_fee_usd": null,
+        "isolated_queue_paused_empty": null,
+        "temporary_isolated_resources_removed": null,
+        "production_scheduler_and_queue_paused": null,
+        "production_dispatch_or_delivery_attempted": false,
+        "historical_backlog_replayed": false,
+        "production_admission_frozen": null
+      },
+      "failures": [],
+      "unverified": [
+        "Isolated proof is pending."
+      ],
+      "next_action": "Complete the isolated diagnosis and same-task duplicate-delivery proof. Stage 2 remains held."
+    },
+    {
+      "id": "isolated-scheduler-dispatch-diagnosis",
+      "status": "isolated_rejection_classified",
+      "updated_at": "2026-11-28T09:14:52.169642Z",
+      "diagnostic": {
+        "legacy_scheduler_http_status": 403,
+        "token_signature_and_audience_verified": true,
+        "expected_service_account_email_and_subject": true,
+        "email_verified_representation": "boolean_true",
+        "legacy_identity_check_passed": true,
+        "configured_scheduler_job_header_matched": false,
+        "documented_header_shape": "expected_short",
+        "isolated_root_cause": "The isolated Scheduler used the exact short job name in its request header. The original substitute accepted only the project-ID and project-number full resource forms. Signed token, audience, expected email and subject, and the legacy boolean email verification check all passed."
+      },
+      "fix": "The substitute now recognizes the exact configured short job name as well as both configured full resource names. OIDC verification still runs before any dispatch, and all other job names are rejected.",
+      "evidence": {
+        "fixed_scheduler_http_status": null,
+        "same_isolated_named_task_deliveries": null,
+        "fixture_execution_count": null,
+        "duplicate_suppressions": null,
+        "terminal_state": null,
+        "model_calls": null,
+        "ai_fee_usd": null,
+        "isolated_queue_paused_empty": null,
+        "temporary_isolated_resources_removed": null,
+        "production_scheduler_and_queue_paused": null,
+        "production_dispatch_or_delivery_attempted": false,
+        "historical_backlog_replayed": false,
+        "production_admission_frozen": null
+      },
+      "failures": [
+        "The original fixture reproduced an application HTTP 403 after correctly authenticating the isolated Scheduler. The job-name check alone failed."
+      ],
+      "unverified": [
+        "The production rerun is held. Historical production logs did not capture the header shape; the isolated test reproduces the failure with the same original matcher and a real Cloud Scheduler. No production action is implied."
+      ],
+      "next_action": "Complete the isolated diagnosis and same-task duplicate-delivery proof. Stage 2 remains held."
+    },
+    {
+      "id": "isolated-scheduler-dispatch-diagnosis",
+      "status": "passed",
+      "updated_at": "2026-11-28T09:17:22.332787Z",
+      "diagnostic": {
+        "legacy_scheduler_http_status": 403,
+        "token_signature_and_audience_verified": true,
+        "expected_service_account_email_and_subject": true,
+        "email_verified_representation": "boolean_true",
+        "legacy_identity_check_passed": true,
+        "configured_scheduler_job_header_matched": false,
+        "observed_header_shape": "expected_short",
+        "isolated_root_cause": "The isolated Scheduler used the exact short job name in its request header. The original substitute accepted only the project-ID and project-number full resource forms. Signed token, audience, expected email and subject, and the legacy boolean email verification check all passed."
+      },
+      "fix": "The substitute now recognizes the exact configured short job name as well as both configured full resource names. OIDC verification still runs before any dispatch, and all other job names are rejected.",
+      "evidence": {
+        "fixed_scheduler_http_status": 200,
+        "same_isolated_named_task_deliveries": 2,
+        "fixture_execution_count": 1,
+        "duplicate_suppressions": 1,
+        "terminal_state": "succeeded",
+        "model_calls": 0,
+        "ai_fee_usd": 0,
+        "isolated_queue_paused_empty": true,
+        "temporary_isolated_resources_removed": true,
+        "production_scheduler_and_queue_paused": true,
+        "production_dispatch_or_delivery_attempted": false,
+        "historical_backlog_replayed": false,
+        "production_admission_frozen": true
+      },
+      "failures": [
+        "The original fixture reproduced an application HTTP 403 after correctly authenticating the isolated Scheduler. The job-name check alone failed."
+      ],
+      "unverified": [
+        "The production rerun is held. Historical production logs did not capture the header shape; the isolated test reproduces the failure with the same original matcher and a real Cloud Scheduler. No production action is implied."
+      ],
+      "next_action": "Await separate owner approval for one provider-free production rerun using the verified dispatch fixture. Stage 2 remains held."
+    },
+    {
+      "id": "production-scheduler-fixed-provider-free-rerun",
+      "status": "approved_preparation_in_progress",
+      "updated_at": "2026-11-28T09:19:32.075998Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_scheduler_job_name_form": null,
+        "authenticated_read_only_status": null,
+        "original_scheduler_principal_and_actual_worker_revision_verified": null,
+        "production_scheduler_trigger_requests": 0,
+        "named_task_created": false,
+        "manual_named_delivery_requests": 0,
+        "worker_http_deliveries_observed": null,
+        "scheduler_dispatch_response_status": null,
+        "dispatch_http_rejection_recorded_by_substitute_application": null,
+        "fixture_execution_count": null,
+        "duplicate_suppression_count": null,
+        "terminal_state": null,
+        "production_delivery_monitoring_verified": null,
+        "original_scheduler_target_restored": null,
+        "scheduler_paused": null,
+        "queue_paused_empty": null,
+        "ordinary_generation_frozen": null,
+        "historical_backlog_replayed": false,
+        "production_model_calls": null,
+        "fixture_provider_ledger_rows": null,
+        "ai_fee_usd": null,
+        "temporary_samples_and_permissions_cleaned": null
+      },
+      "next_gate": "Finish the one owner-approved provider-free production queue rerun; Stage 2 remains held.",
+      "failures": [],
+      "unverified": [
+        "Pending production delivery and restoration results."
+      ]
+    },
+    {
+      "id": "production-scheduler-fixed-provider-free-rerun",
+      "status": "actual_substitute_identity_verified",
+      "updated_at": "2026-11-28T09:22:35.305169Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_scheduler_job_name_form": null,
+        "authenticated_read_only_status": 200,
+        "original_scheduler_principal_and_actual_worker_revision_verified": true,
+        "production_scheduler_trigger_requests": 0,
+        "named_task_created": false,
+        "manual_named_delivery_requests": 0,
+        "worker_http_deliveries_observed": null,
+        "scheduler_dispatch_response_status": null,
+        "dispatch_http_rejection_recorded_by_substitute_application": null,
+        "fixture_execution_count": null,
+        "duplicate_suppression_count": null,
+        "terminal_state": null,
+        "production_delivery_monitoring_verified": null,
+        "original_scheduler_target_restored": null,
+        "scheduler_paused": null,
+        "queue_paused_empty": null,
+        "ordinary_generation_frozen": null,
+        "historical_backlog_replayed": false,
+        "production_model_calls": null,
+        "fixture_provider_ledger_rows": null,
+        "ai_fee_usd": null,
+        "temporary_samples_and_permissions_cleaned": null
+      },
+      "next_gate": "Finish the one owner-approved provider-free production queue rerun; Stage 2 remains held.",
+      "failures": [
+        "The same production identity initially received a permission rejection on the real substitute. The read-only probe continued without a permission change and recorded the final result. No production trigger was consumed during the probe."
+      ],
+      "unverified": [
+        "Pending production delivery and restoration results."
+      ]
+    },
+    {
+      "id": "production-scheduler-fixed-provider-free-rerun",
+      "status": "passed",
+      "updated_at": "2026-11-28T09:24:40.675278Z",
+      "limits": {
+        "fixed_synthetic_task_max": 1,
+        "production_scheduler_manual_triggers_max": 1,
+        "same_named_task_deliveries_max": 2,
+        "paid_ai_calls_max": 0
+      },
+      "evidence": {
+        "authenticated_scheduler_job_name_form": "expected_short",
+        "authenticated_read_only_status": 200,
+        "original_scheduler_principal_and_actual_worker_revision_verified": true,
+        "production_scheduler_trigger_requests": 1,
+        "named_task_created": true,
+        "manual_named_delivery_requests": 2,
+        "worker_http_deliveries_observed": 2,
+        "scheduler_dispatch_response_status": 200,
+        "dispatch_http_rejection_recorded_by_substitute_application": false,
+        "fixture_execution_count": 1,
+        "duplicate_suppression_count": 1,
+        "terminal_state": "succeeded",
+        "production_delivery_monitoring_verified": true,
+        "original_scheduler_target_restored": true,
+        "scheduler_paused": true,
+        "queue_paused_empty": true,
+        "ordinary_generation_frozen": true,
+        "historical_backlog_replayed": false,
+        "production_model_calls": 0,
+        "fixture_provider_ledger_rows": 0,
+        "ai_fee_usd": 0,
+        "temporary_samples_and_permissions_cleaned": true,
+        "task_delivery_http_statuses": [
+          200,
+          503
+        ]
+      },
+      "next_gate": "Await explicit Stage 2 approval before enabling any account-scoped iPhone production generation. Stage 1 was verified using the unchanged production queue in a paused state.",
+      "failures": [
+        "The same production identity initially received a permission rejection on the real substitute. The read-only probe continued without a permission change and recorded the final result. No production trigger was consumed during the probe."
+      ],
+      "unverified": []
+    },
+    {
+      "id": "production-stage2-controlled-iphone",
+      "status": "approved_preflight_in_progress",
+      "updated_at": "2026-11-28T18:50:46.375378Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": null,
+        "rehearsal_paid_calls": null
+      },
+      "next_action": "Verify exact-device admission, one quota debit and one durable job without provider calls before arming the physical iPhone check.",
+      "failures": [],
+      "unverified": [
+        "The physical-device production image, real provider usage and cleanup await verification."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone",
+      "status": "isolated_controls_verified_production_blocked",
+      "updated_at": "2026-11-28T18:56:05.502011Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "production_progressive_lookup_enabled": true,
+        "production_equivalent_normal_lookup_created_one_job_with_zero_new_image_debits": true,
+        "production_equivalent_frozen_cache_search_http": 503,
+        "daily_free_word_entitlement_verified": false,
+        "production_allowlist_armed": false,
+        "production_paid_trial_started": false,
+        "actual_model_calls": 0,
+        "actual_ai_fee_usd": 0,
+        "production_queue_and_scheduler_still_paused": true,
+        "historical_backlog_replayed": false
+      },
+      "next_action": "Resolve new-word entitlement accounting on the active progressive lookup path and permit cache-only lookups during a generation freeze. Rehearse both against the production-equivalent progressive path before any paid production attempt.",
+      "failures": [
+        "The provider-free rehearsal first rejected a copied cached row because its isolated record lacked the schema-required image_prompt field. The test snapshot was corrected and the rehearsal passed.",
+        "With the frozen production source and progressive iPhone capability enabled in isolated PostgreSQL, two searches created one durable image job but recorded zero new-image counter debits.",
+        "The current production contract specifies five free new words per day. The active revision exposes hourly rate counters; the read-only catalog and source review did not locate a corresponding daily entitlement counter or subscription integration.",
+        "In the production-equivalent frozen API, an authenticated cached-word search returned HTTP 503 before cache resolution.",
+        "The isolated iPhone build initially used an incompatible manual signing profile; automatic development signing succeeded. The first launch encountered a locked iPhone; the retry launched after the owner unlocked it."
+      ],
+      "unverified": [
+        "The approved paid production search was not started because the active route could not satisfy quota and frozen-cache acceptance.",
+        "The real image and vision call durations and costs remain unverified for this device flow.",
+        "The prepared local fixture added account scoping and exercised the existing hourly counter with progressive mode disabled. Its one debit is not evidence for the deployed daily allowance or active progressive path."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone",
+      "status": "blocked_before_production_paid_trial",
+      "updated_at": "2026-11-28T18:57:54.786961Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "production_progressive_lookup_enabled": true,
+        "production_equivalent_normal_lookup_created_one_job_with_zero_new_image_debits": true,
+        "production_equivalent_frozen_cache_search_http": 503,
+        "daily_free_word_entitlement_verified": false,
+        "production_allowlist_armed": false,
+        "production_paid_trial_started": false,
+        "actual_model_calls": 0,
+        "actual_ai_fee_usd": 0,
+        "production_queue_and_scheduler_still_paused": true,
+        "historical_backlog_replayed": false,
+        "provider_free_physical_iphone_normal_search": true,
+        "iphone_cached_word_displayed": true,
+        "iphone_repeated_search_same_mock_job_and_one_local_debit": true,
+        "iphone_original_word_card_automatically_displayed_mock_image": true,
+        "offlist_control_blocked_new_words_in_rehearsal": true,
+        "local_test_admission_revoked": true,
+        "local_sample_and_temporary_phone_build_removed": true,
+        "production_generation_still_frozen": true
+      },
+      "next_action": "Resolve new-word entitlement accounting on the active progressive lookup path and permit cache-only lookups during a generation freeze. Rehearse both against the production-equivalent progressive path before any paid production attempt.",
+      "failures": [
+        "The provider-free rehearsal first rejected a copied cached row because its isolated record lacked the schema-required image_prompt field. The test snapshot was corrected and the rehearsal passed.",
+        "With the frozen production source and progressive iPhone capability enabled in isolated PostgreSQL, two searches created one durable image job but recorded zero new-image counter debits.",
+        "The current production contract specifies five free new words per day. The active revision exposes hourly rate counters; the read-only catalog and source review did not locate a corresponding daily entitlement counter or subscription integration.",
+        "In the production-equivalent frozen API, an authenticated cached-word search returned HTTP 503 before cache resolution.",
+        "The isolated iPhone build initially used an incompatible manual signing profile; automatic development signing succeeded. The first launch encountered a locked iPhone; the retry launched after the owner unlocked it."
+      ],
+      "unverified": [
+        "The approved paid production search was not started because the active route could not satisfy quota and frozen-cache acceptance.",
+        "The real image and vision call durations and costs remain unverified for this device flow.",
+        "The prepared local fixture added account scoping and exercised the existing hourly counter with progressive mode disabled. Its one debit is not evidence for the deployed daily allowance or active progressive path."
+      ]
+    },
+    {
+      "id": "stage2-daily-new-word-allowance-and-frozen-cache",
+      "status": "isolated_implementation_in_progress",
+      "updated_at": "2026-11-28T19:01:16.229977Z",
+      "scope": {
+        "daily_free_new_word_limit": 5,
+        "window": "Configured application calendar day",
+        "allowance_key": "Authenticated account, shared across its devices",
+        "paid_model_calls_authorized": 0,
+        "production_release_authorized": false
+      },
+      "verified": {},
+      "failures": [],
+      "unverified": [
+        "Candidate isolation and regression tests are pending."
+      ],
+      "next_action": "Complete provider-free isolation proof before requesting a production rerun."
+    },
+    {
+      "id": "stage2-daily-new-word-allowance-and-frozen-cache",
+      "status": "isolated_verified_pending_production_approval",
+      "updated_at": "2026-11-28T19:08:04.939825Z",
+      "scope": {
+        "daily_free_new_word_limit": 5,
+        "window": "Configured application calendar day",
+        "allowance_key": "Authenticated account, shared across its devices",
+        "paid_model_calls_authorized": 0,
+        "production_release_authorized": false
+      },
+      "verified": {
+        "two_devices_shared_one_account_daily_cap": true,
+        "sixth_new_word_rejected_before_provider": true,
+        "same_normalized_word_concurrent_requests": 6,
+        "same_word_total_debits": 1,
+        "same_word_durable_image_jobs": 1,
+        "configured_timezone_midnight_resets_allowance": true,
+        "failed_lookup_atomic_rollback": true,
+        "legacy_capability_header_cannot_bypass_daily_allowance": true,
+        "unauthenticated_cache_request_rejected": true,
+        "approved_frozen_cached_words_returned": true,
+        "frozen_cache_lookup_rate_and_activity_writes": 0,
+        "frozen_cache_lookup_jobs_and_provider_calls": 0,
+        "frozen_uncached_and_unapproved_searches_rejected": true,
+        "isolated_postgresql_tests_and_regressions": 135,
+        "isolated_regression_subtests": 44,
+        "candidate_image_import_smoke_passed": true,
+        "isolated_and_production_paid_model_calls": 0,
+        "ai_fee_usd": 0,
+        "production_freeze_verified": true,
+        "production_scheduler_and_queue_paused": true,
+        "production_queue_empty": true,
+        "historical_backlog_replayed": false
+      },
+      "failures": [
+        "The default regression invocation skipped the PostgreSQL concurrency test where its dedicated database was absent. The final disposable PostgreSQL run exercised it and completed with no skipped tests."
+      ],
+      "unverified": [
+        "The candidate was built and verified only in isolation. Production routing, live controlled iPhone lookup and paid provider timing/cost require a separately approved rerun.",
+        "No authenticated paid subscription entitlement is present on the reviewed API. Verified allowance scope is the current authenticated free-account route."
+      ],
+      "next_action": "Await an owner decision on the original single-account, single-new-word production rerun."
+    },
+    {
+      "id": "production-stage2-controlled-iphone-fixed-retest",
+      "status": "approved_fixed_production_preflight_in_progress",
+      "updated_at": "2026-11-28T19:34:28.740503Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0
+      },
+      "next_action": "Verify the actual fixed artifact, exact-device admission, and private worker before the one approved physical iPhone test.",
+      "failures": [],
+      "unverified": [
+        "The physical-device production image, real provider usage and cleanup await verification."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone-fixed-retest",
+      "status": "fixed_production_scope_ready_for_one_test",
+      "updated_at": "2026-11-28T19:38:49.196035Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "isolated_rehearsal_with_fixed_progressive_route_passed": true,
+        "private_worker_original_production_delivery_identity_verified": true,
+        "off_list_account_denied_new_generation": true,
+        "off_list_cached_word_available_with_generation_frozen": true,
+        "approved_test_iphone_build_launched": true,
+        "ordinary_production_still_frozen": true,
+        "production_queue_and_scheduler_paused": true,
+        "paid_model_calls": 0
+      },
+      "next_action": "Verify the actual fixed artifact, exact-device admission, and private worker before the one approved physical iPhone test.",
+      "failures": [
+        "The first temporary IAM provisioning attempt returned an error during concurrent project IAM changes. A scoped retry provisioned both services before any paid delivery.",
+        "The first launch was blocked because the physical iPhone was locked. The signed acceptance build launched after the owner unlocked it."
+      ],
+      "unverified": [
+        "Physical normal-search observations and the single paid delivery have not yet completed."
+      ]
+    },
+    {
+      "id": "production-stage2-controlled-iphone-fixed-retest",
+      "status": "passed_controlled_production_retest",
+      "updated_at": "2026-11-28T19:44:20.064550Z",
+      "limits": {
+        "approved_iphone_devices_max": 1,
+        "new_uncached_word_count": 1,
+        "paid_image_calls_max": 1,
+        "paid_vision_calls_max": 1,
+        "paid_text_calls_max": 0,
+        "automatic_retries_allowed": false
+      },
+      "verified": {
+        "production_frozen_on_read_only_preflight": true,
+        "approved_uncached_candidate_absent_in_live_cache": true,
+        "approved_live_cache_entry_available": true,
+        "isolated_mock_rehearsal": true,
+        "rehearsal_paid_calls": 0,
+        "physical_iphone_normal_search_passed": true,
+        "controlled_accounts_enabled": 1,
+        "uncached_new_words_tested": 1,
+        "owned_test_task_count": 1,
+        "native_task_deliveries": 1,
+        "worker_attempts": 1,
+        "new_word_quota_debits": 1,
+        "repeated_search_returned_same_task": true,
+        "owner_confirmed_word_card_automatic_image": true,
+        "cached_word_read_during_scoped_freeze_passed": true,
+        "offlist_account_new_word_denied": true,
+        "image_model_calls": 1,
+        "vision_model_calls": 1,
+        "text_model_calls": 0,
+        "automatic_retry_count": 0,
+        "creation_to_terminal_ms": 45984,
+        "worker_ms": 16929,
+        "image_model_ms": 6754,
+        "vision_model_ms": 6380,
+        "openai_usage_at_published_rates_usd": "0.0275088",
+        "provider_invoice_verified": false,
+        "cloud_logging_correlation_passed": true,
+        "ordinary_production_generation_still_frozen": true,
+        "production_queue_paused_empty": true,
+        "production_scheduler_remained_paused": true,
+        "historical_backlog_replayed": false,
+        "test_access_revoked_and_sample_removed": true,
+        "temporary_iphone_build_removed": true
+      },
+      "next_action": "Await the owner decision on a separately bounded expansion. Current ordinary generation and backlog delivery remain held.",
+      "failures": [
+        "The first temporary IAM provisioning attempt returned an error during concurrent project IAM changes. A scoped retry provisioned both services before any paid delivery.",
+        "The first launch was blocked because the physical iPhone was locked. The signed acceptance build launched after the owner unlocked it.",
+        "During cleanup the service-account inventory still listed a temporary identity immediately after deletion. The follow-up uses an exact account inventory check after IAM propagation and independently verifies the scoped Cloudinary asset."
+      ],
+      "unverified": [
+        "An invoice-matched provider charge was not available. The AI amount uses the successful calls’ actual token usage and public Standard rates.",
+        "The repaired route was exercised in a dedicated production canary with the actual paused production queue and production provider credentials. Broader rollout and any production subscriber-entitlement behavior remain outside the verified scope."
+      ]
+    },
+    {
+      "id": "ordinary-public-image-generation-launch",
+      "status": "public_opening_approved_preparation",
+      "updated_at": "2026-11-28T19:56:03.727975Z",
+      "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
+      "verified": {},
+      "failures": [],
+      "unverified": [
+        "Production routing, admission and first normal scheduler cycle are pending."
+      ],
+      "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
+    },
+    {
+      "id": "ordinary-public-image-generation-launch",
+      "status": "provider_free_release_checks_passed",
+      "updated_at": "2026-11-28T20:01:59.664127Z",
+      "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
+      "verified": {
+        "historical_pending_images_held": 1508,
+        "historical_pending_text_held": 7,
+        "post_cutoff_only_dispatch_and_claim_verified_in_isolation": true,
+        "zero_traffic_production_revisions_verified": true,
+        "isolated_regression_tests": 136,
+        "isolated_regression_subtests": 44,
+        "models_verified_without_inference": true,
+        "dashboard_covers_quota_queue_wait_failure_rate_and_cost": true,
+        "paid_synthetic_calls": 0
+      },
+      "failures": [
+        "The first worker deployment exceeded the Cloud Run traffic-tag length limit. A shorter tag staged the same image at zero traffic.",
+        "An initial probe invocation used the host interpreter without dependencies. The workspace interpreter completed the native identity and read-only database probe."
+      ],
+      "unverified": [
+        "First natural production Scheduler cycle and organic metrics remain pending."
+      ],
+      "next_action": "Verify production revisions, historical admission boundary and operational dashboard before opening."
+    },
+    {
+      "id": "ordinary-public-image-generation-launch",
+      "status": "public_generation_live",
+      "updated_at": "2026-11-28T20:04:32.579247Z",
+      "authorized_scope": "All authenticated ordinary app users; no new paid synthetic samples; historical unfinished work held.",
+      "verified": {
+        "historical_pending_images_held": 1508,
+        "historical_pending_text_held": 7,
+        "post_cutoff_only_dispatch_and_claim_verified_in_isolation": true,
+        "zero_traffic_production_revisions_verified": true,
+        "isolated_regression_tests": 136,
+        "isolated_regression_subtests": 44,
+        "models_verified_without_inference": true,
+        "dashboard_covers_quota_queue_wait_failure_rate_and_cost": true,
+        "paid_synthetic_calls": 0,
+        "ordinary_authenticated_generation_enabled": true,
+        "production_api_traffic_percent": 100,
+        "production_worker_traffic_percent": 100,
+        "production_scheduler_enabled": true,
+        "production_queue_running": true,
+        "first_automatic_scheduler_request_http": 200,
+        "historical_image_jobs_replayed": 0,
+        "historical_text_rows_changed": 0,
+        "initial_organic_new_image_jobs": 0,
+        "initial_organic_daily_quota_debits": 0,
+        "dashboard_queries_validated": true,
+        "production_alert_policies_enabled": 2,
+        "preflight_tags_removed": true
+      },
+      "failures": [
+        "The first worker deployment exceeded the Cloud Run traffic-tag length limit. A shorter tag staged the same image at zero traffic.",
+        "An initial probe invocation used the host interpreter without dependencies. The workspace interpreter completed the native identity and read-only database probe."
+      ],
+      "unverified": [
+        "The first production observation contained no organic new jobs. Organic queue percentiles, failure rate and usage cost need real traffic.",
+        "The cost graphs report usage-based estimates, with invoice reconciliation unavailable.",
+        "The ordinary App route uses the deployed authenticated-account allowance. Subscriber entitlements are not part of this launch acceptance."
+      ],
+      "next_action": "Use the production operations dashboard and existing alerts to review quota, queue delay, terminal failure ratio and usage-based cost as organic traffic arrives."
+    },
+    {
+      "id": "durable-progressive-text-recovery",
+      "work_package": "WP10",
+      "status": "isolated_verified_awaiting_owner_production_approval",
+      "updated_at": "2026-11-29T01:13:39.748820Z",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+      "verified": {
+        "postgresql": "PostgreSQL with independent disposable schemas and a restricted worker role",
+        "full_regression_tests": 145,
+        "full_regression_subtests": 44,
+        "dedicated_durable_text_tests": 7,
+        "real_worker_process_exit_and_restart": true,
+        "transport_scope": "Authenticated worker HTTP with local identity fixture and Cloud Tasks-compatible transport fixture",
+        "duplicate_lookup_quota_debits": 1,
+        "duplicate_lookup_text_jobs": 1,
+        "recovered_job_committed_image_outbox_rows": 1,
+        "first_delivery_before_lease_expiry_http": 503,
+        "worker_role_access_to_accounts_and_devices": false,
+        "live_real_provider_calls": 0,
+        "production_application_changed": false
+      },
+      "failures": [
+        "The first local image build selected the host platform for a Linux amd64 base. Rebuilding from the matching local base succeeded.",
+        "The first direct monitoring query omitted its access token. Retrying with the existing authorized read-only identity returned the 24-hour measures.",
+        "Source comparison found two telemetry modules deployed in production but missing on the candidate branch. The follow-up commit restored the exact deployed modules and their telemetry regression test."
+      ],
+      "unverified": [
+        "Candidate is unpublished to live application services. The new route has not received a real production Scheduler or Cloud Tasks delivery.",
+        "The isolated cases use substitute text output and a substitute token verifier; Google Cloud identity checks for the existing production queue were verified separately in the preceding launch.",
+        "An interrupted upstream provider call can have unknown billing. The claim consumes one bounded attempt even when the application receives no result.",
+        "No new production generation samples are available for queue latency, failure rate, or usage-based cost."
+      ],
+      "next_action": "Obtain explicit approval for production release of the API and private worker."
+    },
+    {
+      "id": "production-durable-progressive-text-release",
+      "work_package": "WP10",
+      "status": "production_live_verified",
+      "updated_at": "2026-11-29T01:28:11.853859Z",
+      "candidate_backend_commit": "3d48833ae1fba9e0d5bbbe6a677276ec8d5e11aa",
+      "production_release_confirmed": true,
+      "production_admission_restored_at": "2026-11-29T01:26:34.656693+00:00",
+      "durable_text_cohort_from_utc": "2026-11-29T01:25:02.945943+00:00",
+      "verified": {
+        "fresh_managed_backup_successful": true,
+        "prior_restore_data_plane_verified": true,
+        "production_default_traffic_percent": 100,
+        "automatic_scheduler_http": 200,
+        "text_dispatch_cycle_logged": true,
+        "production_text_job_table_verified": true,
+        "production_scheduler_enabled": true,
+        "production_queue_running": true,
+        "text_jobs_by_status": {},
+        "historical_image_rows_held": 1508,
+        "historical_text_rows_held": 7,
+        "historical_image_job_attempts": 0,
+        "historical_text_jobs_enqueued": 0,
+        "paid_synthetic_calls": 0,
+        "manual_scheduler_triggers": 0
+      },
+      "failures": [
+        "A local script import shadowed datetime before any production change. Corrected the import and reran preflight.",
+        "The first public API authorization probe timed out during a local TLS handshake. Production traffic had not moved. The rollback restored the original admission and automatic delivery and retained the empty additive table. The retry used a cloud-native identity probe and a fresh historical boundary without rebuilding the candidate."
+      ],
+      "unverified": [
+        "The first natural dispatcher cycle verifies routing and the new dispatcher, while a real text completion needs an organic new lookup.",
+        "Cost attribution remains coverage-limited. A provider request interrupted after it starts may remain unpriced."
+      ],
+      "rollback": null,
+      "initial_attempt_rolled_back_before_traffic_shift": true,
+      "next_action": "Review ordinary production lookup quota, text completions, image queue latency, failures and costs as organic traffic arrives."
+    },
+    {
+      "id": "wp11-ios-subscriptions-and-release-preflight",
+      "status": "public_update_blocked_subscriber_compatibility_unverified",
+      "updated_at": "2026-11-29T02:41:12.025205Z",
+      "verified": {
+        "status": "public_update_blocked_subscriber_compatibility_unverified",
+        "subscription_entitlement": "candidate_lacks_verified_existing_subscription_paths",
+        "isolated_tests_passed": 14,
+        "tested_free_allowance": true,
+        "tested_forged_subscription_header_denied_at_free_limit": true,
+        "positive_subscription_lifecycle_test": "unavailable_no_storekit_transaction_client_server_receipt_endpoint_or_entitlement_model",
+        "public_submission_performed": false,
+        "new_apple_upload_performed": false,
+        "read_only_app_store_connect_metadata_verified": false,
+        "verification": {
+          "existing_internal_testflight_version": "1.0.1 (15)",
+          "existing_internal_testflight_points_to": "staging",
+          "unsigned_local_release_preflight": "passed",
+          "unsigned_local_version": "1.0 (8)",
+          "unsigned_local_release_points_to": "production",
+          "toolchain": "Xcode 27.2 / iOS 27.2 SDK, iOS 17 deployment target",
+          "privacy_support_pages_http": 200
+        },
+        "submission_blockers": [
+          "Prepare a correctly versioned, signed production build. The existing internal TestFlight build uses staging; the successful unsigned local build was a build check.",
+          "Current binaries lack a bundled privacy manifest and the app directly accesses UserDefaults. Declare the verified required-reason API use and review accurate data disclosures.",
+          "App Store Connect session requires reauthentication; verify version/build selection, screenshots and metadata, App Review contact and instructions, export compliance, App Privacy, age rating and storefronts after access is available.",
+          "Preserve and verify both existing subscription products and subscriber access. Identify the shipped source and exercise purchase, restoration, renewal, expiry and revocation against verified entitlements in isolation.",
+          "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app."
+        ],
+        "release_policy_conflict": "The current public App Store version offers Monthly Premium and Yearly Premium. Reconcile the older purchase-free privacy text with actual practices before updating the app.",
+        "approval_required_before_app_store_submission": true,
+        "sources": {
+          "apple_submit": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/",
+          "apple_first_iap": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-in-app-purchase",
+          "apple_privacy_manifest": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+          "apple_required_reason_api": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+          "apple_privacy_details": "https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/",
+          "apple_age_rating": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating",
+          "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+          "apple_sdk": "https://developer.apple.com/news/upcoming-requirements/",
+          "current_app_store_listing": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+          "apple_settlement": "https://glen.skillworks.dev/picture-dictionary/internal/cumulative-finances.json"
+        },
+        "failures": [
+          "App Store Connect redirected to sign-in; current account-only metadata was not inspected.",
+          "The browser did not return the CSV download path. The downloaded report was recovered locally and its service sum matched the report."
+        ],
+        "assumptions": [
+          "Public privacy copy and Apple privacy declarations have not been re-signed off against the anonymous backend operational data.",
+          "Tests used isolated PostgreSQL and substitutes rather than StoreKit or real paid services."
+        ],
+        "existing_public_app": {
+          "current_public_version": "1.0",
+          "first_public_release_date": "2026-06-27",
+          "us_rating": "4+",
+          "source": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+          "lookup_source": "https://itunes.apple.com/lookup?id=6777171592&country=us",
+          "existing_subscriptions": [
+            "Monthly Premium",
+            "Yearly Premium"
+          ],
+          "financial_record_through": "2026-10-31"
+        },
+        "next_action": "Recover the subscription-enabled source or build provenance, verify subscriber compatibility in isolation, and complete the remaining privacy and signing checks before requesting formal submission approval.",
+        "historical_archive_evidence": "Local historical production candidate 1.0 (11) also has no direct StoreKit linkage or imports. App Store public lookup gives version 1.0 but not its build number; the archive-to-store mapping remains unverified."
+      }
+    },
+    {
+      "id": "wp12-subscription-update-and-price-review",
+      "status": "signed_preflight_held_subscriber_compatibility_unverified",
+      "updated_at": "2026-11-29T02:58:28.263446Z",
+      "ios_commit": "61f5f7ff880e0ed86de89ab1e13b8674c4cee471",
+      "work_package": "WP12",
+      "existing_version_source": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+      "existing_public_version": "1.0",
+      "approved_public_build_number_verified": false,
+      "existing_products": [
+        "Monthly Premium",
+        "Yearly Premium"
+      ],
+      "known_git_branches": [
+        "main",
+        "codex/picture-dictionary-reliability"
+      ],
+      "search_result": "No subscription implementation found in the inspected source or direct StoreKit link in 11 retained archives or four cached build products. Historical 1.0 (11) is labelled a production candidate only. The old build cache references a source location no longer present. The paired iPhone contains internal TestFlight 1.0.1 (15).",
+      "existing_products_and_entitlements_preserved_on_live_service": true,
+      "isolated_platform_fixture": {
+        "status": "blocked_local_storekit_transaction_not_confirmed",
+        "fixture_environment": "Independent fixture app with synthetic monthly/yearly identifiers, iOS Simulator 26.5, Xcode 27.2",
+        "stages": [
+          {
+            "mode": "CLI",
+            "tests_passed": 0,
+            "skipped": 2,
+            "reason": "SKTestSession configuration save failed with SKInternalErrorDomain Code=3. Synthetic products were unavailable, so the app did not attempt a purchase."
+          },
+          {
+            "mode": "Xcode IDE preload and test",
+            "tests_passed": 0,
+            "failed": 2,
+            "reason": "The two fixture products appeared, but both local SKTestSession buys returned notEntitled."
+          },
+          {
+            "mode": "Xcode IDE in-app test API",
+            "verified_transactions": 0,
+            "reason": "The dedicated simulator did not return a verified local transaction before the run was stopped."
+          }
+        ],
+        "purchase": "unverified",
+        "restore": "unverified",
+        "renewal": "unverified",
+        "expiry": "unverified",
+        "revocation": "unverified",
+        "real_app_store_purchases": 0,
+        "paid_ai_calls": 0,
+        "live_products_modified": false,
+        "additional_failures": [
+          "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
+        ],
+        "vendor_issue": "https://developer.apple.com/forums/thread/826971"
+      },
+      "backend_isolation_tests_passed": 14,
+      "original_subscriber_purchase_restore_renewal_expiry_and_revocation_verified": false,
+      "verified_signed_preflight": {
+        "version": "1.0.1",
+        "build": "16",
+        "production_endpoint_verified": true,
+        "signed_with_apple_distribution": true,
+        "privacy_manifest_bundled": true,
+        "privacy_reason": "CA92.1",
+        "app_store_upload_performed": false,
+        "candidate_disposition": "Hold for subscriber compatibility and final privacy review."
+      },
+      "pricing_review": {
+        "status": "recommendation_only",
+        "changes_applied": false,
+        "policy": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions",
+        "owner_evidence": "https://glen.skillworks.dev/picture-dictionary/internal/monitoring.json"
+      },
+      "production_observation": {
+        "at": "2026-11-29T02:49:00.938135+00:00",
+        "runtime_unchanged": true,
+        "queue": "RUNNING",
+        "scheduler": "ENABLED",
+        "historical_image_rows_held": 1508,
+        "historical_text_rows_held": 7,
+        "historical_jobs_replayed": false,
+        "new_text_jobs_by_status": {},
+        "new_image_jobs": 0,
+        "paid_test_calls": 0
+      },
+      "formal_submission_requires_owner_confirmation": true,
+      "sources": {
+        "storekit_local_testing": "https://developer.apple.com/documentation/xcode/setting-up-storekit-testing-in-xcode",
+        "privacy_required_reason": "https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype",
+        "pricing": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions"
+      },
+      "remaining": [
+        "Authenticate to App Store Connect or acquire exact historical release provenance and identify both real product IDs and entitlement behavior.",
+        "Validate the actual iOS/backend path in isolation for both existing products, then produce the approved signed candidate.",
+        "Review final privacy disclosures against the exact candidate and any purchases implementation.",
+        "Obtain owner approval for formal submission and separate approval before changing published prices."
+      ],
+      "failures": [
+        "App Store Connect did not have an authenticated browser tab during provenance review.",
+        "First isolated StoreKit fixture compile rejected the refund transaction identifier type; corrected to UInt.",
+        "The iOS 26.5 simulator failed to save StoreKitTest configuration. Native IDE preloading exposed the test products, but purchase authorization still failed or did not return a verified local transaction."
+      ]
+    },
+    {
+      "id": "wp12-storekit-27-synthetic-lifecycle",
+      "status": "synthetic_monthly_and_yearly_lifecycle_passed",
+      "at": "2026-11-29T03:17:51.826723Z",
+      "verified": {
+        "status": "synthetic_monthly_and_yearly_lifecycle_passed",
+        "at": "2026-11-29T03:17:51.826723Z",
+        "runtime": "iOS 27.2 build 24B91016s, Apple iPhone Duo simulator",
+        "transaction_environment": "Xcode local StoreKit",
+        "passes": 2,
+        "failed": 0,
+        "skipped": 0,
+        "scenarios_for_each_synthetic_plan": [
+          "purchase",
+          "restore",
+          "renewal",
+          "expiry",
+          "revocation"
+        ],
+        "verified_original_transaction_chain_on_restore_and_renewal": true,
+        "verified_expiry_and_refund_removal_from_current_entitlements": true,
+        "scope": "Synthetic fixture identifiers and a fixture-only application. Live Apple products and original app integration still await authoritative ID and source matching.",
+        "live_store_product_purchase_attempts": 0,
+        "paid_tests": 0,
+        "production_mutation": false,
+        "local_result_bundle": "storekit-27-evidence.xcresult"
+      },
+      "blocking": "Authentication required to identify the originally shipped build and the two App Store Connect product IDs. This synthetic exercise does not validate current subscriber behavior."
+    },
+    {
+      "id": "wp12-app-store-live-14-read-only-provenance",
+      "status": "store_build_and_products_verified_source_snapshot_missing",
+      "at": "2026-11-29T03:40:04.586668Z",
+      "verified": {
+        "version": "1.0",
+        "build_number": "14",
+        "distribution_status": "Ready for Distribution",
+        "monthly_and_yearly_products_approved": true,
+        "archived_sdk_matches_uploaded_build": true,
+        "archived_subscription_object_contains_both_exact_store_product_ids": true,
+        "compiled_source_files": [
+          "SubscriptionStore.swift",
+          "PremiumView.swift",
+          "ParentalGateView.swift"
+        ],
+        "source_commit_matched_to_published_build": false,
+        "original_source_snapshot_available": false,
+        "original_uploaded_ipa_available": false,
+        "full_app_entitlement_lifecycle_verified": false,
+        "apple_edits": 0,
+        "paid_test_calls": 0,
+        "app_submission": false,
+        "retail_price_change": false,
+        "historical_backlog_replayed": false,
+        "application_production_mutation": false
+      },
+      "blocking": "The original editable archive source tree and uploaded IPA were not located. The exact Git commit and binary identity remain unverified.",
+      "evidence_scope": "App Store Connect and retained archive compiler artifacts. This audit did not exercise subscription transactions."
+    },
+    {
+      "id": "wp12-build-14-git-and-backup-source-recovery",
+      "status": "build_14_source_not_located_in_accessible_history_or_backups",
+      "at": "2026-11-29T03:45:16.365187Z",
+      "verified": {
+        "status": "build_14_source_not_located_in_accessible_history_or_backups",
+        "at": "2026-11-29T03:45:16.365187Z",
+        "verified_store_release": "1.0 (14)",
+        "github_reachable_history": {
+          "branches_checked": 2,
+          "main_commits": 65,
+          "reliability_branch_commits_including_main": 70,
+          "matching_archived_source_path_histories": 0,
+          "matching_files_on_branch_tips": 0,
+          "project_build_number_on_both_branch_tips": 8,
+          "release_tags": 0,
+          "github_releases": 0
+        },
+        "local_evidence": {
+          "local_git_matching_source_paths": 0,
+          "local_unreachable_git_objects_reported": 0,
+          "xcode_archives_inspected": 11,
+          "matching_build_14_xcode_archives": 0,
+          "zip_and_ipa_containers_inspected": 112,
+          "matching_source_or_build_14_ipa_containers": 0,
+          "time_machine_destination_configured": false,
+          "local_data_volume_snapshots": 0,
+          "original_source_tree_available": false,
+          "archive_compiler_evidence_retained": true
+        },
+        "exact_release_git_commit": null,
+        "subscription_lifecycle": {
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "subscription_product_periods": [
+          "P1M",
+          "P1Y"
+        ],
+        "subscription_test_scope": "Original app integration with both approved product identifiers; must run in an isolated StoreKit environment once source is verified.",
+        "prior_synthetic_fixture_result": "Both synthetic plans passed all five cases. Original Build 14 integration still awaits verification.",
+        "paid_tests": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "submitted_for_app_review": false,
+        "price_changed": false
+      },
+      "blocking": "Recover the original Build 14 source snapshot or a release revision with verifiable archive provenance before testing the shipped subscription integration."
+    },
+    {
+      "id": "wp12-subscription-compatibility-candidate-17-local",
+      "status": "compatibility_candidate_local_acceptance_passed_release_held",
+      "at": "2026-11-29T04:50:33.396604Z",
+      "verified": {
+        "status": "compatibility_candidate_local_acceptance_passed_release_held",
+        "at": "2026-11-29T04:50:33.396604Z",
+        "work_package": "WP12",
+        "candidate": {
+          "marketing_version": "1.0.1",
+          "build": "17",
+          "built_for": "iOS simulator",
+          "production_deployed": false
+        },
+        "coverage": "Compatibility candidate sources with the existing monthly and annual product identifiers in Xcode local StoreKit. The released Build 14 binary and actual subscriber accounts were outside this validation.",
+        "storekit_runtime": "iOS 27.2 (24B91016s)",
+        "storekit_local_tests": {
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "monthly": [
+            "existing_subscriber_access_without_repurchase",
+            "purchase",
+            "restore",
+            "renewal",
+            "expiry",
+            "revocation"
+          ],
+          "annual": [
+            "existing_subscriber_access_without_repurchase",
+            "purchase",
+            "restore",
+            "renewal",
+            "expiry",
+            "revocation"
+          ],
+          "prior_transaction_without_app_account_token": true,
+          "same_original_transaction_chain_on_restore_and_renewal": true,
+          "purchase_confirmation": "Xcode StoreKitTest; candidate handled the verified result. Native App Store purchase sheet was outside the final test."
+        },
+        "api_tests": {
+          "passed": 8,
+          "failed": 0,
+          "environment": "isolated local PostgreSQL, Apple trust and server responses simulated",
+          "verified": [
+            "both plans bypass only the five-new-word daily quota",
+            "five-word free allowance and cached lookups still work",
+            "billing grace remains eligible",
+            "current proof required after renewal",
+            "invalid, expired, revoked, billing-retry and unrelated-chain proofs do not grant premium",
+            "temporary verification failure does not debit the free allowance"
+          ],
+          "provider_calls_in_subscription_cases": 0
+        },
+        "app_bundle": {
+          "isolated_loopback_build_verified": true,
+          "privacy_manifest_present": true
+        },
+        "apple_sandbox_end_to_end": "pending",
+        "paid_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_store_upload": false,
+        "app_review_submitted": false,
+        "price_changed": false
+      },
+      "failures": [
+        "Initial candidate fixture builds failed on an ambiguous SwiftUI/StoreKit type and a missing testability setting; fixed before the passing run.",
+        "The first local StoreKit run hit a first-entitlement race and a system purchase-confirmation wait for the monthly test. The verified rerun waits for entitlement propagation and uses StoreKitTest for confirmation.",
+        "An intervening test-host launch terminated before connecting. The final result was captured on a dedicated iOS 27.2 simulator."
+      ],
+      "remaining": [
+        "Exercise the signed Apple Sandbox transaction path from a candidate device through the isolated backend, including current-status verification cadence and outage behavior.",
+        "Review transaction-data privacy disclosures and store submission metadata for the matched client and API. Prepare a paired deployment plan before public release.",
+        "Obtain separate owner confirmations for App Review submission and any price activation."
+      ]
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-preflight",
+      "status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
+      "at": "2026-11-29T05:11:02.613196Z",
+      "verified": {
+        "status": "apple_sandbox_17_preflight_passed_full_chain_blocked",
+        "at": "2026-11-29T05:11:02.613196Z",
+        "work_package": "WP12",
+        "candidate": "1.0.1 (17)",
+        "iphone_preflight": {
+          "paired_test_device_seen": true,
+          "developer_mode_enabled": true,
+          "development_signed_device_build_verified": true,
+          "sandbox_products_require_real_app_identifier": true,
+          "local_storekit_configuration_bundled": false,
+          "sandbox_build_installed": false,
+          "temporary_loopback_build_target": true
+        },
+        "isolated_backend_preflight": {
+          "tests_passed": 2,
+          "apple_official_root_loaded": true,
+          "non_apple_signature_rejected": true,
+          "missing_verification_credentials_fail_closed": true,
+          "cached_lookup_still_succeeds": true,
+          "free_quota_preserved": true,
+          "test_provider_calls": 0
+        },
+        "apple_access": {
+          "login_restored": true,
+          "active_in_app_purchase_key_count": 0,
+          "sandbox_tester_accounts_present": false
+        },
+        "annual": {
+          "existing_subscriber_access": "blocked_not_run",
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "monthly": {
+          "existing_subscriber_access": "blocked_not_run",
+          "purchase": "blocked_not_run",
+          "restore": "blocked_not_run",
+          "renewal": "blocked_not_run",
+          "expiry": "blocked_not_run",
+          "revocation": "blocked_not_run"
+        },
+        "signed_iphone_to_backend_transaction_observed": false,
+        "paid_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_store_upload": false,
+        "app_review_submitted": false,
+        "retail_prices_changed": false,
+        "blocker": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+      },
+      "failures": [
+        "App Store Connect initial browser session had expired. The owner restored it and the read-only setup check finished.",
+        "Manual signing rejected the locally available Xcode-managed provisioning profile. Automatic signing using the existing profile passed. The bundle verified after Finder metadata was removed from the copied artifact.",
+        "The first isolated test collection used the repository database fallback. Explicitly setting the bootstrap database to in-memory and the test database to local PostgreSQL fixed the runner. No production connection was configured.",
+        "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+      ],
+      "remaining": [
+        "Supply an existing In-App Purchase key or have the owner authorize a new one, and create or supply two dedicated Sandbox testers. Retain any signing material outside the repository and documentation.",
+        "Use a development-signed Build 17 with the unmodified App Store bundle identifier and an HTTPS isolated backend. Confirm the iPhone Sandbox account before any test purchase.",
+        "For each plan, test a purchase, a clean candidate launch as an existing subscriber, restoration, a renewed transaction, expiry after cancellation, and revocation on a fresh controlled purchase. Verify Apple-signed evidence, daily quota and synthetic-only provider counters.",
+        "Keep App Review submission and any pricing change behind separate owner confirmations."
+      ]
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-qa-package",
+      "status": "device_build_verified_uninstalled",
+      "at": "2026-11-29T05:12:52.598383Z",
+      "verified": {
+        "candidate": "1.0.1 (17)",
+        "development_signature_verified": true,
+        "placeholder_loopback_endpoint": true,
+        "same_storekit_bundle_id": true,
+        "isolated_test_keychain_and_learning_history": true,
+        "other_transaction_environments_omitted_in_test_client": true,
+        "sandbox_refund_action_prepared": true,
+        "installed": false,
+        "note": "A local QA-only copy uses its own sign-in and learning-history storage. Its refund control requires a verified Apple Sandbox transaction and uses Apple’s refund sheet. Candidate subscription fulfillment logic was preserved."
+      },
+      "blocking": "The App Store Connect account currently has no active In-App Purchase key and no Sandbox tester accounts. Waiting for owner setup or authorization to provision dedicated credentials."
+    },
+    {
+      "id": "wp12-build-17-apple-sandbox-owner-stop",
+      "status": "apple_sandbox_validation_stopped_at_owner_direction",
+      "at": "2026-11-29T05:28:21.964183Z",
+      "verified": {
+        "status": "apple_sandbox_validation_stopped_at_owner_direction",
+        "at": "2026-11-29T05:28:21.964183Z",
+        "candidate": "1.0.1 (17)",
+        "owner_directed_stop": true,
+        "verified": {
+          "authorized_key_count_created": 1,
+          "new_key_retained_active": true,
+          "protected_local_key_storage": true,
+          "authorized_sandbox_server_probe": true,
+          "isolated_lan_tls_verified": true,
+          "qa_build_installed_on_test_iphone": true,
+          "qa_app_process_stopped": true,
+          "isolated_backend_stopped": true,
+          "isolated_test_database_schema_removed": true
+        },
+        "apple_test_accounts_created_by_agent": 0,
+        "tester_credential_form_submitted_by_agent": false,
+        "sandbox_signed_transactions_received": 0,
+        "apple_sandbox_lifecycle_executed": false,
+        "provider_calls": 0,
+        "paid_purchase_or_test_calls": 0,
+        "production_mutation": false,
+        "historical_backlog_replayed": false,
+        "app_review_submission": false,
+        "retail_price_change": false,
+        "device_note": "Build 17 remains installed on the test iPhone. No uninstall or replacement was performed after the stop instruction."
+      },
+      "failures": [
+        "The Apple create-key screen initially did not refresh after submission. A fresh signed-in page confirmed exactly one key; no second request was sent.",
+        "The first isolated service start reached the test schema before it existed. Schema initialization was moved before app import; the corrected service passed local checks.",
+        "The service stopped cleanly but its disposable schema remained. Verified that it contained no app users and only the seeded cache fixture, then removed the exact local schema."
+      ]
+    },
+    {
+      "id": "wp12-build-15-device-restore-and-sandbox-key-revocation",
+      "status": "sandbox_cleanup_complete_test_device_build_15_restored",
+      "at": "2026-11-29T05:37:03.802292Z",
+      "verified": {
+        "status": "sandbox_cleanup_complete_test_device_build_15_restored",
+        "at": "2026-11-29T05:37:03.802292Z",
+        "device_restore": {
+          "device_before": "1.0.1 (17)",
+          "device_after": "1.0.1 (15)",
+          "in_place_install": true,
+          "uninstall_performed": false,
+          "pre_and_post_container_files": 33,
+          "byte_identical_files": 31,
+          "only_os_app_ui_snapshots_changed": true,
+          "learning_history_byte_identical": true,
+          "preferences_byte_identical": true,
+          "independent_targeted_copies_passed": true,
+          "full_post_install_copy_console_timed_out": true,
+          "prior_development_archive_used": true,
+          "staging_binding_preserved": true,
+          "no_app_launch": true,
+          "keychain_modified": false
+        },
+        "dedicated_key": {
+          "apple_ui_active_key_count": 0,
+          "apple_ui_revoked_key_count": 1,
+          "dedicated_label_confirmed_in_revoked_list": true,
+          "local_iap_private_key_removed": true,
+          "isolated_local_credentials_removed": 5
+        },
+        "temporary_local_data_copies_removed": true,
+        "previous_sandbox_validation_remains_cancelled": true,
+        "production_mutation": false,
+        "sandbox_transactions_initiated": 0,
+        "app_review_submitted": false,
+        "retail_prices_changed": false
+      },
+      "failures": [
+        "The full post-install device copy timed out. Independent targeted downloads of the learning history and preferences succeeded, and both files matched the pre-install copy byte for byte."
+      ]
+    },
+    {
+      "id": "wp12-app-review-build-privacy-and-listing-readiness",
+      "status": "app_review_readiness_audit_complete_submission_held",
+      "at": "2026-11-29T05:50:00.667734Z",
+      "verified": {
+        "status": "app_review_readiness_audit_complete_submission_held",
+        "at": "2026-11-29T05:50:00.667734Z",
+        "work_package": "WP12",
+        "builds": {
+          "public_app": "1.0 (14)",
+          "app_store_connect_1_0_1_builds": [
+            {
+              "build": 15,
+              "status": "Internal only / Testing",
+              "environment": "staging",
+              "eligible_for_public_review": false
+            }
+          ],
+          "build_16": {
+            "version": "1.0.1 (16)",
+            "app_store_distribution_signed": true,
+            "production_endpoint": true,
+            "privacy_manifest": true,
+            "iphoneos_sdk": "27.2",
+            "minimum_ios": "17.0",
+            "subscription_compatibility_implementation": false,
+            "uploaded": false
+          },
+          "build_17": {
+            "version": "1.0.1 (17)",
+            "subscription_candidate_baseline": true,
+            "local_acceptance_previous_result": "passed",
+            "app_store_distribution_archive_verified": false,
+            "uploaded": false
+          },
+          "public_review_candidate_selected": false,
+          "update_draft_visible": false,
+          "review_queue_update_visible": false
+        },
+        "active_api": {
+          "read_only_cloud_run_service_checks": true,
+          "ready_revision_receives_percent": 100,
+          "apple_verification_environment_configured": false,
+          "apple_purchase_key_file_setting_configured": false
+        },
+        "app_store_connect": {
+          "english_us_primary": true,
+          "iphone_screenshots_observed": 5,
+          "ipad_screenshots_observed": 5,
+          "existing_listing_promotes_subscription_and_says_no_in_app_purchases": true,
+          "existing_support_url_http": 200,
+          "existing_privacy_url_http": 200,
+          "privacy_choices_url_set": false,
+          "made_for_kids_age_range": "6–8",
+          "observed_rating": "4+ with regional variations",
+          "supported_territories_observed": 175,
+          "china_mainland_public_lookup_available": true,
+          "china_mainland_security_assessment": "Missing Info",
+          "china_mainland_ai_content": "Missing Info",
+          "eu_trader_status_declared": true,
+          "vision_pro_opt_in_displayed": true,
+          "previous_app_review_status": "Review Completed"
+        },
+        "privacy": {
+          "live_policy_purchase_free_claim": true,
+          "current_published_label_types": [
+            "Search History",
+            "Other Diagnostic Data",
+            "Other User Content",
+            "User ID"
+          ],
+          "candidate_manifest_types": [
+            "User ID",
+            "Device ID",
+            "Search History",
+            "Product Interaction"
+          ],
+          "manifest_required_reason_api": "UserDefaults CA92.1",
+          "tracking_in_manifest": false,
+          "candidate_sends_apple_signed_proof_to_backend": true,
+          "purchase_proof_retention_must_be_verified_before_label_decision": true,
+          "in_app_privacy_and_terms_links_found_in_candidate": false,
+          "non_exempt_encryption_flag_in_candidate_plist": null,
+          "public_policy_claims_china_mainland_excluded": true
+        },
+        "remaining": [
+          {
+            "id": "submission-build",
+            "priority": "release_blocker",
+            "detail": "Use the verified subscription candidate source as the baseline, complete the privacy and review checklist, then produce and validate a production-bound App Store distribution archive. Create/select the update draft and processed eligible build only when authorized."
+          },
+          {
+            "id": "paid-entitlement-pairing",
+            "priority": "release_blocker",
+            "detail": "Decide the production client/API pairing that preserves the two existing plans and subscriber access. The active API has no Apple verification environment or purchase-key file setting. The current Sandbox cancellation remains in effect."
+          },
+          {
+            "id": "privacy",
+            "priority": "release_blocker",
+            "detail": "Align the website policy, App Store privacy answers and bundled manifest with the final data flow. Document purchase-proof purpose, handling, retention or real-time disposal, and parent deletion/contact options. Verify identifiers, feedback, diagnostics, and third-party processor boundaries without collecting child data for the audit."
+          },
+          {
+            "id": "subscription-disclosure",
+            "priority": "release_blocker",
+            "detail": "Add accessible Privacy Policy and Terms of Use links to the parent-gated in-app subscription area and make the matching links available in store metadata. Accurately describe the existing products and renewal terms without changing prices."
+          },
+          {
+            "id": "listing-and-review",
+            "priority": "release_blocker",
+            "detail": "Replace the purchase-free listing claim. Prepare the update release notes and reviewer walkthrough for parent gate, both current subscriptions, restore, cached lookup, and local-data controls. Confirm review contact, final-build screenshots for both device families and encryption export answers."
+          },
+          {
+            "id": "age-and-platform",
+            "priority": "release_check",
+            "detail": "Complete the new Shared Location and Dating and Relationships declarations when preparing the update. Reconcile the displayed Vision Pro availability switch with the Made for Kids eligibility note, and confirm intended platforms before changing anything."
+          },
+          {
+            "id": "china-mainland",
+            "priority": "territory_decision",
+            "detail": "China mainland is publicly listed despite the privacy policy saying it is excluded. App Store Connect shows both the Security Assessment and AI Generated or Synthetic Content items as Missing Info. Resolve intended territory scope and applicable declarations before submission; storefront changes require approval."
+          }
+        ],
+        "sources": {
+          "apple_sdk_requirements": "https://developer.apple.com/app-store/submitting/",
+          "apple_internal_only_builds": "https://developer.apple.com/tutorials/develop-in-swift/test-your-beta-app",
+          "apple_app_privacy": "https://developer.apple.com/app-store/app-privacy-details/",
+          "apple_review_guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+          "apple_subscription_disclosures": "https://developer.apple.com/app-store/subscriptions/",
+          "apple_age_rating_release_note": "https://developer.apple.com/help/app-store-connect/release-notes/",
+          "apple_regional_compliance": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information",
+          "privacy_policy": "https://picturedictionary.skillworks.dev/privacy/",
+          "support": "https://picturedictionary.skillworks.dev/support/",
+          "united_states_storefront": "https://apps.apple.com/us/app/picture-dictionary-kids/id6777171592",
+          "china_mainland_storefront": "https://apps.apple.com/cn/app/picture-dictionary-kids/id6777171592"
+        },
+        "sandbox_validation": "cancelled_by_owner; no new testing",
+        "production_changed": false,
+        "app_store_connect_writes": false,
+        "build_upload": false,
+        "app_review_submitted": false,
+        "retail_price_change": false,
+        "approval_gates": {
+          "app_review_submission": "separate owner confirmation",
+          "price_activation": "separate owner confirmation"
+        }
+      }
+    },
+    {
+      "id": "wp12-build-18-local-app-store-export-and-drafts",
+      "status": "signed_build_18_and_review_drafts_ready_release_held",
+      "at": "2026-11-29T06:15:54.303430Z",
+      "verified": {
+        "status": "signed_build_18_and_review_drafts_ready_release_held",
+        "at": "2026-11-29T06:15:54.303430Z",
+        "work_package": "WP12",
+        "candidate_commit": "28bb49985ad40b7752b77ba2074abfb2af17ee6f",
+        "baseline": "build 17",
+        "build": {
+          "version": "1.0.1",
+          "build": 18,
+          "signed_local_export_verified": true,
+          "privacy_manifest_bundled": true,
+          "prior_product_ids_present": true,
+          "production_endpoint_bound": true,
+          "screenshot_fixture_excluded": true,
+          "uploaded": false
+        },
+        "changes": {
+          "parent_gate_precedes_legal_links": true,
+          "premium_entry_in_search_content": true,
+          "privacy_policy_url": "https://picturedictionary.skillworks.dev/privacy/",
+          "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "both_legal_urls_http_200": true,
+          "live_policy_text_replacement_is_draft": true
+        },
+        "drafts": {
+          "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-submission-drafts.json",
+          "local_bundle": "Picture-Dictionary-Kids-App-Review-Drafts.zip",
+          "prepared_documents": [
+            "01-store-listing-draft.md",
+            "02-privacy-policy-draft.md",
+            "03-app-privacy-label-draft.md",
+            "04-app-review-draft.md",
+            "05-subscription-api-rollout-plan.md",
+            "06-china-mainland-compliance.md",
+            "07-screenshot-draft-plan.md"
+          ],
+          "iphone_product_page_drafts": 3,
+          "iphone_reviewer_only": 2,
+          "ipad_compatibility_drafts": 2,
+          "candidate_captures": 7,
+          "capture_method": "Build 18 local simulator fixture with synthetic data; visual and dimension checks passed. The fixture is excluded from the signed IPA.",
+          "no_sandbox_account_or_transaction": true
+        },
+        "china_mainland": {
+          "public_listing_visible": true,
+          "observed_version": "1.0",
+          "app_store_connect_previous_read_only_status": "AIGC and Security Assessment Missing Info",
+          "authorization_filing_and_report_verified": false,
+          "app_declares_ai_generated_images_visibly": true,
+          "cloud_asset_tag_and_context_exist": true,
+          "served_file_implicit_label_conformance_verified": false,
+          "distribution_region_changed": false
+        },
+        "remaining": [
+          "Review and approve the draft public policy and App Store privacy answers after resolving data retention, processor handling, linkability and purchase-proof logging.",
+          "Settle China mainland AI filing/authorization, Security Assessment and ICP applicability while preserving current territory settings. No compliance documentation has been filed.",
+          "Review the proposed subscription backend pairing and its remaining release risk. The current live API has no Apple verification environment or purchase-key configuration. No Sandbox test is scheduled.",
+          "Close reviewer-contact, export-compliance, new age rating answers, final media and submission-version selection after approval.",
+          "Keep App Review submission and price activation behind separate owner confirmations."
+        ],
+        "application_production_changed": false,
+        "paid_test_calls": 0,
+        "historical_backlog_replayed": false,
+        "app_store_connect_writes": false,
+        "submitted": false,
+        "price_activated": false,
+        "sandbox_status": "cancelled",
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Screenshot bootstrap on fresh simulators stalled in the boot-status wait. A narrower direct simulator workflow was used.",
+        "The first screenshot command used an unsupported simulator battery-status value. Retried with the documented accepted status.",
+        "The first launch stalled on both devices. The iPad recovered and a clean simulator restart recovered the iPhone. All draft captures were visually checked."
+      ]
+    },
+    {
+      "id": "wp12-privacy-production-read-only-and-subscription-compatibility",
+      "at": "2026-11-29T06:25:07.823527Z",
+      "status": "privacy_review_documented_release_held",
+      "verified": {
+        "status": "privacy_review_documented_release_held",
+        "updated_at": "2026-11-29T06:25:07.823527Z",
+        "work_package": "WP12",
+        "reviewed_build": 18,
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/app-store-privacy-closeout.json",
+        "policy_copy_status": "prepared_for_owner_review_publication_held",
+        "label_matrix_status": "verified_rows_ready_purchase_and_provider_settings_held",
+        "production_read_only_review_completed": true,
+        "production_verifier_configured": false,
+        "legacy_client_subscription_continuity_verified": false,
+        "live_apple_signed_chain_verified": false,
+        "provider_free_allowance_tests_passed": 8,
+        "public_policy_changed": false,
+        "app_store_connect_changed": false,
+        "production_app_api_or_queue_changed": false,
+        "historical_backlog_replayed": false,
+        "distribution_regions_changed": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "The initial local route test invocation skipped all tests because its isolated PostgreSQL URL was unset. Re-ran on the pre-existing local QA PostgreSQL instance and all eight passed."
+      ]
+    },
+    {
+      "id": "wp12-privacy-retention-and-purchase-proof-rehearsal",
+      "at": "2026-11-29T06:31:58.469023Z",
+      "status": "local_privacy_rehearsal_passed_release_gaps_open",
+      "verified": {
+        "status": "local_privacy_rehearsal_passed_release_gaps_open",
+        "updated_at": "2026-11-29T06:31:58.469023Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-retention-rehearsal.json",
+        "openai_effective_retention_verified": false,
+        "cloudinary_effective_retention_verified": false,
+        "isolated_tests_passed": 8,
+        "isolated_schema_cleanup_verified": true,
+        "expiry_prototype_verified": true,
+        "parent_request_fulfillment_prototype_verified": true,
+        "real_guardian_identity_workflow_verified": false,
+        "purchase_proof_handled_paths_sample_clear": true,
+        "candidate_unexpected_exception_log_failure_confirmed": true,
+        "isolated_log_boundary_remediation_verified": true,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "app_store_connect_changed": false,
+        "production_changed": false,
+        "distribution_regions_changed": false,
+        "paid_tests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "A synthetic unexpected-exception log leak was reproduced in the candidate; an isolated mitigation passed its regression test."
+      ]
+    },
+    {
+      "id": "wp12-purchase-log-candidate-and-restore-deletion",
+      "at": "2026-11-29T06:40:59.152490Z",
+      "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+      "verified": {
+        "status": "candidate_log_and_restore_passed_privacy_evidence_open",
+        "updated_at": "2026-11-29T06:40:59.152490Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-provider-and-restore-verification.json",
+        "private_candidate_fixed": true,
+        "candidate_log_protection_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "candidate_not_deployed": true,
+        "candidate_database_allowance_tests_passed": 9,
+        "candidate_isolated_privacy_tests_passed": 8,
+        "postgres_archive_restore_and_reapply_verified": true,
+        "isolated_schema_cleanup_verified": true,
+        "exact_approved_subject_removal_on_restore_verified": true,
+        "openai_console_api_logging_and_sharing_verified": true,
+        "openai_special_or_effective_content_retention_verified": false,
+        "cloudinary_automatic_backup_off_verified": true,
+        "cloudinary_cdn_access_log_retention_verified": false,
+        "real_guardian_identity_workflow_verified": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "production_app_api_or_queue_changed": false,
+        "app_store_connect_changed": false,
+        "distribution_regions_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "The organization-level page shows per-call API logging and sharing controls. The hydrated project page did not expose an effective special data-retention policy.",
+        "Cloudinary’s visible settings establish the backup toggle only. They do not answer the account CDN access-log window or inventory historical backups."
+      ]
+    },
+    {
+      "id": "wp12-guardian-verification-proxy-and-trace-rehearsal",
+      "at": "2026-11-29T06:53:48.522611Z",
+      "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+      "verified": {
+        "status": "isolated_identity_and_tracing_passed_vendor_replies_pending",
+        "updated_at": "2026-11-29T06:53:48.522611Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-vendor-inquiries-and-identity-trace.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "openai_specialist_escalation_confirmed": true,
+        "openai_account_specific_reply_received": false,
+        "cloudinary_ticket_received": true,
+        "cloudinary_account_specific_reply_received": false,
+        "isolated_tests_passed": 2,
+        "synthetic_guardian_verifier_passed": true,
+        "synthetic_log_and_trace_lookup_scenarios_passed": 5,
+        "isolated_cleanup_verified": true,
+        "live_guardian_enrollment_or_relationship_verified": false,
+        "managed_proxy_and_trace_configuration_verified": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "production_app_api_or_queue_changed": false,
+        "distribution_regions_changed": false,
+        "store_metadata_changed": false,
+        "paid_tests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "The initial proxy startup was corrected. A separate caller debug log acted as a positive control for unsafe URL logging."
+      ]
+    },
+    {
+      "id": "wp12-manual-guardian-and-managed-observability",
+      "at": "2026-11-29T07:06:50.149739Z",
+      "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+      "verified": {
+        "status": "managed_logs_and_manual_workflow_passed_privacy_gates_open",
+        "updated_at": "2026-11-29T07:06:50.149739Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-managed-guardian-verification.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "openai_escalation_waiting_for_reply": true,
+        "cloudinary_reply_pending": true,
+        "local_manual_guardian_cases_passed": 7,
+        "real_parent_relationship_and_operator_controls_verified": false,
+        "native_cloud_run_log_cases_passed": 2,
+        "forced_context_cloud_run_log_cases_passed": 5,
+        "managed_proxy_and_cloud_logging_body_proof_absence_verified": true,
+        "managed_spans_inspected_with_no_proof_for_forced_context": 0,
+        "managed_spans_inspected_with_no_proof_for_native_context": 0,
+        "managed_span_coverage_complete": false,
+        "temporary_environment_cleanup_verified": true,
+        "production_application_and_delivery_unchanged": true,
+        "app_store_connect_changed": false,
+        "distribution_regions_changed": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "sandbox_run": false,
+        "paid_ai_or_apple_requests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Managed request and container logs passed. Forced-context trace bodies were not retrievable."
+      ]
+    },
+    {
+      "id": "wp12-build19-client-diagnostics-and-cloud-trace-readback",
+      "at": "2026-11-29T07:19:46.886332Z",
+      "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
+      "verified": {
+        "status": "client_diagnostics_fixed_and_signed_disclosure_gates_open",
+        "updated_at": "2026-11-29T07:19:46.886332Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-release-evidence-build19.json",
+        "client_build": 19,
+        "ios_candidate_commit": "3fabe1becefc302312ab6c6725f8b1d837e79e97",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "local_signed_app_store_export_verified": true,
+        "uploaded": false,
+        "client_diagnostic_probe_cases_passed": 5,
+        "baseline_unsafe_diagnostic_echo_cases_reproduced": 2,
+        "cloud_trace_one_data_free_export_readback_verified": true,
+        "managed_cloud_run_trace_bodies_verified": true,
+        "managed_cloud_run_trace_cases_passed": 7,
+        "guardian_operator_materials_complete_for_review": true,
+        "real_guardian_fulfillment_verified": false,
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "production_app_api_or_queue_changed": false,
+        "distribution_regions_changed": false,
+        "app_store_connect_changed": false,
+        "sandbox_run": false,
+        "paid_ai_or_apple_requests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Build 18 echoed an invalid response request ID into the diagnostics. Build 19 fixed the two simulated cases. All seven managed spans were subsequently inspected clean."
+      ]
+    },
+    {
+      "id": "wp12-guardian-operator-authorization-and-journal-handoff",
+      "at": "2026-11-29T07:26:02.721782Z",
+      "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+      "verified": {
+        "status": "guardian_role_rehearsal_passed_external_release_gates_open",
+        "updated_at": "2026-11-29T07:26:02.721782Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/privacy-operator-approval-handoff.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "signed_iOS_build": 19,
+        "signed_iOS_commit": "3fabe1becefc302312ab6c6725f8b1d837e79e97",
+        "signed_candidate_package_hash_matches": true,
+        "isolated_staff_approval_cases_passed": 10,
+        "distinct_approval_principals_enforced_in_fixture": true,
+        "independent_replay_journal_handoff_tested": true,
+        "manual_notice_send_enabled": false,
+        "verified_actual_guardian_or_staff_enrollment": false,
+        "cloudinary_status": "receipt_only_latest_thread_check",
+        "openai_status": "no_account_specific_reply_found_in_mail",
+        "privacy_policy_finalized": false,
+        "app_store_privacy_finalized": false,
+        "production_app_api_or_queue_changed": false,
+        "distribution_regions_changed": false,
+        "app_store_connect_changed": false,
+        "sandbox_run": false,
+        "paid_ai_or_apple_requests": 0,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "No new vendor reply was available. Existing signed app checksum matched."
+      ]
+    },
+    {
+      "id": "wp12-production-subscription-image-and-credential-preflight",
+      "at": "2026-11-29T07:55:43.595052Z",
+      "status": "production_subscription_candidate_ready_apple_credential_pending",
+      "verified": {
+        "status": "production_subscription_candidate_ready_apple_credential_pending",
+        "updated_at": "2026-11-29T07:55:43.595052Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/production-subscription-integration-readiness.json",
+        "backend_candidate_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "signed_iOS_build": 19,
+        "inherits_current_production_api_image": true,
+        "artifact_registry_digest_verified": true,
+        "synthetic_production_verifier_test_passed": true,
+        "quota_and_subscription_tests_passed": 9,
+        "production_verifier_environment_present": false,
+        "eligible_apple_key_in_approved_local_search_found": false,
+        "app_store_connect_login_required_for_active_key_list": true,
+        "production_candidate_deployed": false,
+        "production_traffic_changed": false,
+        "queue_scheduler_and_worker_changed": false,
+        "paid_ai_or_apple_test_purchases": 0,
+        "sandbox_run": false,
+        "historical_backlog_replayed": false,
+        "existing_products_and_subscribers_change_requested": false,
+        "mainland_china_scope_for_update": "excluded_owner_direction",
+        "mainland_china_display_state_changed": false,
+        "app_store_submission_or_pricing_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "Could not bind an actual Apple key because no authorized private key was found and Apple requires sign-in."
+      ]
+    },
+    {
+      "id": "wp12-subscription-zero-traffic-read-only-schema-check",
+      "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+      "at": "2026-11-29T08:02:32.959248Z",
+      "verified": {
+        "status": "zero_traffic_preflight_complete_apple_key_list_not_accessible",
+        "updated_at": "2026-11-29T08:02:32.959248Z",
+        "work_package": "WP12",
+        "protected_record_url": "https://glen.skillworks.dev/picture-dictionary/internal/subscription-zero-traffic-preflight.json",
+        "candidate_backend_commit": "60c54771ee49b1dfedf97a93c9a94424bcb771da",
+        "production_schema_read_only_preflight_passed": true,
+        "incumbent_health_http": 200,
+        "apple_key_list_accessed": false,
+        "apple_active_key_exists": "unknown",
+        "usable_apple_private_key_found_locally_or_in_cloud": false,
+        "apple_key_created": false,
+        "apple_purchase_verifier_enabled": false,
+        "zero_traffic_revision_deployed": false,
+        "production_traffic_changed": false,
+        "production_catalog_or_existing_subscriptions_changed": false,
+        "sandbox_run": false,
+        "paid_tests": 0,
+        "apple_transaction_api_calls": 0,
+        "app_store_submission_or_pricing_changed": false,
+        "approval_gates": {
+          "submission": "separate_owner_confirmation",
+          "pricing": "separate_owner_confirmation"
+        }
+      },
+      "failures": [
+        "App Store Connect Apps redirected to the sign-in screen and the purchase-key list could not be read."
+      ]
+    }
+  ]
+}
